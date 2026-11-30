@@ -2,19 +2,109 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-11-29T10:25:00Z",
-  "new_this_run": 6,
-  "total_influencers": 683,
+  "updated_at": "2026-11-30T10:27:16Z",
+  "new_this_run": 2,
+  "total_influencers": 685,
   "run_summary": {
-    "run_started_at": "2026-11-29T10:24:44Z",
-    "candidate_count": 12,
-    "existing_count": 677,
-    "selected_new_count": 6,
+    "run_started_at": "2026-11-30T10:26:59Z",
+    "candidate_count": 14,
+    "existing_count": 683,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCOvgRQjn1Ot-TwWqmkCBoOg",
+      "external_id": "UCOvgRQjn1Ot-TwWqmkCBoOg",
+      "name": "Sw00sh",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCOvgRQjn1Ot-TwWqmkCBoOg",
+      "discovered_on": "2026-11-30",
+      "score": 69.64,
+      "metrics": {
+        "subscribers": 8890,
+        "total_views": 8377756,
+        "video_count": 57,
+        "avg_views_per_video": 146978.18,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "Heqzt6Y17t8",
+            "title": "Does BPC-157 Actually Speed Up Healing?",
+            "description": "Does BPC-157 Actually Speed Up Healing? BPC-157 isn't an approved medicine anywhere, and its safety in people is unknown.",
+            "published_at": "2026-11-29T23:00:16Z",
+            "url": "https://www.youtube.com/watch?v=Heqzt6Y17t8"
+          }
+        ],
+        "channel_description": "The world around you, explained simply.",
+        "latest_video_at": "2026-11-29T23:00:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCQ8SOpZtZ9CX16uzaG_6Kqg",
+      "external_id": "UCQ8SOpZtZ9CX16uzaG_6Kqg",
+      "name": "HollyFit LLC",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCQ8SOpZtZ9CX16uzaG_6Kqg",
+      "discovered_on": "2026-11-30",
+      "score": 64.92,
+      "metrics": {
+        "subscribers": 8900,
+        "total_views": 669442,
+        "video_count": 59,
+        "avg_views_per_video": 11346.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "XTDTE6FJUNo",
+            "title": "We Let AI Grill a Doctor and a Coach on TRT, Peptides, and GLP-1s",
+            "description": "If your bloodwork shows low testosterone, how do you know if you need TRT? And would the answer change if you got eight ...",
+            "published_at": "2026-11-30T09:00:34Z",
+            "url": "https://www.youtube.com/watch?v=XTDTE6FJUNo"
+          }
+        ],
+        "channel_description": "Welcome to HollyFit  - where fitness, health, performance, and longevity come together.\n\nLed by Coach Holly and Dr. Harrington, HollyFit is dedicated to helping people build stronger bodies, better habits, and healthier lives through evidence-based training, nutrition, recovery, and physician-guided health optimization.\n\nOn this channel, you'll find conversations and insights on:\n\n• Fitness, strength & body composition\n• Nutrition & sustainable weight management\n• Testosterone, hormones & men's health\n• Women's health, perimenopause & menopause\n• Sexual health & recovery\n• Longevity, performance & wellness\n• Training, supplements & recovery strategies\n• Expert interviews with coaches, physicians, and health professionals\n\nOur goal is simple: help you stop guessing and start making informed decisions about your health, fitness, and performance.\n\nTrain like an athlete. Recover like a scientist.\n\nLearn more about HollyFit: https://www.hollyfit.com/\n",
+        "latest_video_at": "2026-11-30T09:00:34Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCSE8wETXNcZBLVBhTw4AmDA",
       "external_id": "UCSE8wETXNcZBLVBhTw4AmDA",
