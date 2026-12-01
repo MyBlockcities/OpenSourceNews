@@ -2,19 +2,451 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-11-30T10:27:08Z",
-  "new_this_run": 12,
-  "total_influencers": 1321,
+  "updated_at": "2026-12-01T10:31:28Z",
+  "new_this_run": 10,
+  "total_influencers": 1331,
   "run_summary": {
-    "run_started_at": "2026-11-30T10:26:59Z",
-    "candidate_count": 19,
-    "existing_count": 1309,
-    "selected_new_count": 12,
+    "run_started_at": "2026-12-01T10:31:19Z",
+    "candidate_count": 21,
+    "existing_count": 1321,
+    "selected_new_count": 10,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC2PXeyAwmN3t2C5xhSAMzYw",
+      "external_id": "UC2PXeyAwmN3t2C5xhSAMzYw",
+      "name": "Anonymo ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC2PXeyAwmN3t2C5xhSAMzYw",
+      "discovered_on": "2026-12-01",
+      "score": 74.23,
+      "metrics": {
+        "subscribers": 54300,
+        "total_views": 44420393,
+        "video_count": 6778,
+        "avg_views_per_video": 6553.61,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/elsebas.mza"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "biEHKi2KLAk",
+            "title": "LAURA DI MARCO RECUPERÓ LA CORDURA Y DEFENDIÓ A MILEI ANTE INSÓLITA OPERETA DE CENSURA A BONELLI",
+            "description": "milei #javiermilei #argentina Un acto de autocrítica que no se suele ver casi nunca en la televisión, vino de parte de Laura Di ...",
+            "published_at": "2026-11-30T21:16:35Z",
+            "url": "https://www.youtube.com/watch?v=biEHKi2KLAk"
+          }
+        ],
+        "channel_description": "noticias, reacciones a videos, política, humor y más\nig:https://www.instagram.com/elsebas.mza?igsh=ZzNmdjlhcGY4bnQy\ndonaciones: MP alías:ROECH23",
+        "latest_video_at": "2026-11-30T21:16:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UChVmYQBKLMlK91ErpMllupw",
+      "external_id": "UChVmYQBKLMlK91ErpMllupw",
+      "name": "VampyreCowboy ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UChVmYQBKLMlK91ErpMllupw",
+      "discovered_on": "2026-12-01",
+      "score": 66.87,
+      "metrics": {
+        "subscribers": 23900,
+        "total_views": 2142849,
+        "video_count": 194,
+        "avg_views_per_video": 11045.61,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "LBht1_sCmoA",
+            "title": "How do you start being more alternative?",
+            "description": "alt #alternative #altcommunity #emo #goth.",
+            "published_at": "2026-11-29T19:19:23Z",
+            "url": "https://www.youtube.com/watch?v=LBht1_sCmoA"
+          }
+        ],
+        "channel_description": "Contact: thevampyrecowboy@gmail.com\n\nVampyreCowboy (Sam Walker) is a Canadian content creator, fitness influencer, and guitarist!\n\nStick around for the fun!",
+        "latest_video_at": "2026-11-29T19:19:23Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzI3b7bBGa8nvQ2ZbApWTYg",
+      "external_id": "UCzI3b7bBGa8nvQ2ZbApWTYg",
+      "name": "Javier en algún lugar (Cultura e historia crítica)",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzI3b7bBGa8nvQ2ZbApWTYg",
+      "discovered_on": "2026-12-01",
+      "score": 63.18,
+      "metrics": {
+        "subscribers": 14800,
+        "total_views": 4723601,
+        "video_count": 1891,
+        "avg_views_per_video": 2497.94,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "8x4ltWWnKGY",
+            "title": "¿CUANDO EL ESTADO CONTROLA LAS NOTICIAS, LA MENTIRA SE CONVIERTE EN HISTORIA?",
+            "description": "MUCHÍSIMAS GRACIAS POR ACOMPAÑAR Y APOYAR ESTE CANAL! Si te gustó este video, dejá tu LIKE , compartilo, ...",
+            "published_at": "2026-12-01T02:56:18Z",
+            "url": "https://www.youtube.com/watch?v=8x4ltWWnKGY"
+          }
+        ],
+        "channel_description": "Hola a todos!!! bienvenidos a Javier en algún lugar\n\nProyecto independiente realizado a pulmón.\nSi querés colaborar el alias es: historia.cultura.mp (Mercado Pago)\n\nSoy profesor de Historia. Espacio alegre y dinámico para aprender y reflexionar con mirada analítica, crítica, nacional y popular, sin vender humo, siempre desde el conocimiento y la experiencia.\n\nRecorremos cultura, historia, ciencia, filosofía y política. Viajamos por pueblos y naturaleza: lo que importa no es solo el paisaje, sino la gente que lo habita. Nos detenemos a charlar, escuchar historias, mostrar oficios y manos que trabajan. Este canal camina con la gente, porque la gente es el motor de este canal.\n\n¡Gracias por estar acá! Nos encontramos en algún lugar, con gente linda, pensando juntos hoy.\n\nIG: omicron javier",
+        "latest_video_at": "2026-12-01T02:56:18Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCU5bHO1k6-BEEEvsEj2HdwQ",
+      "external_id": "UCU5bHO1k6-BEEEvsEj2HdwQ",
+      "name": "Lunatics And Legends Podcast",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCU5bHO1k6-BEEEvsEj2HdwQ",
+      "discovered_on": "2026-12-01",
+      "score": 60.94,
+      "metrics": {
+        "subscribers": 9840,
+        "total_views": 1288343,
+        "video_count": 817,
+        "avg_views_per_video": 1576.92,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "KIm80u8t6NU",
+            "title": "Pen Names and the Organizations Behind Independent Reporting #shorts",
+            "description": "Independent reporting can involve pen names and specific organizational ties. This discussion urges readers to examine who is ...",
+            "published_at": "2026-11-30T21:55:41Z",
+            "url": "https://www.youtube.com/watch?v=KIm80u8t6NU"
+          }
+        ],
+        "channel_description": "Welcome to Lunatics and Legends — Where Ordinary Conversations End and Extraordinary Stories Begin.\n\nHosted by Eddie and Branden, we explore conspiracy theories, unsolved mysteries, hidden history, politics, paranormal encounters, and extraordinary real-life stories.\n\nFrom whistleblowers and veterans to entrepreneurs, entertainers, and everyday people with unbelievable experiences, we ask difficult questions, challenge conventional thinking, and let you decide what to believe.\n\nNo rehearsed narratives. No predetermined conclusions. Just unfiltered conversations, different perspectives, and plenty of humor.\n\n☕ LOVE THE SHOW? SUPPORT THE PODCAST!\n\nYour support helps us improve production, bring on fascinating guests, and keep independent conversations going.\n\nhttps://buymeacoffee.com/lunaticsandlegends\n\nWhether you contribute, subscribe, share, comment, or simply watch, we're grateful you're here.\n\nSubscribe, join the conversation, and become part of the legend!\n",
+        "latest_video_at": "2026-11-30T21:55:41Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCGNN-cY-cGW8M7bde-OAq5w",
+      "external_id": "UCGNN-cY-cGW8M7bde-OAq5w",
+      "name": "Política al Día Colombia",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCGNN-cY-cGW8M7bde-OAq5w",
+      "discovered_on": "2026-12-01",
+      "score": 60.73,
+      "metrics": {
+        "subscribers": 11000,
+        "total_views": 10969526,
+        "video_count": 8978,
+        "avg_views_per_video": 1221.82,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "z5XC3E3flFg",
+            "title": "¿USAID compró periodistas en Colombia? #colombia",
+            "description": "USAID compró periodistas o financió programas de medios independientes? Esa es la pregunta que reavivó Elon Musk tras la ...",
+            "published_at": "2026-11-30T20:47:13Z",
+            "url": "https://www.youtube.com/watch?v=z5XC3E3flFg"
+          }
+        ],
+        "channel_description": "Política al Día Colombia es un canal dedicado a traerte las últimas noticias de política colombiana, con análisis claros y actualizaciones diarias. Aquí hablamos sin filtros sobre el Congreso de la República, decisiones del Gobierno, leyes, reformas, elecciones, partidos políticos, y todo lo que impacta a los ciudadanos.\n\nNuestro objetivo es mantenerte informado de forma imparcial, explicando de manera sencilla los temas más importantes del país. Cada día publicamos contenido sobre:\n\n🗳️ Actualidad política en Colombia\n📊 Opinión pública y encuestas\n📰 Noticias del Congreso y el Senado\n📍Gobierno, oposición, reformas y escándalos\n🎥 Análisis político en video\n\nSi te interesa saber qué está pasando en la política colombiana hoy, este es tu canal.\n#politicacolombiana #noticiascolombia #actualidadpolitica #eleccionescolombia #congresocolombiano #analisispolitico #gobiernocolombiano #noticiashoycolombia #colombiahoy #colombianoticias\n",
+        "latest_video_at": "2026-11-30T20:47:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCb3jGAIVchxqmOdShO37fVA",
+      "external_id": "UCb3jGAIVchxqmOdShO37fVA",
+      "name": "المشهد الموريتاني",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCb3jGAIVchxqmOdShO37fVA",
+      "discovered_on": "2026-12-01",
+      "score": 60.7,
+      "metrics": {
+        "subscribers": 7790,
+        "total_views": 4829550,
+        "video_count": 2470,
+        "avg_views_per_video": 1955.28,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "2zZKlhHbbog",
+            "title": "لحظة: عيد استقلال مُبارك إن شاء الله",
+            "description": "عيد استقلال مُبارك إن شاء الله Watch till the end! ❤️ Like and subscribe for more videos every day #موريتانيا #نواكشوط ...",
+            "published_at": "2026-11-30T18:00:09Z",
+            "url": "https://www.youtube.com/watch?v=2zZKlhHbbog"
+          }
+        ],
+        "channel_description": "نواكب الحدث أولاً بأول، ونقدم محتوى سريع، واضح، وموثوق ليبقى المتابع على اطلاع دائم بكل جديد داخل موريتانيا وخارجها.\n📌 على هذه القناة ستجد:\n• أخبار عاجلة\n• ملخصات يومية\n• شرح مبسط للأحداث\n• ترندات ومحتوى من الشارع الموريتاني\n📍 تابعنا الآن وكن أول من يعرف الخبر.\n#موريتانيا #أخبار_موريتانيا #نواكشوط #Mauritania #News\n",
+        "latest_video_at": "2026-11-30T18:00:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCtAV5SOjcJj4xW6Ye29ZfLg",
+      "external_id": "UCtAV5SOjcJj4xW6Ye29ZfLg",
+      "name": "Historical Context",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCtAV5SOjcJj4xW6Ye29ZfLg",
+      "discovered_on": "2026-12-01",
+      "score": 60.59,
+      "metrics": {
+        "subscribers": 5400,
+        "total_views": 522973,
+        "video_count": 168,
+        "avg_views_per_video": 3112.93,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "BO70aDpj5m4",
+            "title": "America&#39;s First Newspaper &amp; The Puritan Censorship | Historical Context",
+            "description": "This episode of Historical Context explores the paranoia of 1690s Massachusetts, revealing how Benjamin Harris's launch of ...",
+            "published_at": "2026-11-30T12:00:16Z",
+            "url": "https://www.youtube.com/watch?v=BO70aDpj5m4"
+          }
+        ],
+        "channel_description": "We take a deep dive into history by looking at the writings of the people who were actually there.  What stories were left out of the textbooks? What perceptions do we have that will change?  Join us on this journey!",
+        "latest_video_at": "2026-11-30T12:00:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCruzxti216KKAyn2C9hDd8Q",
+      "external_id": "UCruzxti216KKAyn2C9hDd8Q",
+      "name": "Pankake101",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCruzxti216KKAyn2C9hDd8Q",
+      "discovered_on": "2026-12-01",
+      "score": 55.81,
+      "metrics": {
+        "subscribers": 3890,
+        "total_views": 3109149,
+        "video_count": 5711,
+        "avg_views_per_video": 544.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "D3rdjgqisT4",
+            "title": "Brain Implants, Government Censorship, a Video Game Rescue and More!!! | T.K.S.P. #205",
+            "description": "podcast #podcasting #podcasts #pankake101 #pankakeLive #thekakeshoppodcast #news Neuralink received clearance for a ...",
+            "published_at": "2026-12-01T01:30:10Z",
+            "url": "https://www.youtube.com/watch?v=D3rdjgqisT4"
+          }
+        ],
+        "channel_description": "SLEEP IS FOR THE WEAK!!!",
+        "latest_video_at": "2026-12-01T01:30:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC5Exs2PwqdgYMhDkNF591-g",
+      "external_id": "UC5Exs2PwqdgYMhDkNF591-g",
+      "name": "THE POLIS PROJECT",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC5Exs2PwqdgYMhDkNF591-g",
+      "discovered_on": "2026-12-01",
+      "score": 55.44,
+      "metrics": {
+        "subscribers": 3800,
+        "total_views": 167589,
+        "video_count": 354,
+        "avg_views_per_video": 473.42,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "7n2e-GNxXHk",
+            "title": "Do you care about independent journalism? Want to support it? Here’s how",
+            "description": "At a time when media ownership is more and more concentrated in the hands of a few billionaires, independent journalism is ...",
+            "published_at": "2026-11-30T17:15:40Z",
+            "url": "https://www.youtube.com/watch?v=7n2e-GNxXHk"
+          }
+        ],
+        "channel_description": "The Polis Project, Inc. is a New York-based digital magazine and a hybrid research and journalism organisation that documents communities in resistance at the intersection of politics, art and culture. We publish and disseminate critical ideas excluded from mainstream media through our research, reportage, and resistance approach. Our focus is on shedding light on authoritarian regimes, especially in democracies, and addressing racial, class, and caste injustice and Islamophobia.\n\n",
+        "latest_video_at": "2026-11-30T17:15:40Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCWEkjvsI8-kOg5_Hr4eWa7A",
+      "external_id": "UCWEkjvsI8-kOg5_Hr4eWa7A",
+      "name": "CJAD 800 Montreal",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCWEkjvsI8-kOg5_Hr4eWa7A",
+      "discovered_on": "2026-12-01",
+      "score": 55.09,
+      "metrics": {
+        "subscribers": 5570,
+        "total_views": 2685595,
+        "video_count": 11389,
+        "avg_views_per_video": 235.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "joNWrBFbu_E",
+            "title": "Part 1: Why could the federal government’s digital safety bill risks censorship",
+            "description": "The Elias Makos Show: November 30, 2026 Part 1: Why could the federal government's digital safety bill risks censorshipIn the ...",
+            "published_at": "2026-11-30T17:50:47Z",
+            "url": "https://www.youtube.com/watch?v=joNWrBFbu_E"
+          }
+        ],
+        "channel_description": "CJAD 800 is Montreal's English language news talk radio station. Find news, interviews, podcasts, contests and more at CJAD800.com",
+        "latest_video_at": "2026-11-30T17:50:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCUO7XxCdcbPSIDGAhDEeoFw",
       "external_id": "UCUO7XxCdcbPSIDGAhDEeoFw",

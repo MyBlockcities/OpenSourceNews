@@ -2,19 +2,99 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-11-30T10:27:06Z",
+  "updated_at": "2026-12-01T10:31:26Z",
   "new_this_run": 2,
-  "total_influencers": 469,
+  "total_influencers": 471,
   "run_summary": {
-    "run_started_at": "2026-11-30T10:26:59Z",
-    "candidate_count": 34,
-    "existing_count": 467,
+    "run_started_at": "2026-12-01T10:31:19Z",
+    "candidate_count": 29,
+    "existing_count": 469,
     "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCxbszP1Jb2L40A7qlqSWZTQ",
+      "external_id": "UCxbszP1Jb2L40A7qlqSWZTQ",
+      "name": "Fórmula Bullish: Domina el Juego del Dinero",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UCxbszP1Jb2L40A7qlqSWZTQ",
+      "discovered_on": "2026-12-01",
+      "score": 69.64,
+      "metrics": {
+        "subscribers": 20800,
+        "total_views": 2169949,
+        "video_count": 1798,
+        "avg_views_per_video": 1206.87,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "real estate RWA",
+          "real estate tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "real estate tokenization",
+            "video_id": "Z4MZPHVKBig",
+            "title": "Tokenizacion la siguiente era en activos",
+            "description": "La tokenización no es una moda, es el futuro del sistema financiero. Acciones, bonos, bienes raíces y otros activos podrán ...",
+            "published_at": "2026-11-30T18:20:54Z",
+            "url": "https://www.youtube.com/watch?v=Z4MZPHVKBig"
+          },
+          {
+            "query": "real estate RWA",
+            "video_id": "Z4MZPHVKBig",
+            "title": "Tokenizacion la siguiente era en activos",
+            "description": "La tokenización no es una moda, es el futuro del sistema financiero. Acciones, bonos, bienes raíces y otros activos podrán ...",
+            "published_at": "2026-11-30T18:20:54Z",
+            "url": "https://www.youtube.com/watch?v=Z4MZPHVKBig"
+          }
+        ],
+        "channel_description": "El canal donde entiendes cómo se mueve el dinero antes que el mercado.\n\n👉 Únete a Bullish Circle: www.formulabullish.com\nClases en vivo, análisis profundo y comunidad privada de inversionistas con criterio real.\n\nAquí analizamos finanzas, inversiones, macroeconomía, geopolítica y la nueva arquitectura del sistema financiero — para que construyas patrimonio con visión de largo plazo en la era de la inteligencia artificial.\n\nEn este canal encontrarás:\n- 📊 Inversión y mercados financieros\n- 🌎 Macro y geopolítica aplicada al dinero\n- 🪙 Criptomonedas, blockchain y stablecoins\n- 🏛️ Infraestructura financiera y transformación del sistema\n- 💗 Educación financiera real, orientada a patrimonio\n\nFórmula Bullish es una escuela estratégica para quienes quieren entender el sistema, proteger su capital y tomar decisiones con visión de largo plazo.\n\nContenido en español para inversionistas.\n\n🔔 Suscríbete si quieres entender el juego del dinero que viene, no solo el precio de hoy.\n",
+        "latest_video_at": "2026-11-30T18:20:54Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:fd059071510ce9d202da",
+      "external_id": "fd059071510ce9d202da",
+      "name": "Karen Ubell",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "discovered_on": "2026-12-01",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "DATs are attracting activist investors. Here’s what shareholders can expect"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCkp6mAvTbGUnOBjXt8A568g",
       "external_id": "UCkp6mAvTbGUnOBjXt8A568g",
