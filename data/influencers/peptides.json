@@ -2,19 +2,244 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-01T10:31:36Z",
-  "new_this_run": 4,
-  "total_influencers": 689,
+  "updated_at": "2026-12-02T10:32:14Z",
+  "new_this_run": 5,
+  "total_influencers": 694,
   "run_summary": {
-    "run_started_at": "2026-12-01T10:31:19Z",
+    "run_started_at": "2026-12-02T10:31:20Z",
     "candidate_count": 13,
-    "existing_count": 685,
-    "selected_new_count": 4,
+    "existing_count": 689,
+    "selected_new_count": 5,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCffgbZCo4l5awQn4BfuEHXA",
+      "external_id": "UCffgbZCo4l5awQn4BfuEHXA",
+      "name": "Hippo Education",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCffgbZCo4l5awQn4BfuEHXA",
+      "discovered_on": "2026-12-02",
+      "score": 69.7,
+      "metrics": {
+        "subscribers": 46200,
+        "total_views": 4144133,
+        "video_count": 406,
+        "avg_views_per_video": 10207.22,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "seH5PsOne9M",
+            "title": "The Hype Behind BPC-157",
+            "description": "Let's talk BPC-157.",
+            "published_at": "2026-12-02T06:00:11Z",
+            "url": "https://www.youtube.com/watch?v=seH5PsOne9M"
+          }
+        ],
+        "channel_description": "At Hippo, we create practice-changing education, created by clinicians for clinicians. We’re a world-class group of people delivering excellent medical education that feels like it’s from a real person. When you choose Hippo, you’re choosing what’s best for you, all while delivering a higher standard of care for your patients.\n\nThe information presented is made available solely for general information and education purposes. Hippo Education does not represent or warrant that this information substitute the independent medical judgment of a medical professional. In no event shall Hippo Education be liable for any decision made, treatment provided, and/or action taken in reliance upon the information provided. See full Hippo Education Terms of Use: https://www.hippoed.com/em/terms",
+        "latest_video_at": "2026-12-02T06:00:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCtqSbiyws-VM3nj7TOoA-qg",
+      "external_id": "UCtqSbiyws-VM3nj7TOoA-qg",
+      "name": "Bodybyablonde",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCtqSbiyws-VM3nj7TOoA-qg",
+      "discovered_on": "2026-12-02",
+      "score": 64.67,
+      "metrics": {
+        "subscribers": 22700,
+        "total_views": 7839029,
+        "video_count": 2878,
+        "avg_views_per_video": 2723.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "zrjTXVKbO4g",
+            "title": "Why We All Feel the Same Way Sometimes #Relatable #Mood",
+            "description": "Unlocking the Power of Peptide Therapy: A Game-Changer for Your Health! ** Hey, everyone! In today's video, we dive into the ...",
+            "published_at": "2026-12-01T15:05:34Z",
+            "url": "https://www.youtube.com/watch?v=zrjTXVKbO4g"
+          }
+        ],
+        "channel_description": " Competitive bodybuilder. Brand model. Influencer. YouTube personality working with Patty Mayo. Fueled by discipline, sarcasm, protein, and questionable life choices — but somehow it’s all working.",
+        "latest_video_at": "2026-12-01T15:05:34Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCNEu2R6yGOW3D3TfijR6mxw",
+      "external_id": "UCNEu2R6yGOW3D3TfijR6mxw",
+      "name": "LifeAfter50",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCNEu2R6yGOW3D3TfijR6mxw",
+      "discovered_on": "2026-12-02",
+      "score": 63.23,
+      "metrics": {
+        "subscribers": 6710,
+        "total_views": 4844479,
+        "video_count": 627,
+        "avg_views_per_video": 7726.44,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "R1wPVnRo6A0",
+            "title": "Peptides Explained: Bioactive Oral Peptides vs Expensive Injections #peptides #doctor #shorts",
+            "description": "Leave A Tip https://ko-fi.com/lifeafter50 Amazon Store Everything I Use https://a.co/d/087jF28Q Oral Peptides: No ...",
+            "published_at": "2026-12-01T15:11:38Z",
+            "url": "https://www.youtube.com/watch?v=R1wPVnRo6A0"
+          }
+        ],
+        "channel_description": "Leave A Tip 👍\nhttps://ko-fi.com/lifeafter50\n\nAmazon Store 🛍 Everything I Use 👍\nhttps://a.co/d/087jF28Q \n\nOral Peptides: No injections or Prescriptions 😁 $10.00 Discount!\nhttps://makewellness.com/825619/Shopping/Share?promo=give10\n\nMW Peptide Business Opportunity 💵\nhttps://themakeexperience.com/825619\n\nPinterest 💥\nhttps://www.pinterest.com/simpsonmusicpinterest123/\n\nSubstack 📖\nhttps://substack.com/@the60somethingblueprint\n\nAll My Links 👌\nhttps://linktr.ee/lifeafterfifty \n\nWelcome to LifeAfter50 — your open forum for real dialogue, practical advice, and lived experience on building a strong, vibrant, and healthy lifestyle!\n\nWhat We Focus On:\n🔸 Quality Food💥\n🔸 Quality Exercise💥\n🔸 Quality Supplements💥\n🔸 Quality Sleep💥\n\n👉 Please subscribe, comment, and like to help grow the community!\n\nIf you are interested in a\n❎️ Free Consultation ❎️\n\nPlease Call 702 509 1360 ☎️ \n",
+        "latest_video_at": "2026-12-01T15:11:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC1lCqvQCiiWAmFJNzKgdmug",
+      "external_id": "UC1lCqvQCiiWAmFJNzKgdmug",
+      "name": "John Haremza - The Power Of Influence Podcast",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC1lCqvQCiiWAmFJNzKgdmug",
+      "discovered_on": "2026-12-02",
+      "score": 62.36,
+      "metrics": {
+        "subscribers": 19200,
+        "total_views": 1018332,
+        "video_count": 855,
+        "avg_views_per_video": 1191.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "zVNh5cTuS5w",
+            "title": "GLPs Kill the Craving",
+            "description": "GLPs shut down the reward response behind cravings, from sugar to alcohol. Paul Bakhtiar on why GLPs and NAD+ are now ...",
+            "published_at": "2026-12-01T19:00:25Z",
+            "url": "https://www.youtube.com/watch?v=zVNh5cTuS5w"
+          }
+        ],
+        "channel_description": "John Haremza is a network marketing veteran with over 30 years in the business and earnings in excess of $30 million.  He achieved a new high of $4 million last year.  His all-time proudest accomplishment has been leading his people to earnings of over $250 million and changing countless lives.\t  John’s story is a true rags-to-riches tale, going from a trailer park in a small town in Minnesota, to a world-class network marketing leader.\n\nHe is one of the top twenty-one marketing leaders in the world and inducted into the network marketing Hall of Fame. \n\nHe is in demand as a speaker and has spoken to over 30,000 network marketers as a featured speaker on Eric Worre’s “Recruiting Challenge” & one of the Panelist for the prestigious - ALL STAR-Virtual GO PRO event in 2020 held in Las Vegas, NV.\n\nHis  mission in life is to spread the message that “You can achieve your dream life, if I can do it with my severely inhibited background, then you to can do it - taking small steps to the TOP”.\n",
+        "latest_video_at": "2026-12-01T19:00:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC_OC-4U-sUlmNwCXF4se0kA",
+      "external_id": "UC_OC-4U-sUlmNwCXF4se0kA",
+      "name": "Beyond The Pills",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC_OC-4U-sUlmNwCXF4se0kA",
+      "discovered_on": "2026-12-02",
+      "score": 53.76,
+      "metrics": {
+        "subscribers": 4510,
+        "total_views": 111598,
+        "video_count": 653,
+        "avg_views_per_video": 170.9,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "6bKgtyXb-H4",
+            "title": "What Patients Should Know About Peptides, Hormones, and Regenerative Therapies with @aspenirm",
+            "description": "Peptides, hormones, and regenerative medicine are everywhere, but what should patients actually know before they start?",
+            "published_at": "2026-12-01T13:00:37Z",
+            "url": "https://www.youtube.com/watch?v=6bKgtyXb-H4"
+          }
+        ],
+        "channel_description": "Once a traditional pharmacist, Josh is now a plant medicine man and functional medicine practitioner on a mission to deprescribe 10 million unnecessary medications by helping people heal from the root.\n\nOn this channel, you’ll discover:\n✔️ Root-cause healing through functional medicine\n✔️ The truth behind overmedication and what to do about it\n✔️ Ancient healing practices and plant medicine insights\n\n👤 Meet Josh Rimany, The Un Pharmacist\nAfter decades inside the system, Josh realized that the very solutions he was trained to deliver were often masking—not solving—people’s problems. Today, he helps patients and practitioners alike explore healing beyond the pills by embracing nutrition, breathwork, mindset, energy, spirituality, and plant-based medicine.\n\n🎙️ Listen to the Podcast\nBeyond The Pills is available on Apple Podcasts, Spotify, and all major platforms.\n\n📌 Subscribe and join the deprescription movement.\nLet’s transform medicine—together.\n\n",
+        "latest_video_at": "2026-12-01T13:00:37Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UC0iNdnQUGkIzrt3ujnQrwAg",
       "external_id": "UC0iNdnQUGkIzrt3ujnQrwAg",

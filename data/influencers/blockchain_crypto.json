@@ -2,19 +2,148 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "blockchain_crypto",
   "topic_label": "Blockchain and Crypto",
-  "updated_at": "2026-12-01T10:31:34Z",
+  "updated_at": "2026-12-02T10:32:11Z",
   "new_this_run": 3,
-  "total_influencers": 921,
+  "total_influencers": 924,
   "run_summary": {
-    "run_started_at": "2026-12-01T10:31:19Z",
-    "candidate_count": 34,
-    "existing_count": 918,
+    "run_started_at": "2026-12-02T10:31:20Z",
+    "candidate_count": 33,
+    "existing_count": 921,
     "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC1BCNwXAHuCWKzRlwv72DHQ",
+      "external_id": "UC1BCNwXAHuCWKzRlwv72DHQ",
+      "name": "Aaron Dishner aka Moonin Papa",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UC1BCNwXAHuCWKzRlwv72DHQ",
+      "discovered_on": "2026-12-02",
+      "score": 66.75,
+      "metrics": {
+        "subscribers": 62500,
+        "total_views": 7501716,
+        "video_count": 2757,
+        "avg_views_per_video": 2720.97,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "onchain analysis"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "onchain analysis",
+            "video_id": "B4gYl9QN7Z0",
+            "title": "Bitcoin: Five On-Chain Bottom Signals",
+            "description": "All five of our core Bitcoin on-chain indicators reached their bottom zones. I compare the November 28 readings with July 2022.",
+            "published_at": "2026-12-01T03:30:28Z",
+            "url": "https://www.youtube.com/watch?v=B4gYl9QN7Z0"
+          }
+        ],
+        "channel_description": "I am a cryptocurrency enthusiast and trader. I use a variety of tools to grow my crypto portfolio, including the TBO (Trending Break-out) Indicator and the Better Crypto Scanner (https://bettertrader.io). If you want to learn the shortcuts to creating a manageable and profitable Bitcoin trading portfolio, take one of my courses: \nhttps://www.thebettertraders.com\n\n*I am not a financial advisor nor should any information shared on this channel be considered financial advice. All information shared here is for educational purposes only. Please do your own research.",
+        "latest_video_at": "2026-12-01T03:30:28Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCiI5nrZ3uQ0PsmjbhsMLgw",
+      "external_id": "UCCiI5nrZ3uQ0PsmjbhsMLgw",
+      "name": "Luke Mikic",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UCCiI5nrZ3uQ0PsmjbhsMLgw",
+      "discovered_on": "2026-12-02",
+      "score": 66.0,
+      "metrics": {
+        "subscribers": 46400,
+        "total_views": 13869529,
+        "video_count": 7503,
+        "avg_views_per_video": 1848.53,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "crypto regulation"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "crypto regulation",
+            "video_id": "1AeWWoazv2g",
+            "title": "The Secret Crypto Bill Passing In Poland",
+            "description": "Poland's new crypto freeze bill could allow authorities to seize digital assets without a court order. Learn how this law works.",
+            "published_at": "2026-12-02T01:00:29Z",
+            "url": "https://www.youtube.com/watch?v=1AeWWoazv2g"
+          }
+        ],
+        "channel_description": "On this channel, I take you on a unique journey to understanding Bitcoin and economics.\n\n\n\n",
+        "latest_video_at": "2026-12-02T01:00:29Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC4RhHaLvZeg6WDJJNCFi7tw",
+      "external_id": "UC4RhHaLvZeg6WDJJNCFi7tw",
+      "name": "Kagiko & Associates",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UC4RhHaLvZeg6WDJJNCFi7tw",
+      "discovered_on": "2026-12-02",
+      "score": 59.48,
+      "metrics": {
+        "subscribers": 4870,
+        "total_views": 402956,
+        "video_count": 187,
+        "avg_views_per_video": 2154.84,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "crypto regulation"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "crypto regulation",
+            "video_id": "uuhN-wTFXEg",
+            "title": "KRA Crypto &amp; CRS Drafts: Comments Close 8 Dec!",
+            "description": "KRA published draft Common Reporting Standard and Crypto Asset Framework regulations on 25 November 2026, with public ...",
+            "published_at": "2026-12-02T02:37:31Z",
+            "url": "https://www.youtube.com/watch?v=uuhN-wTFXEg"
+          }
+        ],
+        "channel_description": "SokoCPA Simulator lessons for KASNEB CPA students — Financial Accounting (CA11) and Quantitative Analysis (CA15). Practise with SokoCPA Simulator at https://sokocpasimulator.com and pass your CPA exams with confidence.\n\nKagiko & Associates (K&A) offers accounting, tax and training in Kenya. Our facilitators are current practitioners in the corporate world, so our training is practical and up to date with current trends.\n\nOur vision is to be the leading one stop shop for all corporate and personal training needs. Our training modules are developed from a well-conducted employee training needs assessment and your career development plan.\n\nOur training courses include: Accounting & Filing of Taxes and Statutory Deductions; Fast Track to Practical Accounting; Advanced Excel for Data Analysis and Financial Reporting; Budget Implementation, Monitoring, Management and Control; Credit Management & Debt Recovery.\n\nWebsite: https://kagikoassociates.com\n",
+        "latest_video_at": "2026-12-02T02:37:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCxbszP1Jb2L40A7qlqSWZTQ",
       "external_id": "UCxbszP1Jb2L40A7qlqSWZTQ",
