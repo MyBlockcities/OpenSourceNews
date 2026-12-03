@@ -2,19 +2,247 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-02T10:32:17Z",
-  "new_this_run": 12,
-  "total_influencers": 2073,
+  "updated_at": "2026-12-03T10:31:48Z",
+  "new_this_run": 7,
+  "total_influencers": 2080,
   "run_summary": {
-    "run_started_at": "2026-12-02T10:31:20Z",
-    "candidate_count": 42,
-    "existing_count": 2061,
-    "selected_new_count": 12,
+    "run_started_at": "2026-12-03T10:31:27Z",
+    "candidate_count": 36,
+    "existing_count": 2073,
+    "selected_new_count": 7,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCBw6Fa0JxJriCm4vN38qzOQ",
+      "external_id": "UCBw6Fa0JxJriCm4vN38qzOQ",
+      "name": "Quantum Power Channel",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCBw6Fa0JxJriCm4vN38qzOQ",
+      "discovered_on": "2026-12-03",
+      "score": 61.38,
+      "metrics": {
+        "subscribers": 8820,
+        "total_views": 587318,
+        "video_count": 261,
+        "avg_views_per_video": 2250.26,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "q3dTqJEJA54",
+            "title": "Keep your routine. Add this.",
+            "description": "Supplements, training, ice baths, good sleep habits. If they are part of your routine, keep them. Quantum Upgrade is made to sit ...",
+            "published_at": "2026-12-02T16:23:06Z",
+            "url": "https://www.youtube.com/watch?v=q3dTqJEJA54"
+          }
+        ],
+        "channel_description": "Follow us into the fascinating world of quantum energy and frequencies, which has not only been described by many healers and enlightened people for millennia but also by quantum physics and well-known inventors such as Nikola Tesla or Boscovich. \n\nLearn how Leela Quantum Tech groundbreaking technology can improve your whole life and feel how it supports you and your environment with a new life force. Release and protect yourself from negative influences to clear the path for a healthier, happier attitude to life. \n\nThe path to inner and outer satisfaction is right in front of you, our products can support you and provide you with the endless, positive energy of the universe.",
+        "latest_video_at": "2026-12-02T16:23:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCJZlz2i2GPsxTB0akYYW2bQ",
+      "external_id": "UCJZlz2i2GPsxTB0akYYW2bQ",
+      "name": "Derek Decoded",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCJZlz2i2GPsxTB0akYYW2bQ",
+      "discovered_on": "2026-12-03",
+      "score": 60.91,
+      "metrics": {
+        "subscribers": 8360,
+        "total_views": 598416,
+        "video_count": 306,
+        "avg_views_per_video": 1955.61,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "KjpI_BO80sM",
+            "title": "MOTS-c 3x a Week? Here&#39;s Where It Came From #shorts",
+            "description": "MOTS-c 3x a week — where did it actually come from? A 2021 mouse study gave MOTS-c daily for 8 weeks. Only after that did ...",
+            "published_at": "2026-12-02T13:00:13Z",
+            "url": "https://www.youtube.com/watch?v=KjpI_BO80sM"
+          }
+        ],
+        "channel_description": "Peptide Price Tool ⬇️\ndereklifts.com\n",
+        "latest_video_at": "2026-12-02T13:00:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:e3d00d18272cc9cdbddd",
+      "external_id": "e3d00d18272cc9cdbddd",
+      "name": "joanv",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
+      "discovered_on": "2026-12-03",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/maksym_andr"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Checking an AI's homework"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:508e78b71b9cf187ad69",
+      "external_id": "508e78b71b9cf187ad69",
+      "name": "joshlandes",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/GSC2PbQDiuXz3t9gz/announcing-the-short-timelines-orientation-fund",
+      "discovered_on": "2026-12-03",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Announcing the Short Timelines Orientation Fund"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:574d757da01ba3f0685b",
+      "external_id": "574d757da01ba3f0685b",
+      "name": "Robert F. Trager",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/how-slow-ai-race",
+      "discovered_on": "2026-12-03",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "How to Slow the AI Race"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:475201b8bd9dc8376851",
+      "external_id": "475201b8bd9dc8376851",
+      "name": "Nadja Flechner",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/RydL9hcCDaiLAqX5E/when-will-it-become-safe-to-defer-to-ai",
+      "discovered_on": "2026-12-03",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "When will it become safe to defer to AI?"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:e1e75b49c9be2fcf4220",
+      "external_id": "e1e75b49c9be2fcf4220",
+      "name": "Jackson Mowatt Gok",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/aBjTPLiXGSZnvk4oQ/looping-increases-no-cot-time-horizons-and-cot-horizons-even",
+      "discovered_on": "2026-12-03",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Looping increases no-CoT time horizons (and CoT horizons even more)"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCVhjCQ4dyWng7OTPLJ718jw",
       "external_id": "UCVhjCQ4dyWng7OTPLJ718jw",

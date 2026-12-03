@@ -2,19 +2,133 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "blockchain_crypto",
   "topic_label": "Blockchain and Crypto",
-  "updated_at": "2026-12-02T10:32:11Z",
+  "updated_at": "2026-12-03T10:31:41Z",
   "new_this_run": 3,
-  "total_influencers": 924,
+  "total_influencers": 927,
   "run_summary": {
-    "run_started_at": "2026-12-02T10:31:20Z",
-    "candidate_count": 33,
-    "existing_count": 921,
+    "run_started_at": "2026-12-03T10:31:27Z",
+    "candidate_count": 38,
+    "existing_count": 924,
     "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC-sdNDpQOIZM0vBt6D8Hw8A",
+      "external_id": "UC-sdNDpQOIZM0vBt6D8Hw8A",
+      "name": "Badan Siber dan Sandi Negara",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UC-sdNDpQOIZM0vBt6D8Hw8A",
+      "discovered_on": "2026-12-03",
+      "score": 65.41,
+      "metrics": {
+        "subscribers": 24500,
+        "total_views": 3160854,
+        "video_count": 918,
+        "avg_views_per_video": 3443.2,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "crypto regulation"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "crypto regulation",
+            "video_id": "lRBZsGAyHB0",
+            "title": "Bangun Ketahanan Siber Nasional melalui Dialog dan Aspirasi Daerah",
+            "description": "Siberman ! Dalam rangka memperkuat substansi Rancangan Undang-Undang tentang Keamanan dan Ketahanan Siber (RUU ...",
+            "published_at": "2026-12-03T07:11:05Z",
+            "url": "https://www.youtube.com/watch?v=lRBZsGAyHB0"
+          }
+        ],
+        "channel_description": "YouTube Resmi Badan Siber dan Sandi Negara (BSSN)\nKeamanan Siber | Persandian\n",
+        "latest_video_at": "2026-12-03T07:11:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCT2_gFQD6bLnSFheHlBtxUg",
+      "external_id": "UCT2_gFQD6bLnSFheHlBtxUg",
+      "name": "Andrea Landriani - Crypto Finanza",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UCT2_gFQD6bLnSFheHlBtxUg",
+      "discovered_on": "2026-12-03",
+      "score": 64.7,
+      "metrics": {
+        "subscribers": 29700,
+        "total_views": 3283355,
+        "video_count": 1728,
+        "avg_views_per_video": 1900.09,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "RWA tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "RWA tokenization",
+            "video_id": "1iRYJmmqwP8",
+            "title": "+10.000% su XRP: il dettaglio che nessuno dice #shorts #xrp #rwa",
+            "description": "Il volume degli asset reali tokenizzati sull'XRP Ledger è salito del 9.578% in 30 giorni (RWA.xyz). Ma quasi tutto arriva da un solo ...",
+            "published_at": "2026-12-02T11:30:39Z",
+            "url": "https://www.youtube.com/watch?v=1iRYJmmqwP8"
+          }
+        ],
+        "channel_description": "Bitcoin, criptovalute, finanza e mercati spiegati in modo semplice, concreto e senza inutili promesse.\n\nIo sono Andrea Landriani e in questo canale trovi:\n\n• Analisi e aggiornamenti su Bitcoin e altcoin\n• News dal mondo crypto\n• Analisi macroeconomiche e dei mercati finanziari\n• Strategie di investimento e gestione del rischio\n• Tutorial su exchange, wallet e strumenti finanziari\n\nL’obiettivo è aiutarti a comprendere meglio i mercati, gestire il capitale con maggiore consapevolezza e costruire una strategia orientata al lungo periodo.\n\n🔔 Iscriviti e attiva le notifiche per non perdere i prossimi aggiornamenti.\n\n📊 Entra nel Club degli Investitori:\nhttps://andrealandriani.it/club-degli-investitori/\n\n📲 Telegram ufficiale:\nhttps://t.me/andrealandrianiofficial\n\nI contenuti hanno finalità esclusivamente informative ed educative e non costituiscono consulenza finanziaria.\n",
+        "latest_video_at": "2026-12-02T11:30:39Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:e397204dd7769ea6b8e9",
+      "external_id": "e397204dd7769ea6b8e9",
+      "name": "Raj Kamal",
+      "platform": "rss_author",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "discovered_on": "2026-12-03",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UC1BCNwXAHuCWKzRlwv72DHQ",
       "external_id": "UC1BCNwXAHuCWKzRlwv72DHQ",

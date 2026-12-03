@@ -2,19 +2,589 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-02T10:31:47Z",
-  "new_this_run": 17,
-  "total_influencers": 1348,
+  "updated_at": "2026-12-03T10:31:36Z",
+  "new_this_run": 13,
+  "total_influencers": 1361,
   "run_summary": {
-    "run_started_at": "2026-12-02T10:31:20Z",
-    "candidate_count": 27,
-    "existing_count": 1331,
-    "selected_new_count": 17,
+    "run_started_at": "2026-12-03T10:31:27Z",
+    "candidate_count": 21,
+    "existing_count": 1348,
+    "selected_new_count": 13,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCSL8R_ylHW3XHetSPoBPRRg",
+      "external_id": "UCSL8R_ylHW3XHetSPoBPRRg",
+      "name": "this guy's garage",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCSL8R_ylHW3XHetSPoBPRRg",
+      "discovered_on": "2026-12-03",
+      "score": 71.47,
+      "metrics": {
+        "subscribers": 73700,
+        "total_views": 11444559,
+        "video_count": 951,
+        "avg_views_per_video": 12034.24,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "iMp8zPiNQsw",
+            "title": "Social Media Censorship: Miller on the  Bill That Can Censor Lawful Speech",
+            "description": "Social Media Censorship: The Free Speech Hearing Liberals Hoped You Wouldn't See Watch as Minister Marc Miller and friends ...",
+            "published_at": "2026-12-02T14:16:58Z",
+            "url": "https://www.youtube.com/watch?v=iMp8zPiNQsw"
+          }
+        ],
+        "channel_description": "around here i like to fix junk,drive junk ,race junk and occasionally hurt some feelings with the junk i drive while having a little fun doing it...\nso you will see me fixing my junk or help someone else fix their junk .  \n\nAbout me:\nFirst: I am a traumatic brain injury survivor and this YouTube channel is what I consider therapy.  \n\n\njunk is a term of endearment for old cars, truck ,motorhomes, you name it, if it is old and cool I'll drive it \nfix it , and most of all, have fun with it!",
+        "latest_video_at": "2026-12-02T14:16:58Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCi369jkK9Ro-MrElPQzuqkw",
+      "external_id": "UCi369jkK9Ro-MrElPQzuqkw",
+      "name": "AI Unboxed",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCi369jkK9Ro-MrElPQzuqkw",
+      "discovered_on": "2026-12-03",
+      "score": 70.38,
+      "metrics": {
+        "subscribers": 86300,
+        "total_views": 233506,
+        "video_count": 40,
+        "avg_views_per_video": 5837.65,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "yw18OBhH7Nk",
+            "title": "Buffer Alternative 2026: Is OneUp Worth a Closer Look?",
+            "description": "Searching for a Buffer alternative to manage your social media activities? In this video, we explore OneUp, a social media ...",
+            "published_at": "2026-12-02T13:06:32Z",
+            "url": "https://www.youtube.com/watch?v=yw18OBhH7Nk"
+          }
+        ],
+        "channel_description": "Welcome to AI Unboxed — where we open up the world of AI and show you what’s actually useful.\n\nDiscover AI tools through hands-on reviews, step-by-step tutorials, and practical comparisons. From ChatGPT, Claude, and Gemini to AI video generators, design tools, and automation, we test what these tools can do and how you can use them.\n\nWhether you’re a creator, entrepreneur, or simply curious about AI, you’ll find clear explanations and ideas to help you create more and save time.\n\nSubscribe and discover what’s inside.\n\nBusiness & Collaboration:\n📧  collab@aipromo.ai\nOfficial website: https://go.aipromo.ai/unboxed\n💬  WhatsApp: +1 (352) 722-6361\nTelegram: https://t.me/AiPromoOfficial\n",
+        "latest_video_at": "2026-12-02T13:06:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC1ED4fuuXo07MoobImXavaQ",
+      "external_id": "UC1ED4fuuXo07MoobImXavaQ",
+      "name": "Krayden's Right News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC1ED4fuuXo07MoobImXavaQ",
+      "discovered_on": "2026-12-03",
+      "score": 70.2,
+      "metrics": {
+        "subscribers": 70900,
+        "total_views": 17337762,
+        "video_count": 2459,
+        "avg_views_per_video": 7050.74,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "qHCfO9RqgWU",
+            "title": "End of Free Speech? Journalist Passport Taken Away for Criticizing Zelensky | Stand on Guard",
+            "description": "Irish journalist describes his ordeal from Hell as he is sanctioned by the European Union, with this bank account frozen and ...",
+            "published_at": "2026-12-02T15:27:09Z",
+            "url": "https://www.youtube.com/watch?v=qHCfO9RqgWU"
+          }
+        ],
+        "channel_description": "Krayden's Right News (KRN) with David Krayden is a channel providing commentary on current events & entertainment. \n\nWELCOME TO KRAYDEN'S RIGHT: @KraydensRightNews\n\nSend story tips to Tips@kraydensrightnews.com\n\nJoin my FREE Newsletter: http://www.kraydensrightnews.com/\n\nSTAND ON GUARD WITH DAVID KRAYDEN PODCAST: Join this original podcast to explore current events & commentary you won't hear anywhere else. https://youtube.com/playlist?list=PL11_M_GDai1D1F35tiYv7pBTcFhe4x1iK\n\nTHE SHORT SHIFT POLITICAL CLIPS: \n\nINTERVIEWS BY DAVID KRAYDEN: Interviews w/courageous people.\n\nIN THE LOUNGE PODCAST: David Krayden sings & provides commentary on Frank Sinatra & great American songbook faves. \n",
+        "latest_video_at": "2026-12-02T15:27:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCc5bKcABu7kLfZflAH1K73w",
+      "external_id": "UCc5bKcABu7kLfZflAH1K73w",
+      "name": "Josh Rimer",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCc5bKcABu7kLfZflAH1K73w",
+      "discovered_on": "2026-12-03",
+      "score": 69.68,
+      "metrics": {
+        "subscribers": 41800,
+        "total_views": 13837078,
+        "video_count": 1187,
+        "avg_views_per_video": 11657.18,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "zkYCC9V59ao",
+            "title": "LGBTQ+ Alternative to Big Social Media 🏳️‍🌈",
+            "description": "It's not me, it's you After years of you hiding my posts and showing me ads for things I said out loud once, I've moved on.",
+            "published_at": "2026-12-02T15:00:24Z",
+            "url": "https://www.youtube.com/watch?v=zkYCC9V59ao"
+          }
+        ],
+        "channel_description": "Hi, I'm Josh and I’m an award-winning travel content creator!\n\n2026: Confluence Awards winner: Travel\r\n2025 TBEX Awards finalist: Short Form Video\r\n2024 GayCities winner: Travel Content Creator\n\nI also previously had the title of Mr. Gay Canada in 2019!\n\nI produce and host interstitial episodes that air on OUTtv, Canada's national LGBT+ TV station that reaches 1.2 million 2SLGBTQ+ Canadians. My show is called \"Josh Rimer Travels' and it airs every day for Canadian viewers.\n\nHere on my YouTube channel I showcase many of the LGBTQ-friendly destinations (and resorts/hotels) that I visit and other cool experiences for my community (and allies). Subscribe to see where I go next and follow me on other social media to keep in touch (I also share photos on Instagram)!\n\nYou can find details on my trips, along with travel tips, on my blog at JoshRimer.com\n",
+        "latest_video_at": "2026-12-02T15:00:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC8ZBuCch189X0w7kikAvUDg",
+      "external_id": "UC8ZBuCch189X0w7kikAvUDg",
+      "name": "Politiscape",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC8ZBuCch189X0w7kikAvUDg",
+      "discovered_on": "2026-12-03",
+      "score": 69.32,
+      "metrics": {
+        "subscribers": 49900,
+        "total_views": 8805483,
+        "video_count": 1143,
+        "avg_views_per_video": 7703.83,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "Q5wu6kAtnEw",
+            "title": "Trump Tries To Censor Fox News... And They AREN&#39;T HAVING IT!",
+            "description": "Donald Trump has criticized democrats for \"renaming things\" for years now, but is now saying he will mandate \"Artificial ...",
+            "published_at": "2026-12-02T11:00:07Z",
+            "url": "https://www.youtube.com/watch?v=Q5wu6kAtnEw"
+          }
+        ],
+        "channel_description": "Dumb Liberal. Smart Politics.",
+        "latest_video_at": "2026-12-02T11:00:07Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCH9otjtAolQTjMyUf8vJ36Q",
+      "external_id": "UCH9otjtAolQTjMyUf8vJ36Q",
+      "name": "Recht voor Allen",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCH9otjtAolQTjMyUf8vJ36Q",
+      "discovered_on": "2026-12-03",
+      "score": 63.85,
+      "metrics": {
+        "subscribers": 4730,
+        "total_views": 690863,
+        "video_count": 411,
+        "avg_views_per_video": 1680.93,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/rechtvoorallenlive",
+        "youtube": "https://www.youtube.com/@RechtvoorAllen"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "zcby8lrh9z8",
+            "title": "De EU-censuurmachine slaat weer toe | Vrijplaats",
+            "description": "Recht voor Allen, Jouw bron voor nieuws en commentaar over recht, politiek en idealen. De Europese Unie heeft opnieuw een ...",
+            "published_at": "2026-12-02T19:00:24Z",
+            "url": "https://www.youtube.com/watch?v=zcby8lrh9z8"
+          }
+        ],
+        "channel_description": "De redactie van Recht voor Allen bestaat uit:\n* Marco van Duijn, advocaat bij Utopie advocaten in Den Haag en programmamaker\n* Chris de Ploeg, schrijver , spreker en programmamaker.\n* Guido van Leemput, schrijver en vredesactivist.\n* Robert van de Ridder is verantwoordelijk voor de techniek.\n* Recht voor Allen is altijd op zoek naar nieuwe teamleden voor zowel de redactie als de techniek. \n* Disclaimer: Geuite meningen zijn altijd persoonlijke meningen. Wij berichten vanuit een ondogmatisch, vrijzinnig en  postkapitalistisch perspectief.\n\n* Doneren: http://rechtvoorallen.nl\n* Abonneren op nieuwsbrief: kijk@rechtvoorallen.nl\n* YouTube: https://www.youtube.com/@RechtvoorAllen\n* Rumble: https://rumble.com/user/RechtvoorAllen\n* Facebook: https://www.facebook.com/profile.php?id=61565508696884\n* Podcast: https://rechtvoorallen.podbean.com/\n* Instagram: https://www.instagram.com/rechtvoorallenlive/\n* Telegram: https://t.me/rechtvoorallen\n* Website: http://www.rechtvoorallen.nl\n",
+        "latest_video_at": "2026-12-02T19:00:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCOHchxgtjU0o9T2XNUV9EhA",
+      "external_id": "UCOHchxgtjU0o9T2XNUV9EhA",
+      "name": "Steh Papaiano",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCOHchxgtjU0o9T2XNUV9EhA",
+      "discovered_on": "2026-12-03",
+      "score": 63.52,
+      "metrics": {
+        "subscribers": 26700,
+        "total_views": 152261,
+        "video_count": 119,
+        "avg_views_per_video": 1279.5,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "IGCVB-w5I3g",
+            "title": "🔇 FUI CENSURADA DENUNCIANDO A CENSURA | Steh Papaiano",
+            "description": "Trinta minutos. Foi o tempo que levou para o vídeo da Steh sobre o projeto de lei que aumenta o controle do Estado na internet ...",
+            "published_at": "2026-12-02T20:30:11Z",
+            "url": "https://www.youtube.com/watch?v=IGCVB-w5I3g"
+          }
+        ],
+        "channel_description": "Aguardem...\nAlgo novo vem ai!\n\nToda semana: vídeos curtos sobre o que está em alta em Brasília e documentários longos que desmontam os mitos da esquerda, começando por...\n_______________________________________________________________________\n\nSe você cansou de ser feito de trouxa, inscreva-se. Eu volto... de novo!\n_______________________________________________________________________\n\nInstagram @spapaiano · TikTok @stehpapaiano · X @Steh_Papaiano\n_______________________________________________________________________\n\n“E disse-me: A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza. De boa vontade, pois, me gloriarei nas minhas fraquezas, para que em mim habite o poder de Cristo. Pelo que sinto prazer nas fraquezas, nas injúrias, nas necessidades, nas perseguições, nas angústias por amor de Cristo. Porque quando estou fraco, então sou forte.”\n2 Coríntios 12:9-10\n",
+        "latest_video_at": "2026-12-02T20:30:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzqKTf1Eyhr2-dnXqG3ZmmQ",
+      "external_id": "UCzqKTf1Eyhr2-dnXqG3ZmmQ",
+      "name": "PORTAL FALA TRICOLOR",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzqKTf1Eyhr2-dnXqG3ZmmQ",
+      "discovered_on": "2026-12-03",
+      "score": 62.92,
+      "metrics": {
+        "subscribers": 12300,
+        "total_views": 1457826,
+        "video_count": 2022,
+        "avg_views_per_video": 720.98,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "ozii1PaeHDk",
+            "title": "Mídia alternativa: humildade ou ego nas arquibancadas?",
+            "description": "",
+            "published_at": "2026-12-02T23:20:56Z",
+            "url": "https://www.youtube.com/watch?v=ozii1PaeHDk"
+          },
+          {
+            "query": "alternative media",
+            "video_id": "Eri3iN37Ni0",
+            "title": "Por que é difícil vender patrocínio às mídias alternativas",
+            "description": "",
+            "published_at": "2026-12-02T23:18:15Z",
+            "url": "https://www.youtube.com/watch?v=Eri3iN37Ni0"
+          }
+        ],
+        "channel_description": "DEUS NO CONTROLE DE TUDO.\nO PORTAL FALA TRICOLOR é um canal dedicado ao Fortaleza Esporte Clube, com foco em lives diárias e podcast semanal, trazendo debates, análises, notícias, pré-jogos e pós-jogos do Tricolor de Aço.\n\nAqui a torcida participa ativamente, opina ao vivo e acompanha tudo sobre o Leão do Pici com conteúdo direto, linguagem popular e muita paixão pelo Fortaleza. Nossas lives são um ponto de encontro da nação tricolor, e o podcast aprofunda os principais temas da semana com informação e opinião.\n\n🔴🔵⚪ Portal Fala Tricolor — a voz da torcida em live e podcast.\n",
+        "latest_video_at": "2026-12-02T23:20:56Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCpCuxG0Z830grpNtTS6KzxQ",
+      "external_id": "UCpCuxG0Z830grpNtTS6KzxQ",
+      "name": "The News Man",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCpCuxG0Z830grpNtTS6KzxQ",
+      "discovered_on": "2026-12-03",
+      "score": 62.17,
+      "metrics": {
+        "subscribers": 4880,
+        "total_views": 7805638,
+        "video_count": 1055,
+        "avg_views_per_video": 7398.71,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "xDjRqsp3c-4",
+            "title": "Congress, Shiv Sena (UBT) or Independent? Rohit Pawar Keeps Political Options Open After NCP-SP Exit",
+            "description": "After resigning from his NCP (SP) party posts over the Delimitation Bill row, Rohit Pawar has kept his political options wide open.",
+            "published_at": "2026-12-03T08:11:03Z",
+            "url": "https://www.youtube.com/watch?v=xDjRqsp3c-4"
+          }
+        ],
+        "channel_description": "📰 Delivering the stories that matter\n🎭 News | Culture | Events | Food | Trends\n⚡ Bringing the city to your feed, unfiltered!\n📩 Got a tip? DM us!\n",
+        "latest_video_at": "2026-12-03T08:11:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCaw9yDJBEpl6zbfLwnr4Ebw",
+      "external_id": "UCaw9yDJBEpl6zbfLwnr4Ebw",
+      "name": "Alokito Protidin",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCaw9yDJBEpl6zbfLwnr4Ebw",
+      "discovered_on": "2026-12-03",
+      "score": 60.68,
+      "metrics": {
+        "subscribers": 8950,
+        "total_views": 5511137,
+        "video_count": 3445,
+        "avg_views_per_video": 1599.75,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "1p4vsgqwkjs",
+            "title": "১০ দিনে ৩ ফোনকল, বন্ধ ৩ প্রতিবেদন! গণমাধ্যমের স্বাধীনতা নিয়ে নতুন বিতর্ক | Media Freedom",
+            "description": "১০ দিনে ৩ ফোনকল, বন্ধ ৩ প্রতিবেদন! গণমাধ্যমের স্বাধীনতা নিয়ে নতুন ...",
+            "published_at": "2026-12-02T13:00:47Z",
+            "url": "https://www.youtube.com/watch?v=1p4vsgqwkjs"
+          }
+        ],
+        "channel_description": "Welcome to Alokito Protidin. We are a reliable digital platform for objective news and healthy entertainment. Our main goal is to present the latest news, politics, economy, sports and current events from home and abroad quickly and accurately.\n\n🎯Our Mission:\nThe power of information in building a well-ordered society is immense. We believe in providing accurate news that will enlighten the society. No rumors, just our journey on the path of truth.\n\n🔔Stay connected with us:\nSubscribe to our channel to get updates first and stay tuned by pressing the bell icon.\n\n📧Contact and Social Media:\nFacebook Page: https://www.facebook.com/profile.php?id=61552411782794\n\nWebsite: https://www.alokitoprotidin.com\n\nEmail: info.alokitoprotidin@gmail.com\n\n#AlokitoProtidin #BanglaNews #OnlineNews #MultimediaJournalism #BangladeshNews\n",
+        "latest_video_at": "2026-12-02T13:00:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCYPjXCoz95i0_1lN-Ce8vA",
+      "external_id": "UCCYPjXCoz95i0_1lN-Ce8vA",
+      "name": "Tripura Time 24",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCCYPjXCoz95i0_1lN-Ce8vA",
+      "discovered_on": "2026-12-03",
+      "score": 59.21,
+      "metrics": {
+        "subscribers": 4480,
+        "total_views": 1106453,
+        "video_count": 517,
+        "avg_views_per_video": 2140.14,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "X7Ap7a8v0YM",
+            "title": "Karbook BJP News 🔥 20 Independent VC Winners Rejoin BJP, 13 More Expected | Tripura Politics",
+            "description": "Karbook BJP News 20 Independent VC Winners Rejoin BJP, 13 More Expected | Tripura Politics Big political development in ...",
+            "published_at": "2026-12-03T09:46:10Z",
+            "url": "https://www.youtube.com/watch?v=X7Ap7a8v0YM"
+          }
+        ],
+        "channel_description": "Welcome to Tripura Time 24 – Voice of Twipra 🎤📰\n\nWe bring you the latest news and updates from Tripura — covering politics, society, culture, and community issues in the indigenous heartland of Twipra.\n\nAt Tripura Time 24, our mission is to give voice to the indigenous people of Tripura, highlighting:\n✔ Tripura political news\n✔ Tribal rights, community issues & rural development\n✔ Kokborok & Tripuri cultural updates\n✔ Local events, conferences, and social programs\n✔ Breaking news and ground reports from villages & towns\n\n📌 Stay updated with authentic, reliable, and community-driven journalism.\n\n🔔 Subscribe today to Tripura Time 24 and never miss:\nDaily Tripura breaking news\nPolitical movements & indigenous struggles\nCultural celebrations & traditions of Tripuri people\nExclusive coverage from remote tribal villages\n\n🌐 Connect with us:\n👉 Facebook: \n👉 Website: https://www.tripuratime24.com/\n\n#tripuratime24 #TripuraNews #Kokborok #Twipra #TripuraPolitics #IndigenousNews\n",
+        "latest_video_at": "2026-12-03T09:46:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCIXztrItPKChW9H_QLjaevQ",
+      "external_id": "UCIXztrItPKChW9H_QLjaevQ",
+      "name": "Pawww Cast",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCIXztrItPKChW9H_QLjaevQ",
+      "discovered_on": "2026-12-03",
+      "score": 55.12,
+      "metrics": {
+        "subscribers": 2480,
+        "total_views": 563520,
+        "video_count": 760,
+        "avg_views_per_video": 741.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "aDeCK6U4cWg",
+            "title": "¡Netflix censura MÚSICA! ¡Dicen que es &#39;demasiado fuerte&#39;! #shorts",
+            "description": "La censura en la música y las noticias plantea una pregunta: ¿cómo influyen las series de Netflix en las historias que contamos?",
+            "published_at": "2026-12-03T02:59:37Z",
+            "url": "https://www.youtube.com/watch?v=aDeCK6U4cWg"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-03T02:59:37Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCMuKl3pVuW6DqXE9RM7efWg",
+      "external_id": "UCMuKl3pVuW6DqXE9RM7efWg",
+      "name": "The Female Forward Podcast ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCMuKl3pVuW6DqXE9RM7efWg",
+      "discovered_on": "2026-12-03",
+      "score": 55.0,
+      "metrics": {
+        "subscribers": 2110,
+        "total_views": 433799,
+        "video_count": 493,
+        "avg_views_per_video": 879.92,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "cgizZ1jMrrg",
+            "title": "Nidhi on Women in Journalism, Media Freedom &amp; the Cost of Ambition",
+            "description": "What happens when the media faces pressure, journalists are afraid to question power, and women are judged differently in the ...",
+            "published_at": "2026-12-02T12:08:46Z",
+            "url": "https://www.youtube.com/watch?v=cgizZ1jMrrg"
+          }
+        ],
+        "channel_description": "Femme Forward is a groundbreaking women’s empowerment initiative dedicated to uplifting, inspiring, and celebrating women from all walks of life. Through powerful conversations, heartfelt stories, and actionable insights, we create a safe space for women to grow, thrive, and embrace their true potential. Our podcast dives deep into topics like self-love, leadership, breaking societal barriers, and building a supportive community that champions inclusivity and equality.\n\nJoin us as we amplify women’s voices, challenge norms, and pave the way for a more equitable world. Whether you’re here to learn, share, or simply feel inspired, Femme Forward is your go-to destination for empowerment and growth.\n\n🔔Subscribe now and be part of a movement that’s changing the narrative for women everywhere!\n🔗 Follow us on Instagram for exclusive updates, behind-the-scenes content, and inspiring highlights: @femmeforward___\n\n",
+        "latest_video_at": "2026-12-02T12:08:46Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCOwtpxZT8kXYfoj0W4XBrjw",
       "external_id": "UCOwtpxZT8kXYfoj0W4XBrjw",

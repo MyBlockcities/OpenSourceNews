@@ -2,19 +2,154 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-02T10:32:14Z",
-  "new_this_run": 5,
-  "total_influencers": 694,
+  "updated_at": "2026-12-03T10:31:44Z",
+  "new_this_run": 3,
+  "total_influencers": 697,
   "run_summary": {
-    "run_started_at": "2026-12-02T10:31:20Z",
-    "candidate_count": 13,
-    "existing_count": 689,
-    "selected_new_count": 5,
+    "run_started_at": "2026-12-03T10:31:27Z",
+    "candidate_count": 9,
+    "existing_count": 694,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC_9tc3bcu8duUgPlPyK5P_Q",
+      "external_id": "UC_9tc3bcu8duUgPlPyK5P_Q",
+      "name": "Dra. Nydia Di Paula",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC_9tc3bcu8duUgPlPyK5P_Q",
+      "discovered_on": "2026-12-03",
+      "score": 70.82,
+      "metrics": {
+        "subscribers": 32500,
+        "total_views": 5395825,
+        "video_count": 193,
+        "avg_views_per_video": 27957.64,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "laxPt7aHyRo",
+            "title": "BPC-157 e a CICATRIZAÇÃO: o que os ESTUDOS REAIS Dizem sobre esse PEPTÍDEO | DESCUBRA AGORA",
+            "description": "O BPC-157 e a cicatrização são ciência de verdade ou marketing? Descubra o que os estudos em tendão e intestino realmente ...",
+            "published_at": "2026-12-02T22:30:21Z",
+            "url": "https://www.youtube.com/watch?v=laxPt7aHyRo"
+          }
+        ],
+        "channel_description": "Seja bem vindo ao canal da Dra. Nydia di Paula! 🧬✨\n\nAqui você vai encontrar conteúdos pensados para te ajudar a viver mais e melhor, com foco em emagrecimento, saúde e qualidade de vida baseados em ciência real e no seu próprio DNA.\n\nA Dra. Nydia une medicina de precisão, medicina personalizada e medicina integrativa para trazer informações, dicas e reflexões que fazem sentido pra sua rotina: como emagrecer de forma segura, uso e riscos do Mounjaro, qualidade do sono, energia e disposição no dia a dia, saúde feminina e masculina, mentalidade e alimentação correta. 🩺💊\n\nTudo pensado para que você entenda seu corpo de verdade e tome decisões mais conscientes sobre sua saúde, sempre com segurança e responsabilidade em primeiro lugar.\n\nSe você busca mais longevidade, energia e qualidade de vida, esse é o seu lugar! 💛\n\n📌 Se inscreva no canal e ative o sininho 🔔 para não perder nenhum conteúdo novo. Toda semana tem novidade por aqui te esperando!\n",
+        "latest_video_at": "2026-12-02T22:30:21Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCDhIK70x3zBNG8XaotOZ1jQ",
+      "external_id": "UCDhIK70x3zBNG8XaotOZ1jQ",
+      "name": "Андрей Гострый",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCDhIK70x3zBNG8XaotOZ1jQ",
+      "discovered_on": "2026-12-03",
+      "score": 66.95,
+      "metrics": {
+        "subscribers": 14800,
+        "total_views": 1349179,
+        "video_count": 95,
+        "avg_views_per_video": 14201.88,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "tS8GBYlONM8",
+            "title": "Почему вам не хочется секса? Биохимия сексуального влечения",
+            "description": "Тот самый пост про тестостерон в моем Telegram-канале → https://t.me/andreygostryy/934 Мастер-класс «Пептидная ...",
+            "published_at": "2026-12-02T14:15:23Z",
+            "url": "https://www.youtube.com/watch?v=tS8GBYlONM8"
+          }
+        ],
+        "channel_description": "👇 Больше о здоровье без цензуры в моём Telegram-канале\n\nАндрей Гострый — врач общей практики и превентивной антивозрастной медицины с 30-летним стажем.\n\nОснователь крупнейшего института превентивной медицины PreventAge, обучающего врачей anti-age и интегративному подходу.\n\nЗавление в Роскомнадзор № 8136574169\n",
+        "latest_video_at": "2026-12-02T14:15:23Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCqESlyzSWJr4GpW52XDRaOg",
+      "external_id": "UCqESlyzSWJr4GpW52XDRaOg",
+      "name": "My Mounjaro Journey",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCqESlyzSWJr4GpW52XDRaOg",
+      "discovered_on": "2026-12-03",
+      "score": 57.37,
+      "metrics": {
+        "subscribers": 2740,
+        "total_views": 1681439,
+        "video_count": 923,
+        "avg_views_per_video": 1821.71,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "7QK0Rjft11o",
+            "title": "I Found 30MG Tirzepatide … I COMPLETELY FORGOT I HAD! #Mounjaro #MounjaroJourney #GLP1 #Tirzepatide",
+            "description": "I was getting ready to restart Retatrutide, but then I made a discovery I wasn't expecting… I'd completely forgotten I had 10 x 30mg ...",
+            "published_at": "2026-12-03T07:00:08Z",
+            "url": "https://www.youtube.com/watch?v=7QK0Rjft11o"
+          }
+        ],
+        "channel_description": "Welcome back to my channel.\n\nI take you through my journey on Mounjaro and share my honest weight loss journey. I’ll talk about my starting weight, weekly progress, side effects, and how I’m feeling both physically and mentally.\n\n If you’re curious about using Mounjaro for weight loss or considering starting it yourself, this video gives you a real-life look at what to expect in the first month. Follow along for tips, motivation, and updates as I continue my journey!\n\n#Mounjaro #WeightLossJourney #OzempicAlternative #WeightLossResults #Biohacking #Biohack",
+        "latest_video_at": "2026-12-03T07:00:08Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCffgbZCo4l5awQn4BfuEHXA",
       "external_id": "UCffgbZCo4l5awQn4BfuEHXA",
