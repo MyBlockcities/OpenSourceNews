@@ -2,19 +2,141 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-04T10:25:47Z",
-  "new_this_run": 5,
-  "total_influencers": 484,
+  "updated_at": "2026-12-05T10:25:01Z",
+  "new_this_run": 3,
+  "total_influencers": 487,
   "run_summary": {
-    "run_started_at": "2026-12-04T10:25:42Z",
-    "candidate_count": 39,
-    "existing_count": 479,
-    "selected_new_count": 5,
+    "run_started_at": "2026-12-05T10:24:56Z",
+    "candidate_count": 43,
+    "existing_count": 484,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCEusoj7GZkHtEB4MX0EWbTA",
+      "external_id": "UCEusoj7GZkHtEB4MX0EWbTA",
+      "name": "Michael Farris (Coffee and a Mike)",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UCEusoj7GZkHtEB4MX0EWbTA",
+      "discovered_on": "2026-12-05",
+      "score": 67.18,
+      "metrics": {
+        "subscribers": 30600,
+        "total_views": 5030372,
+        "video_count": 884,
+        "avg_views_per_video": 5690.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "property tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "property tokenization",
+            "video_id": "rXft_I8450I",
+            "title": "Tokenization: You Will Not Own Private Property - Wendy Williamson",
+            "description": "Watch the FULL EPISODE ad-free/early on here: https://youtu.be/C4Rc6vv43H8?si=ibnT_CaGW64BXD8r Wendy Williamson is ...",
+            "published_at": "2026-12-04T22:18:17Z",
+            "url": "https://www.youtube.com/watch?v=rXft_I8450I"
+          }
+        ],
+        "channel_description": "Become a Member on YouTube to watch every episode ad-free or on Substack: https://coffeeandamike.substack.com/\n\n",
+        "latest_video_at": "2026-12-04T22:18:17Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC0ZzGfRoM3c6ADOV4pidVDw",
+      "external_id": "UC0ZzGfRoM3c6ADOV4pidVDw",
+      "name": "딜사이트 미디어",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UC0ZzGfRoM3c6ADOV4pidVDw",
+      "discovered_on": "2026-12-05",
+      "score": 60.07,
+      "metrics": {
+        "subscribers": 3570,
+        "total_views": 2969505,
+        "video_count": 2716,
+        "avg_views_per_video": 1093.34,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "real estate tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "real estate tokenization",
+            "video_id": "Z9U1R3GozF4",
+            "title": "&quot;앞으로 모든 것이 토큰화됩니다&quot; 손흥민의 왼발부터 BTS 저작권, 로봇의 미래 수익까지 투자하는 시대(by. &#39;머니토큰&#39; 저자 정구태 인피닛블록 대표)",
+            "description": "\"앞으로 모든 것이 토큰화됩니다\" 손흥민의 왼발부터 BTS 저작권, 로봇의 미래 수익까지 투자하는 시대 (by. '머니토큰' 저자 정구태 ...",
+            "published_at": "2026-12-05T05:32:50Z",
+            "url": "https://www.youtube.com/watch?v=Z9U1R3GozF4"
+          },
+          {
+            "query": "real estate tokenization",
+            "video_id": "CTuzg5Tb8Qs",
+            "title": "&quot;지금은 1996년 인터넷 등장 때와 같습니다&quot; 주식·부동산·화폐까지 뒤바꿀 토큰화 혁명(by. &#39;머니토큰&#39; 저자 정구태 인피닛블록 대표)",
+            "description": "\"지금은 1996년 인터넷 등장 때와 같습니다\" 주식·부동산·화폐까지 뒤바꿀 토큰화 혁명 (by. '머니토큰' 저자 정구태 인피닛블록 대표) ...",
+            "published_at": "2026-12-05T05:31:34Z",
+            "url": "https://www.youtube.com/watch?v=CTuzg5Tb8Qs"
+          }
+        ],
+        "channel_description": "딜사이트(Dealsite)는 새로운 시각으로 투자에 대한 혜안을 제공하는 자본시장 전문 미디어입니다.\n",
+        "latest_video_at": "2026-12-05T05:32:50Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:20122abb75872f9990c1",
+      "external_id": "20122abb75872f9990c1",
+      "name": "Cheyenne Ligon",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "discovered_on": "2026-12-05",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCRuBazmeemnM7yQAeWOT-DA",
       "external_id": "UCRuBazmeemnM7yQAeWOT-DA",

@@ -2,19 +2,551 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-04T10:25:50Z",
-  "new_this_run": 9,
-  "total_influencers": 1370,
+  "updated_at": "2026-12-05T10:25:04Z",
+  "new_this_run": 12,
+  "total_influencers": 1382,
   "run_summary": {
-    "run_started_at": "2026-12-04T10:25:42Z",
-    "candidate_count": 14,
-    "existing_count": 1361,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-05T10:24:56Z",
+    "candidate_count": 24,
+    "existing_count": 1370,
+    "selected_new_count": 12,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCOCGPFW1UqPP9zdol7vEK1A",
+      "external_id": "UCOCGPFW1UqPP9zdol7vEK1A",
+      "name": "LA SÉPTIMA",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCOCGPFW1UqPP9zdol7vEK1A",
+      "discovered_on": "2026-12-05",
+      "score": 74.89,
+      "metrics": {
+        "subscribers": 85000,
+        "total_views": 40878825,
+        "video_count": 861,
+        "avg_views_per_video": 47478.31,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "NNX-A0jrTQA",
+            "title": "David Jiménez, sobre la censura mediática: &quot;Algo hemos contado en &#39;El director&#39; que no gusta&quot;",
+            "description": "LA SÉPTIMA Toda la actualidad. Todos los días. En directo Web: https://laseptima.com/ Instagram: ...",
+            "published_at": "2026-12-04T23:30:36Z",
+            "url": "https://www.youtube.com/watch?v=NNX-A0jrTQA"
+          }
+        ],
+        "channel_description": "Ya estamos aquí. Pon LA SÉPTIMA en el 7. Tus ideas son tuyas. La conversación es de todos.\n",
+        "latest_video_at": "2026-12-04T23:30:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCBI-yz2zXLXUgZRHA6mRnng",
+      "external_id": "UCBI-yz2zXLXUgZRHA6mRnng",
+      "name": "Samizdat ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCBI-yz2zXLXUgZRHA6mRnng",
+      "discovered_on": "2026-12-05",
+      "score": 74.75,
+      "metrics": {
+        "subscribers": 69500,
+        "total_views": 80820448,
+        "video_count": 5439,
+        "avg_views_per_video": 14859.43,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "DjtYfCwPOio",
+            "title": "#AnneLaureBonnel #JournalismeIndependant#Geopolitique #Reportage #Presidentielle2027 #Medias #Info",
+            "description": "",
+            "published_at": "2026-12-04T19:22:59Z",
+            "url": "https://www.youtube.com/watch?v=DjtYfCwPOio"
+          },
+          {
+            "query": "independent journalism",
+            "video_id": "WLs_50mWZQY",
+            "title": "#AnneLaureBonnel #JournalismeIndependant#Geopolitique #Reportage #Presidentielle2027 #Medias #Info",
+            "description": "",
+            "published_at": "2026-12-04T19:22:54Z",
+            "url": "https://www.youtube.com/watch?v=WLs_50mWZQY"
+          }
+        ],
+        "channel_description": "Décryptage des faits d’actualité \nRetrouvez-moi sur Tiktok aussi  @redgloss7",
+        "latest_video_at": "2026-12-04T19:22:59Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCB5vWCm1Nxuwq__XbIv0W4g",
+      "external_id": "UCB5vWCm1Nxuwq__XbIv0W4g",
+      "name": "BAAT CHEET BOARD ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCB5vWCm1Nxuwq__XbIv0W4g",
+      "discovered_on": "2026-12-05",
+      "score": 73.17,
+      "metrics": {
+        "subscribers": 37000,
+        "total_views": 20857009,
+        "video_count": 302,
+        "avg_views_per_video": 69062.94,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "6EvIBZ197T4",
+            "title": "मुफ्त में केवल झूठ मिलेगा, सच के लिए पैसे देने पड़ेंगे! Raghav Trivedi! #shorts #media",
+            "description": "क्या आप भी फ्री न्यूज़ देखकर सच जानने की उम्मीद कर रहे हैं?",
+            "published_at": "2026-12-04T14:16:44Z",
+            "url": "https://www.youtube.com/watch?v=6EvIBZ197T4"
+          }
+        ],
+        "channel_description": "Welcome to baat CHEET board! 🎙️\n\n​क्या आप कम समय में बेहतरीन जानकारी, मोटिवेशन और लाइफ-चेंजिंग सीख पाना चाहते हैं?\n\n​इस चैनल पर हम आपके लिए लाते हैं दुनिया और भारत के सबसे बेहतरीन पॉडकास्ट (Podcasts) के सबसे खास, नॉलेजेबल और इंस्पिरेशनल मोमेंट्स! 💡\n\n​यहाँ आपको मिलेगा:\n\n🎙️ Top Podcast Highlights & Viral Clips\n\n🚀 Business, Success & Mindset Lessons\n\n🧠 Daily Motivation & Self Improvement\n\n​📌 हर रोज़ कुछ नया सीखने और खुद को बेहतर बनाने के लिए चैनल को SUBSCRIBE ज़रूर करें! 🔔\n\n​📩 For Business / Contact: [baatcheetboard@gmail.com]\n\nNote: Is channel par use kiye gaye kuch video clips aur background music original creators ke ho sakte hain. Hum unka poora samman karte hain aur content ko Fair Use ke tehat educational/motivational purpose ke liye hi use karte hain. Kisi bhi inquiry ya credit ke liye aap humse [baatcheetboard@gmail.com] par contact kar sakte hain.",
+        "latest_video_at": "2026-12-04T14:16:44Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCg1lFiA9a561qxg5zWgmHrA",
+      "external_id": "UCg1lFiA9a561qxg5zWgmHrA",
+      "name": "Danger Cats",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCg1lFiA9a561qxg5zWgmHrA",
+      "discovered_on": "2026-12-05",
+      "score": 70.9,
+      "metrics": {
+        "subscribers": 65800,
+        "total_views": 10249819,
+        "video_count": 947,
+        "avg_views_per_video": 10823.46,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "O2C2tKbHRe0",
+            "title": "Pierre&#39;s Press Gala Roast? Internet Censorship In Canada, And MAiDs Expands To &#39;Mature Minors&#39; #020",
+            "description": "EXCLUSIVE PODCAST EPISODES patreon.com/dangercats69 Danger Cats Merch & Stand Up Tickets: https://www.",
+            "published_at": "2026-12-04T19:00:10Z",
+            "url": "https://www.youtube.com/watch?v=O2C2tKbHRe0"
+          }
+        ],
+        "channel_description": "Just a Danger Cat runnin wild on the tube of you.\n\n\n",
+        "latest_video_at": "2026-12-04T19:00:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCz7ALIfn_D9WbH7ea38wQDg",
+      "external_id": "UCz7ALIfn_D9WbH7ea38wQDg",
+      "name": "Awadh Tak",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCz7ALIfn_D9WbH7ea38wQDg",
+      "discovered_on": "2026-12-05",
+      "score": 65.63,
+      "metrics": {
+        "subscribers": 5090,
+        "total_views": 5052469,
+        "video_count": 147,
+        "avg_views_per_video": 34370.54,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "X14q0iYxGkA",
+            "title": "Prashant Kishor का सरकार पर आरोप! Social Media Censorship पर उठाए सवाल #Shorts",
+            "description": "क्या सोशल मीडिया पर सेंसरशिप हो रही है? प्रशांत किशोर (PK) ने सोशल ...",
+            "published_at": "2026-12-05T00:18:27Z",
+            "url": "https://www.youtube.com/watch?v=X14q0iYxGkA"
+          }
+        ],
+        "channel_description": "Awadh Tak is your destination for news, views, and analysis from Awadh and across India.\n\nWe bring you the latest local and national news, political developments, social issues, current affairs, ground reports, interviews, and stories that matter to everyday people.\n\nOur aim is to present important issues clearly and from multiple perspectives, helping viewers understand the news and form their own opinions.\n\n📰News &Current Affairs\n\n🏛️politics & Social Issue\n\n🎙️Ground Reports & Interviews \n \n🔎Analysis &Special Stories\n\n\nAwadh Tak -  News that begins where you are.\n\n\n",
+        "latest_video_at": "2026-12-05T00:18:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCEnrp5z3Rq5-NOIZmUU7NSg",
+      "external_id": "UCEnrp5z3Rq5-NOIZmUU7NSg",
+      "name": "viktor heese",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCEnrp5z3Rq5-NOIZmUU7NSg",
+      "discovered_on": "2026-12-05",
+      "score": 64.74,
+      "metrics": {
+        "subscribers": 13400,
+        "total_views": 3771311,
+        "video_count": 2556,
+        "avg_views_per_video": 1475.47,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "T10qB8RzQ_0",
+            "title": "161 Länder erkennen Palästina als Staat an: Israel-Kritik in Deutschland - keine Wende oder doch?",
+            "description": "Die Spaltung in Deutschland in causa Israel-Palästina wird so lange anhalten, wie lange die Medien bei der echten Kritik Tel ...",
+            "published_at": "2026-12-04T11:40:31Z",
+            "url": "https://www.youtube.com/watch?v=T10qB8RzQ_0"
+          },
+          {
+            "query": "alternative media",
+            "video_id": "Z9JVrVjiyvU",
+            "title": "161 Länder erkennen Palästina als Staat an: Israel-Kritik in Deutschland - keine Wende oder doch?",
+            "description": "Sorry, Versehen - die folgende \"lange Version\" in Neufilm mit 6:29 Min. ist die besbsichtigt! Die Spaltung in Deutschland in causa ...",
+            "published_at": "2026-12-04T10:49:07Z",
+            "url": "https://www.youtube.com/watch?v=Z9JVrVjiyvU"
+          }
+        ],
+        "channel_description": "Für Kooperationsanfragen  E-Mail heese1@t-online\n\nBörsenanalyst, Publizist, aktiver YouTuber mit Schwerpunkten: \n1. Nischen (Senioren-Reisen, Masuren-Ostrpreussen/Reisen/Ausflüge/Infos&Co.) \n2. Russland * BRICS * Polen (Wirtschaft, Börse/Finanzen, Fachbuchautor)\n3. Geopolitik wie Ukraine & Co. aus der Sicht eines Börsianers/Volkswirtes\n\nIm Sommer Betrieb eines Ferienhauses in Masuren/Ostpreussen - Kontakt über o.g. E-Mail und https://www.booking.com/hotel/pl/u-marii-bei-siemiany-932.de.html  \n\n",
+        "latest_video_at": "2026-12-04T11:40:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCSyTtn4i8vYD19olFzZoB_Q",
+      "external_id": "UCSyTtn4i8vYD19olFzZoB_Q",
+      "name": "Odrodzenie Komunizmu",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCSyTtn4i8vYD19olFzZoB_Q",
+      "discovered_on": "2026-12-05",
+      "score": 60.55,
+      "metrics": {
+        "subscribers": 9880,
+        "total_views": 4883503,
+        "video_count": 3731,
+        "avg_views_per_video": 1308.9,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "FBu3-Zz98IQ",
+            "title": "Ręce precz od niezależnego dziennikarstwa. Stop represjom.",
+            "description": "",
+            "published_at": "2026-12-04T23:00:32Z",
+            "url": "https://www.youtube.com/watch?v=FBu3-Zz98IQ"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-04T23:00:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCswJDoMXsS0-9C6tGhmuyTA",
+      "external_id": "UCswJDoMXsS0-9C6tGhmuyTA",
+      "name": "American Prestige",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCswJDoMXsS0-9C6tGhmuyTA",
+      "discovered_on": "2026-12-05",
+      "score": 59.84,
+      "metrics": {
+        "subscribers": 8550,
+        "total_views": 753976,
+        "video_count": 411,
+        "avg_views_per_video": 1834.49,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "YxXzcjONouA",
+            "title": "E277 - The Media’s Role in the Gaza Genocide w/ Assal Rad",
+            "description": "Danny and Derek speak with historian and activist Assal Rad, author of \"Don't Say Palestine: How the Media Manufactured ...",
+            "published_at": "2026-12-04T03:49:43Z",
+            "url": "https://www.youtube.com/watch?v=YxXzcjONouA"
+          }
+        ],
+        "channel_description": "A podcast about the United States and all the friends it's made along the way.",
+        "latest_video_at": "2026-12-04T03:49:43Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCsM-iljUTTWr-Tu9-qrXEzA",
+      "external_id": "UCsM-iljUTTWr-Tu9-qrXEzA",
+      "name": "BohemiaAfterDark",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCsM-iljUTTWr-Tu9-qrXEzA",
+      "discovered_on": "2026-12-05",
+      "score": 59.38,
+      "metrics": {
+        "subscribers": 9050,
+        "total_views": 181351,
+        "video_count": 210,
+        "avg_views_per_video": 863.58,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "vYQoUkLxtUo",
+            "title": "I Invested $1 in German in Venice! My New Media Empire 🤣",
+            "description": "After 44 years in independent media, I've decided to diversify — investing a whopping ONE DOLLAR in the future of online ...",
+            "published_at": "2026-12-04T22:54:47Z",
+            "url": "https://www.youtube.com/watch?v=vYQoUkLxtUo"
+          }
+        ],
+        "channel_description": "Bohemia AfterDark is an omnichannel platform for showcasing underground and emerging musical artists, shedding light on the history of the musical underground and empowering artists to influence and change culture for the better. Much of what you’ll find here and on our other channels can’t be found anywhere else. We’ve been dedicated to this for over four decades, and are adding more content all the time. So, be sure to subscribe and check out all we have to offer through the links below. And never forget: it’s all about the music!\n",
+        "latest_video_at": "2026-12-04T22:54:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCB16D0Pab9arXXdiCbL-PxQ",
+      "external_id": "UCB16D0Pab9arXXdiCbL-PxQ",
+      "name": "Global Eye 24x7 News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCB16D0Pab9arXXdiCbL-PxQ",
+      "discovered_on": "2026-12-05",
+      "score": 58.32,
+      "metrics": {
+        "subscribers": 2620,
+        "total_views": 1879890,
+        "video_count": 626,
+        "avg_views_per_video": 3003.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "oRmeBIfbitc",
+            "title": "Makkalkaavalan censor issue",
+            "description": "makkalkavalan #makkalkavalanmovie #sattaiduraimurugan.",
+            "published_at": "2026-12-05T10:04:35Z",
+            "url": "https://www.youtube.com/watch?v=oRmeBIfbitc"
+          }
+        ],
+        "channel_description": "Global Eye 24x7 News | Your Window to a Changing World\nWelcome to Global Eye 24x7 News, the digital-first news network dedicated to real-time reporting, geopolitical analysis, and boots-on-the-ground storytelling.\nIn a world of noise, we provide the signal. From breaking international headlines to the economic shifts affecting your wallet, our mission is to deliver verified, unbiased news 24 hours a day, 7 days a week.\nWhat we cover:\n🔴 Breaking News: Instant updates on global conflicts and major events.\n📈 Economy & Markets: Daily Gold rates, Crypto shifts, and Global Trade.\n🤖 Tech & Future: How AI and Green Energy are reshaping our lives.\nOur Commitment:\nWe prioritize Digital Provenance. Every clip is verified, every source is checked. No fluff, no bias—just the facts as they happen.\nStay Connected:\n🔔 Subscribe and hit the bell to never miss a breaking update.\n📧 Business Inquiries: info@globaleye24x7.com\n🌐 Visit our website : https://globaleye24x7.com\n",
+        "latest_video_at": "2026-12-05T10:04:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCAtR6Po60edijgJ6xCglUag",
+      "external_id": "UCAtR6Po60edijgJ6xCglUag",
+      "name": "HelloNation",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCAtR6Po60edijgJ6xCglUag",
+      "discovered_on": "2026-12-05",
+      "score": 55.32,
+      "metrics": {
+        "subscribers": 9160,
+        "total_views": 521006,
+        "video_count": 4016,
+        "avg_views_per_video": 129.73,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "0jJAhH-yYz0",
+            "title": "Voices of Good News Podcast | Utah Independent Agents (UIA)",
+            "description": "What are you really paying for when you buy insurance, and who is helping you make sure you have the right coverage?",
+            "published_at": "2026-12-04T22:18:58Z",
+            "url": "https://www.youtube.com/watch?v=0jJAhH-yYz0"
+          }
+        ],
+        "channel_description": "HelloNation.com… America’s Video Magazine. Teaming up with the U.S. Conference of Mayors, the National League of Cities, and many mayors and Chambers of Commerce across the country. Some 30,000 video magazines of cities and towns across America with one major message: “Good News.” That’s right—this platform is specifically designed to drive expert connections on a local level. From the lampposts of 70,000 neighborhoods to the sidewalks of 30,000 Main Street communities, all the way to the steps of the 50 state capitals, as well as the nation’s capital… Hellonation.com is the trusted platform that answers the question: “WHY CAN’T GOOD NEWS TRAVEL FASTER?”",
+        "latest_video_at": "2026-12-04T22:18:58Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzxtd-OAT0A_3In-eVTqEfA",
+      "external_id": "UCzxtd-OAT0A_3In-eVTqEfA",
+      "name": "McCullough Foundation",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzxtd-OAT0A_3In-eVTqEfA",
+      "discovered_on": "2026-12-05",
+      "score": 51.74,
+      "metrics": {
+        "subscribers": 3150,
+        "total_views": 159110,
+        "video_count": 1430,
+        "avg_views_per_video": 111.27,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "pATrxfNMy0Y",
+            "title": "How COVID Censorship Silenced Dissent and Threatened Free Speech",
+            "description": "There Is an Official Term for True Information Deemed Harmful It's \"malinformation,\" and it isn't a rhetorical flourish — the term ...",
+            "published_at": "2026-12-04T18:31:30Z",
+            "url": "https://www.youtube.com/watch?v=pATrxfNMy0Y"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-04T18:31:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCSUYFK2ScyzhHeRBZRh-I2g",
       "external_id": "UCSUYFK2ScyzhHeRBZRh-I2g",

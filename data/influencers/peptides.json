@@ -2,19 +2,343 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-04T10:25:58Z",
-  "new_this_run": 4,
-  "total_influencers": 701,
+  "updated_at": "2026-12-05T10:25:12Z",
+  "new_this_run": 7,
+  "total_influencers": 708,
   "run_summary": {
-    "run_started_at": "2026-12-04T10:25:42Z",
-    "candidate_count": 14,
-    "existing_count": 697,
-    "selected_new_count": 4,
+    "run_started_at": "2026-12-05T10:24:56Z",
+    "candidate_count": 17,
+    "existing_count": 701,
+    "selected_new_count": 7,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCMp6X5bz_YNa_vn7PSAeqnQ",
+      "external_id": "UCMp6X5bz_YNa_vn7PSAeqnQ",
+      "name": "Maju Ferreira ",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCMp6X5bz_YNa_vn7PSAeqnQ",
+      "discovered_on": "2026-12-05",
+      "score": 72.55,
+      "metrics": {
+        "subscribers": 53900,
+        "total_views": 9786250,
+        "video_count": 320,
+        "avg_views_per_video": 30582.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "P0BtHcpYM8o",
+            "title": "Quando eu pretendo parar a canetinha? Provavelmente nunca",
+            "description": "\"Mas Ju, quando você pretende parar a canetinha?\" Provavelmente nunca. Uso análogos de GLP-1 desde agosto de 2024 e ...",
+            "published_at": "2026-12-04T20:29:15Z",
+            "url": "https://www.youtube.com/watch?v=P0BtHcpYM8o"
+          }
+        ],
+        "channel_description": "⟡ sua médica blogueira favorita | CRMDF 31351\nassessoria: orcamento@holofotte.com \nconsultas na @clinicamajuferreira ",
+        "latest_video_at": "2026-12-04T20:29:15Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCG0kcNW009bSRMTG4s2lhoA",
+      "external_id": "UCG0kcNW009bSRMTG4s2lhoA",
+      "name": "Antena Stream",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCG0kcNW009bSRMTG4s2lhoA",
+      "discovered_on": "2026-12-05",
+      "score": 69.81,
+      "metrics": {
+        "subscribers": 94500,
+        "total_views": 1835169,
+        "video_count": 465,
+        "avg_views_per_video": 3946.6,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "0Jh2EUKczm4",
+            "title": "Inyecciones GLP-1 para bajar de peso: el 80% sigue siendo esto 💉🥗",
+            "description": "Te inyectas GLP-1 para bajar de peso pero sigues comiendo igual? ⚠️ El 80% del resultado sigue dependiendo de tus ...",
+            "published_at": "2026-12-04T21:00:09Z",
+            "url": "https://www.youtube.com/watch?v=0Jh2EUKczm4"
+          }
+        ],
+        "channel_description": "Cruzando el umbral de la nueva era digital\n\nCuando iniciamos esta idea, lo hicimos con una certeza: el concepto de la \"televisión antigua\" se ha vuelto obsoleto. Las viejas reglas ya no aplican. Hoy, ANTENA STREAM nace cruzando un umbral histórico, impulsado por YouTube, las nuevas plataformas y el desarrollo de contenidos infinitos que la Inteligencia Artificial apoya y potencia.\n\nEste salto nos ha traído recompensas incalculables. Hemos logrado lo imposible: ganarle al tiempo. Atrás quedaron las horas muertas de procesos arcaicos; hoy la tecnología nos permite crear con una velocidad y calidad sin precedentes. Hemos cambiado la obsesión por el \"rating\" masivo por la belleza de la segmentación: audiencias reales, simples y directas.\n\nSomos el primer canal con un ancla especial en YouTube diseñado para promover contenido profesional, comprobado y, sobre todo, humano. ¡Nos encanta este nuevo camino! ¡Acompáñanos, el mundo es AHORA! ¡Cada día más digitales!\n",
+        "latest_video_at": "2026-12-04T21:00:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCDtUCJmgzrZy1ZzWdADuQcQ",
+      "external_id": "UCDtUCJmgzrZy1ZzWdADuQcQ",
+      "name": "Dr. Miguel Angel Tapia - Salud Integral",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCDtUCJmgzrZy1ZzWdADuQcQ",
+      "discovered_on": "2026-12-05",
+      "score": 68.89,
+      "metrics": {
+        "subscribers": 79600,
+        "total_views": 5434853,
+        "video_count": 1657,
+        "avg_views_per_video": 3279.94,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "EmYi43TO6Q8",
+            "title": "¿Los GLP1 disminuyen tu la Adiccion a la Comida?",
+            "description": "Por qué con los medicamentos GLP-1 puedes dejar de pensar tanto en la comida? Medicamentos como semaglutida o ...",
+            "published_at": "2026-12-05T01:00:22Z",
+            "url": "https://www.youtube.com/watch?v=EmYi43TO6Q8"
+          }
+        ],
+        "channel_description": "Bienvenido al canal del Dr. Miguel Ángel Tapia, tu fuente de información médica confiable sobre pérdida de peso, dieta cetogénica (keto), ayuno intermitente, fitness, salud metabólica y medicamentos para bajar de peso como Ozempic®, Wegovy®, Mounjaro® y otros análogos de GLP-1.\n\nAquí aprenderás, con respaldo científico y explicaciones fáciles de entender, cómo mejorar tu salud, controlar la resistencia a la insulina, prediabetes, diabetes 2, prevenir y tratar la obesidad y sobrepeso, reducir la grasa corporal y recomposición corporal, tratar la adicción a la comida y ansiedad por comer, desarrollar hábitos saludables, salud metabólica y transformar tu estilo de vida de forma sostenible.\n\nNuestro objetivo es ayudarte a tomar decisiones informadas para que puedas alcanzar un peso saludable, mejorar tu calidad de vida y convertirte en la mejor versión de ti mismo.\n\nInformación de nuestros servicios por WhatsApp +52 55 1698 4425 o en el link https://wa.link/rl2sae\n",
+        "latest_video_at": "2026-12-05T01:00:22Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC9emwQakqoWCSimA442rqwg",
+      "external_id": "UC9emwQakqoWCSimA442rqwg",
+      "name": "Wells Newsome",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC9emwQakqoWCSimA442rqwg",
+      "discovered_on": "2026-12-05",
+      "score": 68.0,
+      "metrics": {
+        "subscribers": 3960,
+        "total_views": 983744,
+        "video_count": 170,
+        "avg_views_per_video": 5786.73,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "ApNG5cRl3Cs",
+            "title": "The Wolverine Stack Explained: BPC-157 &amp; TB-500 | Mixing, Dosing + 10-Hour Update",
+            "description": "In this video, I break down the Wolverine Stack (BPC-157 & TB-500), two peptides commonly discussed in the bodybuilding and ...",
+            "published_at": "2026-12-04T22:50:31Z",
+            "url": "https://www.youtube.com/watch?v=ApNG5cRl3Cs"
+          },
+          {
+            "query": "TB-500 peptide",
+            "video_id": "ApNG5cRl3Cs",
+            "title": "The Wolverine Stack Explained: BPC-157 &amp; TB-500 | Mixing, Dosing + 10-Hour Update",
+            "description": "In this video, I break down the Wolverine Stack (BPC-157 & TB-500), two peptides commonly discussed in the bodybuilding and ...",
+            "published_at": "2026-12-04T22:50:31Z",
+            "url": "https://www.youtube.com/watch?v=ApNG5cRl3Cs"
+          }
+        ],
+        "channel_description": "Bodybuilding, fitness, lifestyle & everything in between 💪🏾\n\nIFBB Pro sharing workouts, nutrition, prep, real life, and the stuff that doesn’t make it to Instagram.\n\nSubscribe and follow the journey.\n\nFor all promos and collabs email me @ wells2fit@gmail.com 💪🏾 ",
+        "latest_video_at": "2026-12-04T22:50:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCUeX9oE0THqYXCO7NgTwv3w",
+      "external_id": "UCUeX9oE0THqYXCO7NgTwv3w",
+      "name": "Dr. Megan - Prednisone Pharmacist",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCUeX9oE0THqYXCO7NgTwv3w",
+      "discovered_on": "2026-12-05",
+      "score": 64.55,
+      "metrics": {
+        "subscribers": 24100,
+        "total_views": 5426968,
+        "video_count": 2285,
+        "avg_views_per_video": 2375.04,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "TB-500 peptide",
+            "video_id": "fKbRwTnQpOw",
+            "title": "Peptides: Proof or Problem?",
+            "description": "Get my free, printable Prednisone Taper Chart as part of my free Prednisone Survival Guide: https://predguide.com Find out more ...",
+            "published_at": "2026-12-04T14:34:12Z",
+            "url": "https://www.youtube.com/watch?v=fKbRwTnQpOw"
+          }
+        ],
+        "channel_description": "Struggling with prednisone side effects? You’re not alone.\n🎁 FREE Prednisone Survival Guide → https://predguide.com\n\nI’m Dr. Megan Milne, PharmD, BCACP, the Prednisone Pharmacist. I’m a third-generation, board-certified pharmacist practicing since 2009, Innovative Pharmacist of the Year, and America’s most-watched pharmacist teaching in-depth medication videos on YouTube. After a life-threatening autoimmune condition (ITP), I took months of high-dose prednisone. I know firsthand what this miracle yet miserable drug can do.\n\nOn this channel:\n❓ Answers to your prednisone questions\n🌿 Tips for weight gain, moon face, insomnia, mood swings, blood sugar and bone loss\n💊 Evidence-based guidance on the nutrients prednisone steals\n📉 Help with tapering safely\n💕 Real help from someone who’s been there\n\nI’ve helped over 50,000 people taking prednisone get their life back.\n\n🎁Get my Prednisone Survival Guide: includes the checklist, taper chart, nutrients guide, sleep habits and 25+ things to avoid.\n",
+        "latest_video_at": "2026-12-04T14:34:12Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCsHsp8mIU2r91aCKWNjdZAg",
+      "external_id": "UCsHsp8mIU2r91aCKWNjdZAg",
+      "name": "Neslihan",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCsHsp8mIU2r91aCKWNjdZAg",
+      "discovered_on": "2026-12-05",
+      "score": 59.74,
+      "metrics": {
+        "subscribers": 3120,
+        "total_views": 521547,
+        "video_count": 115,
+        "avg_views_per_video": 4535.19,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "sWaRapeFDiU",
+            "title": "GLP-1 yüksek doz beni çok zorladı. Yan etkilerini videomda anlatıyorum.",
+            "description": "GLP-1 yüksek doz beni çok zorladı. Bende dozu düşürdüm. Yan etkilerini videomda anlatıyorum.",
+            "published_at": "2026-12-05T05:00:35Z",
+            "url": "https://www.youtube.com/watch?v=sWaRapeFDiU"
+          }
+        ],
+        "channel_description": "🎥 Merhaba, ben Neslihan!\nKanalıma hoş geldin 🌿\n\nFarkındalıklarımı burada sizlerle paylaşıyorum. \n\nAnne olmanın inişli çıkışlı engebeli yollarında takılıp düştüğüm, nasıl ayağa kalktığım hikayeler,\nBedenime bakma yolculuğumda temiz beslenme çabamla birlikte polikistik over sendromu ile ilgili yeni bilgiler ve bunlara GLP-1 deneyimlerim de eklendi,\nBazen terapi odasında aldığım ilhamlar,\nEn sevdiğim şey olan yeni keşifler, gezdiğim yerlerden,\n\nYa da gündemin tam ortasında kalbimden geçen düşüncelerden bahsediyorum.\n\n✨ Kendini bulma yolculuğunda yalnız olmadığını hissetmekse,\n🎒 Anne olmak ve çocuklarla ilgili samimi sohbetlere eşlik etmekse,\n🍳 Temiz beslenme serüvenine şahitlik etmekse,\n♥️ Hoş geldin evime.\n\nAbone olmayı unutma. \nÇünkü bu kanal, sadece izlemek için değil; birlikte düşünmek, hissetmek ve büyümek için var.\n\nHer hafta yeni videoda buluşuyoruz.\nSevgiyle kal.\n\n",
+        "latest_video_at": "2026-12-05T05:00:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC4XRiICGyNrcuSt3ejkBYJw",
+      "external_id": "UC4XRiICGyNrcuSt3ejkBYJw",
+      "name": "Dr. Thiago Bechara",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC4XRiICGyNrcuSt3ejkBYJw",
+      "discovered_on": "2026-12-05",
+      "score": 58.39,
+      "metrics": {
+        "subscribers": 7150,
+        "total_views": 69994,
+        "video_count": 92,
+        "avg_views_per_video": 760.8,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "pfoyJrnJ1I4",
+            "title": "BPC-157 funciona? O que 1.039 prontuários revelam",
+            "description": "O que apareceu nos prontuários de quem usou BPC-157, o chamado peptídeo Wolverine? Neste episódio do Peps Magazine, ...",
+            "published_at": "2026-12-04T22:37:00Z",
+            "url": "https://www.youtube.com/watch?v=pfoyJrnJ1I4"
+          }
+        ],
+        "channel_description": "Nos últimos anos, os peptídeos se tornaram um dos assuntos mais comentados quando falamos sobre emagrecimento, longevidade, saúde e performance.\n\nMas junto com esse crescimento surgiu uma avalanche de informações confusas. Foi justamente para simplificar esse universo que o Dr. Thiago Bechara criou esta imersão.\n\nCom mais de 13 anos de experiência prática, milhares de pacientes acompanhados e atuação reconhecida em saúde metabólica e terapêutica peptídica, ele desenvolveu uma metodologia capaz de traduzir assuntos complexos em uma linguagem acessível para qualquer pessoa.\n\nSem promessas milagrosas. Sem enrolação. Sem complicação.\n",
+        "latest_video_at": "2026-12-04T22:37:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCROW1J2NQhg1Cd8y_XZ8e1g",
       "external_id": "UCROW1J2NQhg1Cd8y_XZ8e1g",
