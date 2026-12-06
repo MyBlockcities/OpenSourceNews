@@ -2,19 +2,217 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-05T10:25:12Z",
-  "new_this_run": 7,
-  "total_influencers": 708,
+  "updated_at": "2026-12-06T10:25:18Z",
+  "new_this_run": 4,
+  "total_influencers": 712,
   "run_summary": {
-    "run_started_at": "2026-12-05T10:24:56Z",
-    "candidate_count": 17,
-    "existing_count": 701,
-    "selected_new_count": 7,
+    "run_started_at": "2026-12-06T10:25:02Z",
+    "candidate_count": 12,
+    "existing_count": 708,
+    "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC13klhlideWjGruvEAHteVg",
+      "external_id": "UC13klhlideWjGruvEAHteVg",
+      "name": "The Medical Cut",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC13klhlideWjGruvEAHteVg",
+      "discovered_on": "2026-12-06",
+      "score": 71.72,
+      "metrics": {
+        "subscribers": 5790,
+        "total_views": 1378258,
+        "video_count": 73,
+        "avg_views_per_video": 18880.25,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "yFI0eGUQwE0",
+            "title": "Peptides Explained Like You&#39;re 5: BPC-157, the Wolverine Stack and What&#39;s Really in the Vial",
+            "description": "Influencers call it the Wolverine stack: two injectable peptides said to heal tendons, guts and injuries fast. We start with beads on a ...",
+            "published_at": "2026-12-05T21:00:04Z",
+            "url": "https://www.youtube.com/watch?v=yFI0eGUQwE0"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "yFI0eGUQwE0",
+            "title": "Peptides Explained Like You&#39;re 5: BPC-157, the Wolverine Stack and What&#39;s Really in the Vial",
+            "description": "Influencers call it the Wolverine stack: two injectable peptides said to heal tendons, guts and injuries fast. We start with beads on a ...",
+            "published_at": "2026-12-05T21:00:04Z",
+            "url": "https://www.youtube.com/watch?v=yFI0eGUQwE0"
+          }
+        ],
+        "channel_description": "Health podcasts, cut to what matters.",
+        "latest_video_at": "2026-12-05T21:00:04Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCKQ6dLZDDJdLLaN-zBG24Eg",
+      "external_id": "UCKQ6dLZDDJdLLaN-zBG24Eg",
+      "name": "Angel Did It First",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCKQ6dLZDDJdLLaN-zBG24Eg",
+      "discovered_on": "2026-12-06",
+      "score": 65.46,
+      "metrics": {
+        "subscribers": 11100,
+        "total_views": 844100,
+        "video_count": 79,
+        "avg_views_per_video": 10684.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "s-8s3NRreoo",
+            "title": "Exactly What I Did to Lose 200 Pounds | My GLP-1 Weight Loss Journey",
+            "description": "I lost 200 pounds in 16 months on a GLP-1, and today I'm sharing exactly what I did! From navigating insurance denials and ...",
+            "published_at": "2026-12-05T18:56:09Z",
+            "url": "https://www.youtube.com/watch?v=s-8s3NRreoo"
+          }
+        ],
+        "channel_description": "I spent my entire life obese and eventually reached 450+ lbs. I lost my mobility, spent years sitting on the couch, and genuinely thought I was too far gone.\n\nI wasn’t.\n\nI’ve lost 277 lbs, but getting my life back has meant so much more than losing weight. I learned how to move again. I built habits I could actually sustain. I fell in love with fitness. And somewhere along the way, I became someone I never thought I could be.\n\nNow I’m here for the girl who has no idea where to start and the one who’s tired of starting over.\n\nHelping beginners navigate fitness, nutrition, and sustainable habits.\n\nThis is a community for women who want to feel seen, supported, and reminded that they’re not doing this alone.\n\nYou are NOT too far gone 🫶🏽",
+        "latest_video_at": "2026-12-05T18:56:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCYlaukvr_8YPE9U5kxXZNeA",
+      "external_id": "UCYlaukvr_8YPE9U5kxXZNeA",
+      "name": "Monalisa Biohacking Nutrition",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCYlaukvr_8YPE9U5kxXZNeA",
+      "discovered_on": "2026-12-06",
+      "score": 62.21,
+      "metrics": {
+        "subscribers": 3470,
+        "total_views": 27531,
+        "video_count": 57,
+        "avg_views_per_video": 483.0,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "VH-MRFjZJao",
+            "title": "TB 500-Peptida care pune celulele in miscare",
+            "description": "TB-500 – peptida care pune celulele in miscare | Ce arata studiile, ce nu stim si ce s-a schimbat in SUA In video-ul trecut am vorbit ...",
+            "published_at": "2026-12-05T19:56:12Z",
+            "url": "https://www.youtube.com/watch?v=VH-MRFjZJao"
+          },
+          {
+            "query": "TB-500 peptide",
+            "video_id": "VH-MRFjZJao",
+            "title": "TB 500-Peptida care pune celulele in miscare",
+            "description": "TB-500 – peptida care pune celulele in miscare | Ce arata studiile, ce nu stim si ce s-a schimbat in SUA In video-ul trecut am vorbit ...",
+            "published_at": "2026-12-05T19:56:12Z",
+            "url": "https://www.youtube.com/watch?v=VH-MRFjZJao"
+          }
+        ],
+        "channel_description": "Sunt Monalisa Orendt — consilier în nutriție atestat, cercetătoare pasionată și om care a trăit pe propria piele ce înseamnă să lupți pentru sănătatea ta.\nMisiunea mea este simplă — să îți ofer informația pe care nu ai primit-o în cabinet. Clară, corectă și pe înțelesul oricui.\nVorbim despre nutriție antiinflamatoare, sănătate digestivă, echilibru hormonal, biohacking, suplimente și peptide — tot ce ai nevoie ca să îți înțelegi și să îți îngrijești corpul.\nTe pot ajuta indiferent dacă vrei să slăbești, să combați o boală autoimună, să îți echilibrezi hormonii sau pur și simplu să trăiești mai sănătos și mai conștient.\nPe monalisabiohacking.com găsești articole, ghiduri și programe personalizate.\nLucrez în română și germană.\nAbonează-te — corpul tău merită să fie înțeles\n",
+        "latest_video_at": "2026-12-05T19:56:12Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCoy_WVqqtxgzrXJcfrgwG2A",
+      "external_id": "UCoy_WVqqtxgzrXJcfrgwG2A",
+      "name": "Dentro La Cura - Storie di Medici e Sanitari",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCoy_WVqqtxgzrXJcfrgwG2A",
+      "discovered_on": "2026-12-06",
+      "score": 57.57,
+      "metrics": {
+        "subscribers": 3320,
+        "total_views": 705570,
+        "video_count": 462,
+        "avg_views_per_video": 1527.21,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "4ZX9IXPm3Jw",
+            "title": "“Il GlP-1” Amanda Mannucci #dentrolacura #podcast #benesserenaturale #salute",
+            "description": "",
+            "published_at": "2026-12-06T08:00:27Z",
+            "url": "https://www.youtube.com/watch?v=4ZX9IXPm3Jw"
+          }
+        ],
+        "channel_description": "Viviamo in un’epoca in cui le persone hanno sempre più accesso alla medicina, ma sempre meno tempo per essere  ascoltate\n\nHai un problema di salute, vai dal medico, ti guarda il sintomo, ti prescrive un farmaco e la visita finisce lì. Avanti il prossimo. Raramente qualcuno ti chiede come dormi, cosa mangi, che vita fai, quanto stress ti porti addosso. Raramente qualcuno guarda davvero te, come persona\n\nDentro la Cura nasce proprio da questo bisogno\n\nÈ un podcast condotto da Riccardo Vozella che porta davanti al microfono medici, nutrizionisti, osteopati, fisioterapisti, biologi molecolari e professionisti della salute che lavorano in modo diverso: non si fermano al sintomo, ma cercano la causa\n\nNon li invitiamo e basta\nLi scegliamo\n\nLi mettiamo davanti a un microfono perché tu possa ascoltare con le tue orecchie come ragionano, come lavorano e cosa li muove davvero\n\nSe un professionista è stato Dentro la Cura, hai già fatto il primo passo per capire se è qualcuno di cui puoi fidarti\n",
+        "latest_video_at": "2026-12-06T08:00:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCMp6X5bz_YNa_vn7PSAeqnQ",
       "external_id": "UCMp6X5bz_YNa_vn7PSAeqnQ",
