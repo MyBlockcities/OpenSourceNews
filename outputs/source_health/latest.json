@@ -2,11 +2,10 @@
   "expected_sources": 128,
   "not_attempted": 3,
   "successful_sources": 119,
-  "degraded_sources": 4,
-  "failed_sources": 2,
+  "degraded_sources": 3,
+  "failed_sources": 3,
   "stale_sources": [
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
-    "https://rss.arxiv.org/rss/cs.AI",
     "https://www.blockchainappfactory.com/blog/feed/",
     "solana"
   ],
@@ -18,6 +17,10 @@
     {
       "endpoint": "https://home.treasury.gov/rss.xml",
       "error": "404 Client Error: Not Found for url: https://home.treasury.gov/rss.xml"
+    },
+    {
+      "endpoint": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+      "error": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
     }
   ],
   "sources": {
@@ -60,7 +63,7 @@
     "LLM": "ok",
     "GPT": "ok",
     "machine learning": "ok",
-    "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml": "ok",
+    "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml": "failed",
     "https://cointelegraph.com/rss": "ok",
     "https://dailycoin.com/feed/": "ok",
     "https://www.bankless.com/feed": "ok",
@@ -123,7 +126,7 @@
     "semaglutide peptide": "ok",
     "tirzepatide": "ok",
     "retatrutide": "ok",
-    "https://rss.arxiv.org/rss/cs.AI": "empty",
+    "https://rss.arxiv.org/rss/cs.AI": "ok",
     "https://openai.com/news/rss.xml": "ok",
     "https://deepmind.google/blog/rss.xml": "ok",
     "https://github.blog/feed/": "ok",
@@ -147,7 +150,7 @@
     "https://www.theblackvault.com/casefiles/feed/": "ok",
     "https://thegrayzone.com/feed/": "ok"
   },
-  "report_date": "2026-12-06",
-  "generated_at": "2026-12-06T07:20:28Z",
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T07:25:42Z",
   "schema_version": "source_health.v1"
 }
