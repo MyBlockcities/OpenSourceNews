@@ -2,19 +2,118 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-06T10:25:18Z",
-  "new_this_run": 4,
-  "total_influencers": 712,
+  "updated_at": "2026-12-07T10:26:57Z",
+  "new_this_run": 2,
+  "total_influencers": 714,
   "run_summary": {
-    "run_started_at": "2026-12-06T10:25:02Z",
-    "candidate_count": 12,
-    "existing_count": 708,
-    "selected_new_count": 4,
+    "run_started_at": "2026-12-07T10:26:38Z",
+    "candidate_count": 9,
+    "existing_count": 712,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC0-Fzh1NdO2ScdWShyZ-qfA",
+      "external_id": "UC0-Fzh1NdO2ScdWShyZ-qfA",
+      "name": "Miro Skořepa ",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC0-Fzh1NdO2ScdWShyZ-qfA",
+      "discovered_on": "2026-12-07",
+      "score": 65.2,
+      "metrics": {
+        "subscribers": 2390,
+        "total_views": 427558,
+        "video_count": 132,
+        "avg_views_per_video": 3239.08,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "KOOdS6g4Vh4",
+            "title": "4 peptidy na vlastní kůži: co fungovalo a co vůbec?",
+            "description": "Čtyři peptidy, několik týdnů experimentování a výsledek? Rozhodně ne žádné jednoznačné „wow“. Vyzkoušel jsem kombinaci ...",
+            "published_at": "2026-12-06T18:36:59Z",
+            "url": "https://www.youtube.com/watch?v=KOOdS6g4Vh4"
+          },
+          {
+            "query": "TB-500 peptide",
+            "video_id": "KOOdS6g4Vh4",
+            "title": "4 peptidy na vlastní kůži: co fungovalo a co vůbec?",
+            "description": "Čtyři peptidy, několik týdnů experimentování a výsledek? Rozhodně ne žádné jednoznačné „wow“. Vyzkoušel jsem kombinaci ...",
+            "published_at": "2026-12-06T18:36:59Z",
+            "url": "https://www.youtube.com/watch?v=KOOdS6g4Vh4"
+          }
+        ],
+        "channel_description": "🧪 Na vlastní kůži testuji, co funguje\n💊 Co na to lékárnice? | Lékárna.cz\n🎙️ Zdraví, prevence & dlouhověkost\nZakladatel Zenith Longevity\n",
+        "latest_video_at": "2026-12-06T18:36:59Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCWQWrkJzuhBtV0agxTZ53Ww",
+      "external_id": "UCWQWrkJzuhBtV0agxTZ53Ww",
+      "name": "Millennial Meg’s Health Spot",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCWQWrkJzuhBtV0agxTZ53Ww",
+      "discovered_on": "2026-12-07",
+      "score": 58.47,
+      "metrics": {
+        "subscribers": 2960,
+        "total_views": 322654,
+        "video_count": 119,
+        "avg_views_per_video": 2711.38,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "AVgWVI9p1Xg",
+            "title": "Navigating ADHD, perimenopause, and GLP-1 meds (1st annual doctor visit on tirzepatide!)",
+            "description": "Aerie Oh Snap Sweatshirt https://go.magik.ly/ml/4fiqg/ Linked products do help me earn a commission ❤️ Free ballet class on ...",
+            "published_at": "2026-12-07T00:53:52Z",
+            "url": "https://www.youtube.com/watch?v=AVgWVI9p1Xg"
+          }
+        ],
+        "channel_description": "@MillennialMeg ‘s health update channel\n\nThis is a place for all things weight loss, health, and GLP-1.\n\nI began my Tirzepatide journey in December of 2025 on 2.5mg of Zepbound and share my experience here.\n\n⚠️ I am not a doctor. NOTHING said on this channel is medical advice, and is my personal opinion and experience only. If you are making healthcare decisions for yourself, please consult with your healthcare provider who knows your medical history. ",
+        "latest_video_at": "2026-12-07T00:53:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UC13klhlideWjGruvEAHteVg",
       "external_id": "UC13klhlideWjGruvEAHteVg",

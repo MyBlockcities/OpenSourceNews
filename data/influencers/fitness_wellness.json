@@ -2,19 +2,307 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-06T10:25:21Z",
-  "new_this_run": 4,
-  "total_influencers": 2099,
+  "updated_at": "2026-12-07T10:27:01Z",
+  "new_this_run": 9,
+  "total_influencers": 2108,
   "run_summary": {
-    "run_started_at": "2026-12-06T10:25:02Z",
-    "candidate_count": 42,
-    "existing_count": 2095,
-    "selected_new_count": 4,
+    "run_started_at": "2026-12-07T10:26:38Z",
+    "candidate_count": 39,
+    "existing_count": 2099,
+    "selected_new_count": 9,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCuzlo4avPCd6yKXDUCDiyPg",
+      "external_id": "UCuzlo4avPCd6yKXDUCDiyPg",
+      "name": "Steve Cully",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCuzlo4avPCd6yKXDUCDiyPg",
+      "discovered_on": "2026-12-07",
+      "score": 65.16,
+      "metrics": {
+        "subscribers": 49200,
+        "total_views": 8720001,
+        "video_count": 7560,
+        "avg_views_per_video": 1153.44,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "e40KAjQvjvw",
+            "title": "The Biohacking Tool You’re Probably Overlooking: Habits #shorts",
+            "description": "Podcasts and YouTube offer biohacking ideas, but understanding habits can make lasting change possible. A book read years ...",
+            "published_at": "2026-12-07T01:30:05Z",
+            "url": "https://www.youtube.com/watch?v=e40KAjQvjvw"
+          }
+        ],
+        "channel_description": "Nonstop entertainment! Our network has content for everyone. UConn Huskies Coverage, Women’s Sports, MMA, College/NFL Football, Sports News, High School Football Recruiting, Real Estate, Business, Politics, True Crime shows, along with Humane Society, Non Profit organizations, Mental Health programming. We have the BEST HOSTS who offer expert insight and analysis. Our network works Dave Schuman as well, we always entertain, make you laugh, and keep you wanting more. Watch one show and you will never stop!",
+        "latest_video_at": "2026-12-07T01:30:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCFE1bVqveFFlQoYJaUGdtDA",
+      "external_id": "UCFE1bVqveFFlQoYJaUGdtDA",
+      "name": "Naylor Body Design",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCFE1bVqveFFlQoYJaUGdtDA",
+      "discovered_on": "2026-12-07",
+      "score": 62.56,
+      "metrics": {
+        "subscribers": 4390,
+        "total_views": 1489539,
+        "video_count": 1449,
+        "avg_views_per_video": 1027.98,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@NaylorBodyDesign"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "Xk05CWLjjiE",
+            "title": "Turns out deciding you&#39;re not injured isn&#39;t actually a recognised rehab protocol 😂⁣",
+            "description": "Turns out deciding you're not injured isn't actually a recognised rehab protocol ⁣ ⁣ Here's where most busy men go wrong with ...",
+            "published_at": "2026-12-06T15:53:32Z",
+            "url": "https://www.youtube.com/watch?v=Xk05CWLjjiE"
+          }
+        ],
+        "channel_description": "Welcome to Naylor Body Design! I'm Andy Naylor, here to help busy professionals get fit, lean, and energised. Find effective nutrition tips, the best workout routines, and ways to boost your mental focus. Join me for personal training programs, fitness motivation, and complete physique transformation. Subscribe now for health and fitness advice, inspiring podcasts, and more!\n\nFor Collaboration and Business inquiries, please use the contact information below:\n\n📩 Email: andy@naylorbodydesign.co.uk   \n\n🔔 Looking to boost your mental focus and fitness? Subscribe now for expert training programs, top nutrition tips, workout routines, fitness motivation, and inspiring podcasts!\nhttps://www.youtube.com/@NaylorBodyDesign/?sub_confirmation=1\n\n",
+        "latest_video_at": "2026-12-06T15:53:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:36b5f24a86a82b12c9fb",
+      "external_id": "36b5f24a86a82b12c9fb",
+      "name": "Sam Worthington",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1",
+      "discovered_on": "2026-12-07",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/repligate"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "In Search of AI Druidry"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:135b69e5f52d0cea3e35",
+      "external_id": "135b69e5f52d0cea3e35",
+      "name": "Jaisen Soundar",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/zmAzzjdMpztt6ye7p/cyborg-takeover",
+      "discovered_on": "2026-12-07",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/viemccoy"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Cyborg Takeover"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:9eb9595257d925fd9e62",
+      "external_id": "9eb9595257d925fd9e62",
+      "name": "programjames",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/HvaaRJQo4FbMHgXKZ/most-frontier-employee-work-in-2028-will-be-done-through",
+      "discovered_on": "2026-12-07",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Most Frontier Employee Work in 2028 Will Be Done Through Brain-Computer Interfaces"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:1251172d85ef86d52e72",
+      "external_id": "1251172d85ef86d52e72",
+      "name": "Nathan Delisle",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/aAp4f8FEa85nA7ZdE/why-do-models-behave-worse-when-tested",
+      "discovered_on": "2026-12-07",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Why do models behave worse when tested?"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:8ce3ad35a8e4b6eac21e",
+      "external_id": "8ce3ad35a8e4b6eac21e",
+      "name": "Mark S. Bell",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/myth-new-nuclear-age",
+      "discovered_on": "2026-12-07",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The Myth of the New Nuclear Age"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:30d57d50ce5a339c704f",
+      "external_id": "30d57d50ce5a339c704f",
+      "name": "Joseph Torigian",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics",
+      "discovered_on": "2026-12-07",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The Paranoid Style in Chinese Politics"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:a3a9f83a7b79eb6edc7b",
+      "external_id": "a3a9f83a7b79eb6edc7b",
+      "name": "David Makovsky",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/israel/eisenkot-doctrine",
+      "discovered_on": "2026-12-07",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The Eisenkot Doctrine"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UClS4SjtPzIJjDk_zTRNiiXQ",
       "external_id": "UClS4SjtPzIJjDk_zTRNiiXQ",

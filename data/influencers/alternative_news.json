@@ -2,19 +2,320 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-06T10:25:10Z",
-  "new_this_run": 11,
-  "total_influencers": 1393,
+  "updated_at": "2026-12-07T10:26:47Z",
+  "new_this_run": 7,
+  "total_influencers": 1400,
   "run_summary": {
-    "run_started_at": "2026-12-06T10:25:02Z",
-    "candidate_count": 22,
-    "existing_count": 1382,
-    "selected_new_count": 11,
+    "run_started_at": "2026-12-07T10:26:38Z",
+    "candidate_count": 19,
+    "existing_count": 1393,
+    "selected_new_count": 7,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCKoxe9WPWQso-vIdZCzeMug",
+      "external_id": "UCKoxe9WPWQso-vIdZCzeMug",
+      "name": "Dalia Shkedy",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCKoxe9WPWQso-vIdZCzeMug",
+      "discovered_on": "2026-12-07",
+      "score": 67.68,
+      "metrics": {
+        "subscribers": 22600,
+        "total_views": 19498361,
+        "video_count": 1780,
+        "avg_views_per_video": 10954.14,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "NZXnkkQpYIU",
+            "title": "Andrew Breitbart The American Conservative Who Declared War on the Liberal Mainstream Media Mafia",
+            "description": "Andrew Breitbart- The American Conservative Who Declared War on the Liberal Mainstream Media Mafia. Andrew Breitbart was ...",
+            "published_at": "2026-12-07T09:57:03Z",
+            "url": "https://www.youtube.com/watch?v=NZXnkkQpYIU"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-07T09:57:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCLJP7x6rgYFJMuP59B9LK1A",
+      "external_id": "UCLJP7x6rgYFJMuP59B9LK1A",
+      "name": "El Desconcierto",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCLJP7x6rgYFJMuP59B9LK1A",
+      "discovered_on": "2026-12-07",
+      "score": 67.39,
+      "metrics": {
+        "subscribers": 51300,
+        "total_views": 7584191,
+        "video_count": 2489,
+        "avg_views_per_video": 3047.08,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "s91er3xvgU4",
+            "title": "Periodismo de investigación: los casos Rabat y Julia Chuñil bajo la LUPA",
+            "description": "Qué ocurre cuando una investigación periodística revela decisiones cuestionadas de las autoridades y las explicaciones oficiales ...",
+            "published_at": "2026-12-06T22:00:08Z",
+            "url": "https://www.youtube.com/watch?v=s91er3xvgU4"
+          }
+        ],
+        "channel_description": "Bienvenidos al canal oficial de El Desconcierto ECO! 🌿✨\n\nSomos el espacio audiovisual de El Desconcierto, un medio periodístico independiente chileno comprometido con el futuro de nuestro planeta. Nos interesa abordar temáticas como:\n\n🌱 Medio ambiente y Sostenibilidad | 🔬 Ciencia e Innovación\n⚖️ Derechos Humanos y Justicia Social | 🎭 Cultura y Diversidad\n🔎 Fiscalización y Casos de Corrupción\n\n¿Qué más puedes encontrar en nuestro canal?\n\n📌 Reportajes en profundidad: Investigaciones periodísticas.\n📢 Entrevistas exclusivas: Diálogos con referentes sociales y políticos.\n🎙️ Podcasts y Documentales: Historias narradas para una comunidad curiosa.\n👥 Participación Ciudadana: Espacios para la diversidad y el compromiso social.\nConectamos con una audiencia que busca entender el mundo para transformarlo.\n\n¡Hagamos ECO!\n\n🔔 ¡Suscríbete y activa las notificaciones para no perderte nada!\n\n📰 Lee más en: www.eldesconcierto.cl\n",
+        "latest_video_at": "2026-12-06T22:00:08Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCNHkDqMEWOZNHMhGmpEts7Q",
+      "external_id": "UCNHkDqMEWOZNHMhGmpEts7Q",
+      "name": "Марта Сплетницева ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCNHkDqMEWOZNHMhGmpEts7Q",
+      "discovered_on": "2026-12-07",
+      "score": 64.46,
+      "metrics": {
+        "subscribers": 5440,
+        "total_views": 8743830,
+        "video_count": 478,
+        "avg_views_per_video": 18292.53,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "EYxfHRLyNWY",
+            "title": "Дюжев считает цензуру спасением",
+            "description": "От дерзкого Космоса до главного защитника строгих правил: как изменилась риторика известного актера за последние ...",
+            "published_at": "2026-12-06T17:33:27Z",
+            "url": "https://www.youtube.com/watch?v=EYxfHRLyNWY"
+          }
+        ],
+        "channel_description": "Меня зовут Марта и я рассказываю вам факты и слухи о нашем шоу-бизе! Честно, прямо, интересно 🔥",
+        "latest_video_at": "2026-12-06T17:33:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCBicn4-KFC3XMbASx23ch_A",
+      "external_id": "UCBicn4-KFC3XMbASx23ch_A",
+      "name": "Ahmed Garaad",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCBicn4-KFC3XMbASx23ch_A",
+      "discovered_on": "2026-12-07",
+      "score": 61.37,
+      "metrics": {
+        "subscribers": 7840,
+        "total_views": 509543,
+        "video_count": 193,
+        "avg_views_per_video": 2640.12,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "7wXY2Z4uf5o",
+            "title": "#Daawo Halaaga ka dhacay Baydhabo manta-Ciidamadii Laftagareen oo Lawareegay Magaalada &amp; Khasaaraha.",
+            "description": "AHMED GARAAD | INDEPENDENT JOURNALIST & MEDIA Your Trusted Source for Breaking News, Exclusive Stories, Engaging ...",
+            "published_at": "2026-12-06T14:39:58Z",
+            "url": "https://www.youtube.com/watch?v=7wXY2Z4uf5o"
+          }
+        ],
+        "channel_description": "AHMED GARAAD | INDEPENDENT JOURNALIST & MEDIA\n\nYour Trusted Source for Breaking News, Exclusive Stories, Engaging Programs, and In-Depth Coverage of Global Affairs.\n\nAhmed Garaad is an independent media platform dedicated to delivering timely news, sharing reliable information, raising public awareness, promoting social responsibility, and keeping audiences informed about events around the world.\n\nAHMED GARAAD – Stay Informed. Stay Aware. Know the World.\n\n━━━━━━━━━━━━━━━━\n\n📧 Email: ahmedgaraad07@gmail.com\n\n📞 Contact: +254 746 378 295",
+        "latest_video_at": "2026-12-06T14:39:58Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCPB0MSoRPEjGCpR0zBn26xg",
+      "external_id": "UCPB0MSoRPEjGCpR0zBn26xg",
+      "name": "SEEN SCENES",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCPB0MSoRPEjGCpR0zBn26xg",
+      "discovered_on": "2026-12-07",
+      "score": 57.65,
+      "metrics": {
+        "subscribers": 8830,
+        "total_views": 27296,
+        "video_count": 68,
+        "avg_views_per_video": 401.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "hG2sNu9QfE0",
+            "title": "SpongeBob Censorship Is Finally OVER! 🧽❌",
+            "description": "The brutal SpongeBob censorship trilogy has officially come to an end! After Nickelodeon randomly cut the bomb scene, the soap ...",
+            "published_at": "2026-12-06T10:30:05Z",
+            "url": "https://www.youtube.com/watch?v=hG2sNu9QfE0"
+          }
+        ],
+        "channel_description": "Seen Scenes brings you the best of your favorite movies and TV shows! Here you will find iconic scenes, moments, and lines from all the films, characters, celebrities and actors you love. As movie fans, we give you content we know you will enjoy!\n\n\n\n",
+        "latest_video_at": "2026-12-06T10:30:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UChxJIY_QqTNWfJdQsJVG3jA",
+      "external_id": "UChxJIY_QqTNWfJdQsJVG3jA",
+      "name": "Government Accountability Institute",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UChxJIY_QqTNWfJdQsJVG3jA",
+      "discovered_on": "2026-12-07",
+      "score": 57.41,
+      "metrics": {
+        "subscribers": 3200,
+        "total_views": 2067154,
+        "video_count": 1382,
+        "avg_views_per_video": 1495.77,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "qOKdNmcffiY",
+            "title": "USAID&#39;s Censorship Files // Eric Eggers joins Allen Jackson",
+            "description": "Eric Eggers, Vice President of the Government Accountability Institute, joins Allen Jackson on TBN's Allen Jackson Now.",
+            "published_at": "2026-12-07T00:04:56Z",
+            "url": "https://www.youtube.com/watch?v=qOKdNmcffiY"
+          }
+        ],
+        "channel_description": "The Government Accountability Institute (GAI) is a nonpartisan team of researchers, writers, editors, fact-checkers, and subject matter experts who work to uncover those politicians who abuse public service to feather their own nests and enrich their own families and associates. \n\nThis channel is dedicated to highlighting all of their work and work and research, and how GAI is making waves in the broad political arena holding corrupt politicians and governments accountable. \n\nGAI is a tax-exempt, non-profit organization under the IRS’s 501(c)(3) rules. We rely entirely on contributions from individual donors and foundations to pursue our work and accept no government funds of any kind. \n",
+        "latest_video_at": "2026-12-07T00:04:56Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCj5Wrd44oaHSga18oVAaRUQ",
+      "external_id": "UCj5Wrd44oaHSga18oVAaRUQ",
+      "name": "D.S.M.P. Nexus",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCj5Wrd44oaHSga18oVAaRUQ",
+      "discovered_on": "2026-12-07",
+      "score": 57.04,
+      "metrics": {
+        "subscribers": 3690,
+        "total_views": 113335,
+        "video_count": 110,
+        "avg_views_per_video": 1030.32,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "ZTZAU1zhFCg",
+            "title": "Alt Media Landscape : Who Works For CIA?",
+            "description": "he Alt Media Landscape Survey from D.S.M.P. is a snapshot of the news broadcasting industry in its entirety, from the mainstream ...",
+            "published_at": "2026-12-06T10:48:28Z",
+            "url": "https://www.youtube.com/watch?v=ZTZAU1zhFCg"
+          }
+        ],
+        "channel_description": "D.S.M.P. is a civilian led intelligence operation contained within a contemporary art installation. \nDylan Louis Monroe created D.S.M.P. in 2017, and has produced all of its well known infographics, including the Q-WEB (2017), Cult of Baal Map (2018), and Healing Web (2019). \n",
+        "latest_video_at": "2026-12-06T10:48:28Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCwTpOeo2LHGrPT4CUn_zmUw",
       "external_id": "UCwTpOeo2LHGrPT4CUn_zmUw",
