@@ -2,19 +2,553 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-07T10:26:47Z",
-  "new_this_run": 7,
-  "total_influencers": 1400,
+  "updated_at": "2026-12-08T10:26:15Z",
+  "new_this_run": 12,
+  "total_influencers": 1412,
   "run_summary": {
-    "run_started_at": "2026-12-07T10:26:38Z",
-    "candidate_count": 19,
-    "existing_count": 1393,
-    "selected_new_count": 7,
+    "run_started_at": "2026-12-08T10:26:06Z",
+    "candidate_count": 26,
+    "existing_count": 1400,
+    "selected_new_count": 12,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCeP57zCgmlMrEGBrYJhZUlA",
+      "external_id": "UCeP57zCgmlMrEGBrYJhZUlA",
+      "name": "Overton Magazin",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCeP57zCgmlMrEGBrYJhZUlA",
+      "discovered_on": "2026-12-08",
+      "score": 72.43,
+      "metrics": {
+        "subscribers": 24500,
+        "total_views": 5104671,
+        "video_count": 585,
+        "avg_views_per_video": 8725.93,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "x": "https://twitter.com/OvertonMagazin"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "WPOJzAFfR60",
+            "title": "Gibst Du den Mainstreammedien noch eine Chance, Marcus Klöckner?",
+            "description": "Journalisten sollen informieren, einordnen und die Mächtigen kontrollieren. Doch was geschieht, wenn Medien zunehmend die ...",
+            "published_at": "2026-12-07T19:00:26Z",
+            "url": "https://www.youtube.com/watch?v=WPOJzAFfR60"
+          }
+        ],
+        "channel_description": "Das Overton Magazin versteht sich als Stimme gegen Debatteneinengung und Moralismus. Es hinterfragt die allgemeinen Narrative und ist dezidiert kein ideologisches Sprachrohr oder Verlautbarungsorgan, sondern fühlt sich der Aufklärung verpflichtet. Da auch hinter dem Overton Magazin Menschen stecken, wird es hier und da auch mal falsch liegen. Das ist aber auch in Ordnung, denn sich irren zu können, ist ein wesentlicher Bestandteil der Wahrheitsfindung.\n\nTwitter: https://twitter.com/OvertonMagazin\nTelegram: https://t.me/s/OvertonMagazin\n\nImpressum:\nhttps://overton-magazin.de/impressum/\n\n",
+        "latest_video_at": "2026-12-07T19:00:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCNBIlnY4_s5zeO78A3L9AWg",
+      "external_id": "UCNBIlnY4_s5zeO78A3L9AWg",
+      "name": "de Volkskrant",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCNBIlnY4_s5zeO78A3L9AWg",
+      "discovered_on": "2026-12-08",
+      "score": 69.58,
+      "metrics": {
+        "subscribers": 16600,
+        "total_views": 7587418,
+        "video_count": 747,
+        "avg_views_per_video": 10157.19,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "RWwwoEeP7nM",
+            "title": "Het ultieme alternatief voor social media",
+            "description": "Hoe ontwerp je social media zonder die eindeloze doomscroll? En hoe halen we juist de positieve kanten van platforms naar ...",
+            "published_at": "2026-12-07T18:39:41Z",
+            "url": "https://www.youtube.com/watch?v=RWwwoEeP7nM"
+          },
+          {
+            "query": "alternative media",
+            "video_id": "EKiii8-U7r4",
+            "title": "Het ultieme alternatief voor social media",
+            "description": "Kun je social media platforms zo ontwerpen dat je wél de voordelen hebt, zoals contacten leggen, inspiratie opdoen of gewoon ...",
+            "published_at": "2026-12-07T10:10:14Z",
+            "url": "https://www.youtube.com/watch?v=EKiii8-U7r4"
+          }
+        ],
+        "channel_description": "Dit is het officiële YouTube-kanaal van de Volkskrant: onafhankelijk, betrouwbaar en toegankelijk.",
+        "latest_video_at": "2026-12-07T18:39:41Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCWOefUkswd-OuWz3Oj-j3Vw",
+      "external_id": "UCWOefUkswd-OuWz3Oj-j3Vw",
+      "name": "Bahujan Frontline",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCWOefUkswd-OuWz3Oj-j3Vw",
+      "discovered_on": "2026-12-08",
+      "score": 69.37,
+      "metrics": {
+        "subscribers": 47000,
+        "total_views": 16138312,
+        "video_count": 1879,
+        "avg_views_per_video": 8588.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "ggZYCQiGiKQ",
+            "title": "Why Was &#39;Ambedkar&#39; Muted in a Tamil Film? Censor Board Faces Backlash! Makkal Kaavalan",
+            "description": "A major controversy has erupted over the Tamil film Makkal Kaavalan after the CBFC reportedly ordered the muting of the name ...",
+            "published_at": "2026-12-08T07:49:08Z",
+            "url": "https://www.youtube.com/watch?v=ggZYCQiGiKQ"
+          }
+        ],
+        "channel_description": "India based News Channel of the Bahujan's, by the Bahujan's, for the Bahujan's & Minorities, to Educate the Masses on their Constitutional & Humans Rights.\nहमारे चैनल #Bahujan_Frontline पर हम आपको सटीक, निष्पक्ष और तेज़ समाचार प्रदान करने के लिए समर्पित हैं।\n✅ लेटेस्ट अपडेट्स\n✅ विस्तृत विश्लेषण\n✅ सच्ची और निष्पक्ष पत्रकारिता\n#Bahujan_Frontline #News #BreakingNews #LatestUpdates\n\n",
+        "latest_video_at": "2026-12-08T07:49:08Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCZIaU_N4D6Jdat7sFWLDbIQ",
+      "external_id": "UCZIaU_N4D6Jdat7sFWLDbIQ",
+      "name": "Badri's Bangam",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCZIaU_N4D6Jdat7sFWLDbIQ",
+      "discovered_on": "2026-12-08",
+      "score": 69.23,
+      "metrics": {
+        "subscribers": 34100,
+        "total_views": 33305770,
+        "video_count": 2640,
+        "avg_views_per_video": 12615.82,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "a2qGzr5V-Vs",
+            "title": "Makkal Kavalan Padathula Andha Peru Yen Censor Pannanum? Ellarukkum Theriyume! 😂",
+            "description": "Makkal Kavalan padathula andha perai yen censor pannanum? Andha peru enna, yaarai kurikkudhunu ellarukkume theriyume ...",
+            "published_at": "2026-12-07T16:30:01Z",
+            "url": "https://www.youtube.com/watch?v=a2qGzr5V-Vs"
+          }
+        ],
+        "channel_description": "Badri's Bangam\n\n🔥 Welcome to Badri's Bangam – Your Destination for Tamil Politics, Current Affairs, Cricket, Cinema & Entertainment!\n\nIf you're looking for Tamil political analysis, election updates, Tamil Nadu politics, current affairs discussions, IPL match reviews, cricket updates, movie reviews, OTT recommendations, trending news, and fun commentary, you're in the right place.\n\n🎯 On this channel, you'll find:\n✅ Tamil Nadu Political News & Analysis\n✅ Election Updates & Political Discussions\n✅ Current Affairs & Trending Topics\n✅ IPL & Cricket Match Reviews\n✅ CSK, RCB, India Cricket Updates\n✅ Tamil Movie Reviews & Box Office Updates\n✅ OTT Series Recommendations\n✅ Entertainment News & Reactions\n✅ Funny Shorts & 90s Kid Content\n\n\n#TamilPolitics #CurrentAffairs #TamilNews #TNPolitics #ElectionUpdates #IPL #Cricket #CSK #RCB #MovieReview #OTTUpdates #TamilCinema #BadrisBangam\n",
+        "latest_video_at": "2026-12-07T16:30:01Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCb6idwGLVZlT4rCks7gz6KA",
+      "external_id": "UCb6idwGLVZlT4rCks7gz6KA",
+      "name": "The Conscious Resistance",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCb6idwGLVZlT4rCks7gz6KA",
+      "discovered_on": "2026-12-08",
+      "score": 68.28,
+      "metrics": {
+        "subscribers": 75800,
+        "total_views": 6297342,
+        "video_count": 2375,
+        "avg_views_per_video": 2651.51,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "0xsNAmWs2Yw",
+            "title": "Why Independent Journalists Should Take The AI Transparency Pledge",
+            "description": "In his recent round table conversation with James Corbett, I outline the AI transparency pledge of the Independent Media Alliance ...",
+            "published_at": "2026-12-07T19:16:27Z",
+            "url": "https://www.youtube.com/watch?v=0xsNAmWs2Yw"
+          }
+        ],
+        "channel_description": "True crime for freedom lovers, The Conscious Resistance challenges corporate and state power while offering real solutions for community flourishing. We work to create a world where corporate and state power does not rule over the  lives of free human beings.\n\nThe Conscious Resistance Network is an independent media organization focused on empowering individuals through hard hitting investigative journalism, as well as explorations of political philosophy and spirituality. Our website and channel covers a wide range of topics from US and geopolitics, anarchism/voluntaryism, agorism, digital technology and surveillance, Technocracy, UFO's, as well as solutions like Exit & Build strategy and Liberation 2030.\n\nLearn more at TheConsciousResistance.com\n\n",
+        "latest_video_at": "2026-12-07T19:16:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCqftCbjuqgBLTHluPn0T1RQ",
+      "external_id": "UCqftCbjuqgBLTHluPn0T1RQ",
+      "name": "Pruthvi infotainments",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCqftCbjuqgBLTHluPn0T1RQ",
+      "discovered_on": "2026-12-08",
+      "score": 67.67,
+      "metrics": {
+        "subscribers": 6990,
+        "total_views": 3747703,
+        "video_count": 264,
+        "avg_views_per_video": 14195.84,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "xCDpQfEqm5Y",
+            "title": "🎬 Tamil Cinema Censorship Controversy!",
+            "description": "Tamil Cinema Censorship Controversy! The recently released Tamil movie Makkal Kaavalan has caught everyone's attention for ...",
+            "published_at": "2026-12-08T02:54:49Z",
+            "url": "https://www.youtube.com/watch?v=xCDpQfEqm5Y"
+          },
+          {
+            "query": "censorship news",
+            "video_id": "ZmE-J-zqpho",
+            "title": "🎬 Tamil Cinema Censorship Controversy! @pruthvikinfotainments Explained !! ",
+            "description": "Tamil Cinema Censorship Controversy! The recently released Tamil movie Makkal Kaavalan has caught everyone's attention for ...",
+            "published_at": "2026-12-07T16:52:11Z",
+            "url": "https://www.youtube.com/watch?v=ZmE-J-zqpho"
+          }
+        ],
+        "channel_description": "Pruthvi Infotainments 🚀\n\nಇತಿಹಾಸ, ನಿಗೂಢ ಘಟನೆಗಳು, ನಿಜ ಜೀವನದ ಕಥೆಗಳು, Case Studies, Technology, AI ಮತ್ತು Interesting Facts — ಎಲ್ಲವನ್ನೂ ಸರಳವಾಗಿ ತಿಳಿದುಕೊಳ್ಳುವ ಜಾಗ.\n\nಜಗತ್ತನ್ನು ಬದಲಿಸಿದ ವ್ಯಕ್ತಿಗಳು, ಕಂಪನಿಗಳ ಏಳು-ಬೀಳು, ವಿಚಿತ್ರ ಘಟನೆಗಳು ಮತ್ತು ನಮಗೆ ಗೊತ್ತಿರದ ಸತ್ಯಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಸುತ್ತೇವೆ.\n\n📚 Learn • Explore • Discover\n\n🔔 ಇಂತಹ ಕುತೂಹಲಕಾರಿ ಕಥೆಗಳು ಮತ್ತು Knowledgeಗಾಗಿ Subscribe ಮಾಡಿ.\n\n📩 For queries: pruthvik.techtime@gmail.com\n",
+        "latest_video_at": "2026-12-08T02:54:49Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC6KANkGkrZ059snXGo650hA",
+      "external_id": "UC6KANkGkrZ059snXGo650hA",
+      "name": "The AlphaWarrior Show",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC6KANkGkrZ059snXGo650hA",
+      "discovered_on": "2026-12-08",
+      "score": 66.15,
+      "metrics": {
+        "subscribers": 19900,
+        "total_views": 1946345,
+        "video_count": 300,
+        "avg_views_per_video": 6487.82,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "CFVPCKjMfBk",
+            "title": "USAID THE SAGA | EXPOSED | THE CENSORSHIP | OPERATIVES | WARS | BILL GATES | Q &amp; THE PLAN - EP.631",
+            "description": "Health & Wellness • NUTRONICS: https://www.nutronicslabs.com/?ref=ALPHAIGF Promo Code: ALPHAIGF The AlphaWarrior ...",
+            "published_at": "2026-12-08T05:27:42Z",
+            "url": "https://www.youtube.com/watch?v=CFVPCKjMfBk"
+          }
+        ],
+        "channel_description": "An American Patriot with a voice for freedom. Alfredo Luna has experience as a Combat Veteran Marine in Iraq (2003) and almost a decade and half in Law Enforcement including as a Gang Detective and Under Cover Operations. Certified multiple times as an Expert Witness in the California Courts and surviving four officer involved shootings, Alfredo operates in chaos as only a warrior could. This channel is for Patriots, Alphas and the Warriors across the globe.\n\nPlease help if your can: \nwww.GiveSendGo.com/DefendPatriotLuna\nVENMO: @AlphaWarrior21   (Last four 9164)\nTwitter: @xAlphaWarriorx & @AlphaWarriorPod\nRumble: TheAlphaWarriorShow\nwww.TheAlphaWarriorShow.tv\n\n",
+        "latest_video_at": "2026-12-08T05:27:42Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCac6l7WNUUtYGd3PhsMNNKg",
+      "external_id": "UCac6l7WNUUtYGd3PhsMNNKg",
+      "name": "Stunt Ai ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCac6l7WNUUtYGd3PhsMNNKg",
+      "discovered_on": "2026-12-08",
+      "score": 65.83,
+      "metrics": {
+        "subscribers": 13900,
+        "total_views": 64652,
+        "video_count": 7,
+        "avg_views_per_video": 9236.0,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "sWJXwmIxfFE",
+            "title": "Best Buffer Alternative? Automate Your Social Media With OneUp!",
+            "description": "Try OneUp:- https://www.oneupapp.io Looking for the best Buffer alternative to manage and automate your social media accounts ...",
+            "published_at": "2026-12-07T16:30:01Z",
+            "url": "https://www.youtube.com/watch?v=sWJXwmIxfFE"
+          }
+        ],
+        "channel_description": "Welcome to Stunt Ai!\n\nDiscover the latest AI tools, powerful software, and cutting-edge tech. We create easy-to-follow tutorials, reviews, and guides to help you make the most of AI.\n\nFor business inquiries :- stuntaibusiness@gmail.com\n\n\n\nHIGGS-RQSF2",
+        "latest_video_at": "2026-12-07T16:30:01Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC2QxmvtiZS1DUJ4D1HtMR3w",
+      "external_id": "UC2QxmvtiZS1DUJ4D1HtMR3w",
+      "name": "Sean Whalen",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC2QxmvtiZS1DUJ4D1HtMR3w",
+      "discovered_on": "2026-12-08",
+      "score": 65.47,
+      "metrics": {
+        "subscribers": 25700,
+        "total_views": 1821645,
+        "video_count": 551,
+        "avg_views_per_video": 3306.07,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "5qyPV-ceyvQ",
+            "title": "Independent Media Won ft. Nick Shirley #shorts",
+            "description": "One video on X did what mainstream media never could: 4 billion views, no permission needed. @NickShirley joins Sean Whalen ...",
+            "published_at": "2026-12-08T00:00:17Z",
+            "url": "https://www.youtube.com/watch?v=5qyPV-ceyvQ"
+          }
+        ],
+        "channel_description": "Sean Whalen is the founder and CEO of LIONS NOT SHEEP, and the tech platform Jedari.\n\nSean is a best selling author of the book 'HOW TO MAKE SH*T HAPPEN', Investor, Speaker, Coach and Race Car Driver. \n\nPersonal Website http://seanwhalen.com\n\nLions Not Sheep Website http://lionsnotsheep.com/",
+        "latest_video_at": "2026-12-08T00:00:17Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCo5GowlgCPcIzU6FTY0xECw",
+      "external_id": "UCo5GowlgCPcIzU6FTY0xECw",
+      "name": "Deporte Total",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCo5GowlgCPcIzU6FTY0xECw",
+      "discovered_on": "2026-12-08",
+      "score": 65.39,
+      "metrics": {
+        "subscribers": 32300,
+        "total_views": 7411653,
+        "video_count": 3194,
+        "avg_views_per_video": 2320.49,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "TJWS76DsD70",
+            "title": "¡Crisis en la cancha, censura en la prensa!",
+            "description": "Atención, colegas de medios y deportes! Toto nos abre los ojos sobre cómo silencian a las voces críticas en el fútbol boliviano.",
+            "published_at": "2026-12-07T19:49:43Z",
+            "url": "https://www.youtube.com/watch?v=TJWS76DsD70"
+          }
+        ],
+        "channel_description": "Toda la información del deporte boliviano y mundial de primera mano. Periodismo deportivo responsable",
+        "latest_video_at": "2026-12-07T19:49:43Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCrIxabzqXjBXVH44hHGNuyA",
+      "external_id": "UCrIxabzqXjBXVH44hHGNuyA",
+      "name": "Nächster Halt Freiheit",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCrIxabzqXjBXVH44hHGNuyA",
+      "discovered_on": "2026-12-08",
+      "score": 61.54,
+      "metrics": {
+        "subscribers": 8820,
+        "total_views": 3275588,
+        "video_count": 1354,
+        "avg_views_per_video": 2419.19,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "XLngPIsIVHE",
+            "title": "Siegmund-Wahl: AUF1 und COMPACT ausgesperrt! Was ist bei der AfD los?",
+            "description": "Was ist denn da bitte los in Sachsen-Anhalt? Am heutigen 8. Dezember 2026 könnte mit Ulrich Siegmund erstmals ein ...",
+            "published_at": "2026-12-08T08:49:45Z",
+            "url": "https://www.youtube.com/watch?v=XLngPIsIVHE"
+          }
+        ],
+        "channel_description": "\nWir wandern nach Ungarn aus! Früher gab es ein Fotoalbum, heute geht es moderner :-) Da wir wohl nur 1 mal in unserem Leben auswandern, wollen wir das festhalten. Damit ihr nicht die gleichen Fehler machen werdet wie wir, wollen wir Euch auf diese spannende Reise mitnehmen. Von der Anfangsidee, über die mühsame Haussuche, über bürokratische Hürden und vieles am Rande wollen wir nun mehrmals in der Woche berichten.\nMit einem Abo verpasst ihr keine Folge unserer Auswanderergeschichte aus dem wahren Leben :-)\n\nBeste Grüße Ron\n\n**Impressum**\nAngaben gemäß § 5 DDG:\nRony Manfred Aiple\nDózsa Utca 8\n7584 Babócsa\nUngarn\n\nKontakt:\nE-Mail: nhf@mail.de\n\nVerantwortlich für den Inhalt nach § 18 Abs. 2 MStV:\nRony Manfred Aiple",
+        "latest_video_at": "2026-12-08T08:49:45Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCtXhFLwoqp6zwvnvw0d7tcA",
+      "external_id": "UCtXhFLwoqp6zwvnvw0d7tcA",
+      "name": "AJI Indonesia",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCtXhFLwoqp6zwvnvw0d7tcA",
+      "discovered_on": "2026-12-08",
+      "score": 55.85,
+      "metrics": {
+        "subscribers": 4190,
+        "total_views": 224950,
+        "video_count": 452,
+        "avg_views_per_video": 497.68,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "-eCHekqa_Zo",
+            "title": "Awarding Embassy Tulip Award 2026 | Panel Discussion “Protecting Journalism, Securing the Future&quot;",
+            "description": "Pengakuan Internasional atas Perjuangan Kebebasan Pers di Indonesia! Untuk pertama kalinya, AJI Indonesia menerima ...",
+            "published_at": "2026-12-07T17:27:25Z",
+            "url": "https://www.youtube.com/watch?v=-eCHekqa_Zo"
+          }
+        ],
+        "channel_description": "Aliansi Jurnalis Independen (AJI) Indonesia\nWebsite: aji.or.id \nTwitter: @AJIIndonesia",
+        "latest_video_at": "2026-12-07T17:27:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCKoxe9WPWQso-vIdZCzeMug",
       "external_id": "UCKoxe9WPWQso-vIdZCzeMug",

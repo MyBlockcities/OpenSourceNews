@@ -2,19 +2,156 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-07T10:26:57Z",
-  "new_this_run": 2,
-  "total_influencers": 714,
+  "updated_at": "2026-12-08T10:26:24Z",
+  "new_this_run": 3,
+  "total_influencers": 717,
   "run_summary": {
-    "run_started_at": "2026-12-07T10:26:38Z",
-    "candidate_count": 9,
-    "existing_count": 712,
-    "selected_new_count": 2,
+    "run_started_at": "2026-12-08T10:26:06Z",
+    "candidate_count": 10,
+    "existing_count": 714,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCgLQm-3KVSGoXD1M7k_YxHQ",
+      "external_id": "UCgLQm-3KVSGoXD1M7k_YxHQ",
+      "name": "Cirugía Bariátrica CDMX",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCgLQm-3KVSGoXD1M7k_YxHQ",
+      "discovered_on": "2026-12-08",
+      "score": 64.77,
+      "metrics": {
+        "subscribers": 16400,
+        "total_views": 1653841,
+        "video_count": 368,
+        "avg_views_per_video": 4494.13,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "zopXPHRPR58",
+            "title": "Medicamentos tipo GLP-1 y cirugía bariátrica: ¿Y si hay otro camino? | Una nueva esperanza",
+            "description": "Una nueva esperanza es una historia sobre las diferentes posibilidades en el tratamiento de la obesidad. Los medicamentos tipo ...",
+            "published_at": "2026-12-08T00:30:36Z",
+            "url": "https://www.youtube.com/watch?v=zopXPHRPR58"
+          }
+        ],
+        "channel_description": "DEDICADO A TODOS AQUELLOS QUE BUSCAN TRANSFORMARSE y ENTREGARSE MÁS AÑOS y MEJOR CALIDAD DE VIDA\n\n¡Atrévete a disfrutar de una nueva vida!\n\nSOMOS EXPERTOS EN CIRUGÍA BARIÁTRICA Y CIRUGÍA ROBÓTICA.\n-  MANGA GÁSTRICA\n-  BYPASS GÁSTRICO\n-  MINI GASTRIC BYPASS\n-  CIRUGÍA DE CONVERSIÓN\n-  Cirugía Bariátrica asistida con ROBOT\n",
+        "latest_video_at": "2026-12-08T00:30:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC03hMB6Ed0gSt91z4jplT4g",
+      "external_id": "UC03hMB6Ed0gSt91z4jplT4g",
+      "name": "Antra Otot",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC03hMB6Ed0gSt91z4jplT4g",
+      "discovered_on": "2026-12-08",
+      "score": 64.34,
+      "metrics": {
+        "subscribers": 3750,
+        "total_views": 499957,
+        "video_count": 172,
+        "avg_views_per_video": 2906.73,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/antrasena7"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "TB-500 peptide",
+            "video_id": "AQj_FjF2D2E",
+            "title": "PENJELASAN PEPTIDE INDONESIA",
+            "description": "TRAKRIR SAYA KOPI DI https://sociabuzz.com/otot . WA https://wa.link/7dgd5h . Ig: https://www.instagram.com/antrasena7/ . my ...",
+            "published_at": "2026-12-08T07:05:18Z",
+            "url": "https://www.youtube.com/watch?v=AQj_FjF2D2E"
+          }
+        ],
+        "channel_description": "Hay, saya antrasena\n\nChannel ini adalah channel yang fokus kepada olahraga, pola makan, atau apapun yang berhubungan dengan kebugaran",
+        "latest_video_at": "2026-12-08T07:05:18Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCMlr1hHGF2D1U54tZ4Zk9SA",
+      "external_id": "UCMlr1hHGF2D1U54tZ4Zk9SA",
+      "name": "Hack My Age : Menopause Upgrade",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCMlr1hHGF2D1U54tZ4Zk9SA",
+      "discovered_on": "2026-12-08",
+      "score": 59.51,
+      "metrics": {
+        "subscribers": 8950,
+        "total_views": 449546,
+        "video_count": 484,
+        "avg_views_per_video": 928.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "vsx_8TKR9Uk",
+            "title": "Peptide Formulator Explains Oral BPC-157, GHK-Cu and How to Heal Your Gut",
+            "description": "Did you know some peptides can be taken as a capsule, no needles needed? Are you dealing with bloating, a nagging injury or ...",
+            "published_at": "2026-12-07T12:00:40Z",
+            "url": "https://www.youtube.com/watch?v=vsx_8TKR9Uk"
+          }
+        ],
+        "channel_description": "Join us as we delve into the world of peri and post menopause, uncovering the secrets to optimizing and upgrading this transformative phase of life. Hosted by gerontologist & biohacker Zora Benhamou, this podcast cuts through the noise, providing valuable information for women navigating menopause. Our guest experts, hailing from all corners of the globe, share their insights on menopause, hormones, and longevity. Get ready to hack menopause and make it the smoothest, most empowering chapter of your life!",
+        "latest_video_at": "2026-12-07T12:00:40Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UC0-Fzh1NdO2ScdWShyZ-qfA",
       "external_id": "UC0-Fzh1NdO2ScdWShyZ-qfA",

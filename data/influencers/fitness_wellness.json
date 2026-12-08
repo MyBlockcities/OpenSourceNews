@@ -2,19 +2,331 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-07T10:27:01Z",
-  "new_this_run": 9,
-  "total_influencers": 2108,
+  "updated_at": "2026-12-08T10:26:27Z",
+  "new_this_run": 10,
+  "total_influencers": 2118,
   "run_summary": {
-    "run_started_at": "2026-12-07T10:26:38Z",
-    "candidate_count": 39,
-    "existing_count": 2099,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-08T10:26:06Z",
+    "candidate_count": 43,
+    "existing_count": 2108,
+    "selected_new_count": 10,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCmjylZry8yrWR1L9l827Idw",
+      "external_id": "UCmjylZry8yrWR1L9l827Idw",
+      "name": "NutriAnatomy 3D",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCmjylZry8yrWR1L9l827Idw",
+      "discovered_on": "2026-12-08",
+      "score": 72.0,
+      "metrics": {
+        "subscribers": 19300,
+        "total_views": 32948873,
+        "video_count": 207,
+        "avg_views_per_video": 159173.3,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "GxaovHA6V_Y",
+            "title": "He Spent Millions to Age Slower — Then Quit Rapamycin. What Actually Remained?",
+            "description": "He spent millions trying to slow ageing — then quit rapamycin. What actually remained? ⏳ Rapamycin extended lifespan in mice, ...",
+            "published_at": "2026-12-08T04:10:15Z",
+            "url": "https://www.youtube.com/watch?v=GxaovHA6V_Y"
+          }
+        ],
+        "channel_description": "Welcome to NutriAnatomy 3D!\n\nWe create high-quality 3D animations that show how fruits, herbs, and natural foods impact the human body from the inside.\nOur mission is to simplify health science with clear, visual storytelling.\n\nOn this channel, you will find:\n\n• 3D fruit-to-organ animations\n• Natural health benefits explained visually\n• Body anatomy reactions\n• Science-based information\n• Short, easy-to-understand videos\n\nOur content is designed for global viewers who want quick, reliable, and visually engaging health knowledge.\n\nStay healthy, stay educated — with NutriAnatomy 3D.\n",
+        "latest_video_at": "2026-12-08T04:10:15Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCVu88NsF4ynzHaAlvhTNHwg",
+      "external_id": "UCVu88NsF4ynzHaAlvhTNHwg",
+      "name": "Comadres Unfiltered",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCVu88NsF4ynzHaAlvhTNHwg",
+      "discovered_on": "2026-12-08",
+      "score": 57.51,
+      "metrics": {
+        "subscribers": 5640,
+        "total_views": 976788,
+        "video_count": 1379,
+        "avg_views_per_video": 708.33,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "Vmz5b3X0XF0",
+            "title": "Before You Try Peptides, Watch This! | Dr. Jennifer Berman - Episode 81",
+            "description": "Everyone is talking about peptides, but what exactly are they, and are they really worth the hype? In this episode of Comadres ...",
+            "published_at": "2026-12-07T23:21:43Z",
+            "url": "https://www.youtube.com/watch?v=Vmz5b3X0XF0"
+          }
+        ],
+        "channel_description": "Cheers, laughs, and keeping it Raw, Real and Relatable! \nWelcome to Comadres Unfiltered, where four bilingual and bicultural comadres - Argelia, Mindy, Janett, and Diana - create a vibrant space to laugh, vent, and get real about sex, motherhood, marriage, and everything in between. Leave the kids and partners behind because here, it's all about celebrating friendship with tons of fun and a few cocktails. Get ready for unfiltered conversations, heartfelt laughs, and a dose of realness as we navigate life's ups and downs together. So grab your favorite drink, join our Comadre Tribe, and let's toast to the true power of sisterhood. ¡Salud! 🍹\n",
+        "latest_video_at": "2026-12-07T23:21:43Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:49bf18adb1c9ab67e39d",
+      "external_id": "49bf18adb1c9ab67e39d",
+      "name": "Sofia Yablonskaya",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/DxBm3G6iyzg5gaTLW/china-ai-safety-regulation-monthly-monitor-issue-2-october-1",
+      "discovered_on": "2026-12-08",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/TencentHunyuan"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "China AI Safety Regulation Monthly Monitor, Issue 2 (October 2026)"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:bbcf16a3a7acd2c9482e",
+      "external_id": "bbcf16a3a7acd2c9482e",
+      "name": "Vladimir Necula",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/j7FBW5aQ6mbpYat24/the-missing-feedback-loop-in-ai-safety-research",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "The Missing Feedback Loop in AI Safety Research"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:86e25fc11e0fe42c6e76",
+      "external_id": "86e25fc11e0fe42c6e76",
+      "name": "Nathan Weldegiorgis",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/8nbcSZgfmsZKfyaAv/the-need-for-cheating-model-organisms-beyond-coding-1",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "The Need for Cheating Model Organisms Beyond Coding"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:0bc370925a94abcf753a",
+      "external_id": "0bc370925a94abcf753a",
+      "name": "Monofrogue",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/eiQRYjmiXRgnrXvgy/no-the-weather-gauge-was-not-a-tactical-disadvantage-in",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "No, the weather gauge was not a tactical disadvantage in Napoleonic sea battles"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7dcdfeb58d27b27e8a61",
+      "external_id": "7dcdfeb58d27b27e8a61",
+      "name": "Jaroslaw Kuisz, Karolina Wigura",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/rise-alt-west",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The Rise of the Alt-West"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:0830ff6c3373b7297652",
+      "external_id": "0830ff6c3373b7297652",
+      "name": "Jadair",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/s6fnPCPmswGFwHDEj/a-strategy-for-the-checker-problem-in-physical-ai-1",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "A Strategy for the Checker Problem in Physical AI"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:e7117499c37e4637cc25",
+      "external_id": "e7117499c37e4637cc25",
+      "name": "American Psychohistory",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/Q2xnjnc7EFzJLNkfb/dr-whitehat-or-how-i-stopped-worrying-and-learned-to-love",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Dr. Whitehat or: How I Stopped Worrying and Learned to Love Recursive Self-Improvement"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:d88d050a65dbf3d69dd9",
+      "external_id": "d88d050a65dbf3d69dd9",
+      "name": "Altaer",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/ofrunYgpxFG4nKC8N/practical-steps-you-can-take-to-prepare-for-the",
+      "discovered_on": "2026-12-08",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Practical steps you can take to prepare for the Hackpocalypse"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCuzlo4avPCd6yKXDUCDiyPg",
       "external_id": "UCuzlo4avPCd6yKXDUCDiyPg",
