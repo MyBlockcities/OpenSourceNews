@@ -2,19 +2,71 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-08T10:26:12Z",
-  "new_this_run": 2,
-  "total_influencers": 491,
+  "updated_at": "2026-12-09T10:29:53Z",
+  "new_this_run": 1,
+  "total_influencers": 492,
   "run_summary": {
-    "run_started_at": "2026-12-08T10:26:06Z",
+    "run_started_at": "2026-12-09T10:29:48Z",
     "candidate_count": 35,
-    "existing_count": 489,
-    "selected_new_count": 2,
+    "existing_count": 491,
+    "selected_new_count": 1,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC8VDkFIlPtAphvCCICfygCw",
+      "external_id": "UC8VDkFIlPtAphvCCICfygCw",
+      "name": "DeFi Crypto",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UC8VDkFIlPtAphvCCICfygCw",
+      "discovered_on": "2026-12-09",
+      "score": 63.19,
+      "metrics": {
+        "subscribers": 2900,
+        "total_views": 71353,
+        "video_count": 73,
+        "avg_views_per_video": 977.44,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "real estate tokenization",
+          "tokenized real estate"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "real estate tokenization",
+            "video_id": "povZZGEN9-M",
+            "title": "Jornal da Tokenização #1: CVM, cartórios, crédito privado e a mainnet da NVNM Chain",
+            "description": "As notícias mais recentes sobre tokenização no Brasil, apresentadas pelo nosso mascote âncora. 0:00 Abertura 0:22 CVM admite ...",
+            "published_at": "2026-12-08T22:00:06Z",
+            "url": "https://www.youtube.com/watch?v=povZZGEN9-M"
+          },
+          {
+            "query": "tokenized real estate",
+            "video_id": "povZZGEN9-M",
+            "title": "Jornal da Tokenização #1: CVM, cartórios, crédito privado e a mainnet da NVNM Chain",
+            "description": "As notícias mais recentes sobre tokenização no Brasil, apresentadas pelo nosso mascote âncora. 0:00 Abertura 0:22 CVM admite ...",
+            "published_at": "2026-12-08T22:00:06Z",
+            "url": "https://www.youtube.com/watch?v=povZZGEN9-M"
+          }
+        ],
+        "channel_description": "Apresentando conteúdo sobre DeFi - Finanças Descentralizadas.\n\nTelegram DeFi & Crypto\nhttps://t.me/deficryptomoon\n\nComunidade MANTRA em português\nhttps://t.me/MANTRAPOR\n\nGanhe desconto nas taxas da Binance\nhttps://www.binance.com/pt/register?ref=42628083\n\n",
+        "latest_video_at": "2026-12-08T22:00:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCGugIS2YM7pHbry-f28-Y9A",
       "external_id": "UCGugIS2YM7pHbry-f28-Y9A",

@@ -2,19 +2,143 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-08T10:26:24Z",
-  "new_this_run": 3,
-  "total_influencers": 717,
+  "updated_at": "2026-12-09T10:30:05Z",
+  "new_this_run": 2,
+  "total_influencers": 719,
   "run_summary": {
-    "run_started_at": "2026-12-08T10:26:06Z",
-    "candidate_count": 10,
-    "existing_count": 714,
-    "selected_new_count": 3,
+    "run_started_at": "2026-12-09T10:29:48Z",
+    "candidate_count": 9,
+    "existing_count": 717,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCNcKQS1hE2lqscQXby1wcYQ",
+      "external_id": "UCNcKQS1hE2lqscQXby1wcYQ",
+      "name": "Líderes por México",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCNcKQS1hE2lqscQXby1wcYQ",
+      "discovered_on": "2026-12-09",
+      "score": 71.88,
+      "metrics": {
+        "subscribers": 22500,
+        "total_views": 5886447,
+        "video_count": 772,
+        "avg_views_per_video": 7624.93,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://youtube.com/@lideres_pormexico"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "oNVq-dfHqY0",
+            "title": "BAJAR DE PESO CON GLP Y PÉPTIDOS SIN CUIDAR EL MÚSCULO ES UN RIESGO",
+            "description": "Melina Dionyssiou explica cómo actúan Mounjaro, los GLP y los péptidos en la saciedad y el vaciado gástrico para perder peso.",
+            "published_at": "2026-12-08T20:00:19Z",
+            "url": "https://www.youtube.com/watch?v=oNVq-dfHqY0"
+          }
+        ],
+        "channel_description": "Entrevistas con los líderes que crean oportunidades en México. Host: Juan Carlos Esquivel.\nUn espacio donde el éxito individual se convierte en una lección para todos.\n\n🎯 ¿Qué es Líderes por México?\nEs una serie de entrevistas profundas con aquellos mexicanos excepcionales cuyo liderazgo está transformando el país. Aprenderás sus estrategias, sus métodos y la mentalidad que los llevó a la cima.\n\n🔔 𝗦𝗨𝗦𝗖𝗥𝗜́𝗕𝗘𝗧𝗘 𝗮𝗾𝘂𝗶́: https://youtube.com/@lideres_pormexico\ny activa la campanita para no perderte ningún episodio.\n",
+        "latest_video_at": "2026-12-08T20:00:19Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UClV6myJSYcy_-tQkgqVL5dw",
+      "external_id": "UClV6myJSYcy_-tQkgqVL5dw",
+      "name": "BioHack Stack",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UClV6myJSYcy_-tQkgqVL5dw",
+      "discovered_on": "2026-12-09",
+      "score": 69.99,
+      "metrics": {
+        "subscribers": 2870,
+        "total_views": 104643,
+        "video_count": 46,
+        "avg_views_per_video": 2274.85,
+        "matched_queries": 1,
+        "sample_videos": 5
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "tY-9JJKzW_U",
+            "title": "Why Is BPC-157 Banned in Sport?",
+            "description": "Look up BPC-157 on the 2026 WADA Prohibited List and you'll find it under S0. What does that tell an athlete about eligibility, and ...",
+            "published_at": "2026-12-09T05:24:28Z",
+            "url": "https://www.youtube.com/watch?v=tY-9JJKzW_U"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "u2JOxPOzJI8",
+            "title": "BPC-157 Capsules, Sprays and Injections: Same Evidence?",
+            "description": "Same name on the label, three different routes. Here's how to tell whether a study actually tested the molecule, product and ...",
+            "published_at": "2026-12-09T05:24:20Z",
+            "url": "https://www.youtube.com/watch?v=u2JOxPOzJI8"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "qfvbbqwEDO0",
+            "title": "“BPC-157 Worked for Me.” How Would You Know Why?",
+            "description": "Your training partner feels better. What would recovery have looked like without the peptide? A quick guide to the hardest ...",
+            "published_at": "2026-12-09T05:24:11Z",
+            "url": "https://www.youtube.com/watch?v=qfvbbqwEDO0"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "gY_Hzel7uRI",
+            "title": "BPC-157 Changed Tendon Cells. What About Your Shoulder?",
+            "description": "A tendon cell moving across a culture dish is a fascinating result. What would it take to connect that observation to a shoulder that ...",
+            "published_at": "2026-12-09T05:24:03Z",
+            "url": "https://www.youtube.com/watch?v=gY_Hzel7uRI"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "k3-VFlStuHI",
+            "title": "What Does BPC-157 Have to Do With Stomach Juice?",
+            "description": "The stomach-juice origin story is strange enough to remember. Here's how it connects to a synthetic peptide made of 15 amino ...",
+            "published_at": "2026-12-09T05:23:36Z",
+            "url": "https://www.youtube.com/watch?v=k3-VFlStuHI"
+          }
+        ],
+        "channel_description": "Welcome to BioHack Stack — the frontier of experimental drugs, fringe therapeutics, and underground biohacking. From smart drugs and nootropics to off-label experiments and futuristic biotech, we dive into the stacks that push human performance beyond the edge.\nSince we don’t have a big team behind us, we harness the power of AI to help generate our videos, letting us explore more topics, faster, and with sharper insight.\nSubscribe if you’re ready to explore the science, the hype, and the hacks shaping tomorrow’s biology today.\n\n",
+        "latest_video_at": "2026-12-09T05:24:28Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCgLQm-3KVSGoXD1M7k_YxHQ",
       "external_id": "UCgLQm-3KVSGoXD1M7k_YxHQ",

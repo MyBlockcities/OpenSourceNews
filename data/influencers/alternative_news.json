@@ -2,19 +2,499 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-08T10:26:15Z",
-  "new_this_run": 12,
-  "total_influencers": 1412,
+  "updated_at": "2026-12-09T10:29:56Z",
+  "new_this_run": 11,
+  "total_influencers": 1423,
   "run_summary": {
-    "run_started_at": "2026-12-08T10:26:06Z",
-    "candidate_count": 26,
-    "existing_count": 1400,
-    "selected_new_count": 12,
+    "run_started_at": "2026-12-09T10:29:48Z",
+    "candidate_count": 24,
+    "existing_count": 1412,
+    "selected_new_count": 11,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCpPulq6BZ1LFVaFz6AdaKDw",
+      "external_id": "UCpPulq6BZ1LFVaFz6AdaKDw",
+      "name": "MOVIE-MINER",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCpPulq6BZ1LFVaFz6AdaKDw",
+      "discovered_on": "2026-12-09",
+      "score": 73.46,
+      "metrics": {
+        "subscribers": 35000,
+        "total_views": 58097237,
+        "video_count": 681,
+        "avg_views_per_video": 85311.65,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "TAdgqMUmwWM",
+            "title": "Why Salman Khan Movie Matrubhumi Changed Its Script 🤔",
+            "description": "Why Salman Khan Movie Matrubhumi Changed Its Script Did the director of Salman Khan's movie Matrubhumi secretly admit to ...",
+            "published_at": "2026-12-09T00:30:03Z",
+            "url": "https://www.youtube.com/watch?v=TAdgqMUmwWM"
+          }
+        ],
+        "channel_description": "So hello my favourite viewers my channel - made a movies,web series and show breakdown, hidden details and Easter Eggs explained, review, and new updates, leaks about upcoming film and series,\n\nContant----Movies---web series---And---show--reviews and breakdown\n\n               Nice to meet you 🤗\n                     MOVIE-MINER ",
+        "latest_video_at": "2026-12-09T00:30:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCOyD-kV3zB8Cm4LI4qtd9tA",
+      "external_id": "UCOyD-kV3zB8Cm4LI4qtd9tA",
+      "name": "Panamericana Noticias",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCOyD-kV3zB8Cm4LI4qtd9tA",
+      "discovered_on": "2026-12-09",
+      "score": 73.35,
+      "metrics": {
+        "subscribers": 89000,
+        "total_views": 58818108,
+        "video_count": 2679,
+        "avg_views_per_video": 21955.25,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "otgXWJClV6M",
+            "title": "Debate de censura contra el canciller Carlos Espá será este jueves 10 y exige 66 votos",
+            "description": "Desde el set de Esta Noche con Milagros Leiva, informó que el Pleno debatirá este jueves 10 la censura contra el canciller ...",
+            "published_at": "2026-12-09T06:13:00Z",
+            "url": "https://www.youtube.com/watch?v=otgXWJClV6M"
+          }
+        ],
+        "channel_description": "¡Bienvenidos al canal oficial de Panamericana Noticias! \n\nMantente informado con las noticias más importantes del Perú y el mundo, con una cobertura clara, oportuna y comprometida con la información.\n\n🎥 Encuentra noticias de actualidad, política, economía, seguridad, denuncias, reportajes de investigación, entrevistas, transmisiones en vivo y coberturas especiales.\n\n📺 Revive los mejores momentos de nuestros noticieros y programas periodísticos de Panamericana Televisión.\n\n🔔 ¡Suscríbete y activa la campanita para estar siempre informado!\n\n🌐 Más noticias: https://panamericana.pe\n\n#PanamericanaNoticias #NoticiasPeru #PanamericanaTelevision",
+        "latest_video_at": "2026-12-09T06:13:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC4V4r51r37Ko1n-OJ6ReuxQ",
+      "external_id": "UC4V4r51r37Ko1n-OJ6ReuxQ",
+      "name": "By the people",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC4V4r51r37Ko1n-OJ6ReuxQ",
+      "discovered_on": "2026-12-09",
+      "score": 72.07,
+      "metrics": {
+        "subscribers": 60800,
+        "total_views": 52408046,
+        "video_count": 2534,
+        "avg_views_per_video": 20681.94,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "pc8OOahaRSU",
+            "title": "மக்கள் காவலன் படத்துக்கு சென்சார் தடையா? | By The People|#shorts",
+            "description": "மக்கள் காவலன் படத்துக்கு சென்சார் தடையா? 'மக்கள் காவலன்' ...",
+            "published_at": "2026-12-09T06:08:42Z",
+            "url": "https://www.youtube.com/watch?v=pc8OOahaRSU"
+          }
+        ],
+        "channel_description": "By the People, For the People.\nBythepeople is a Tamil news and infotainment platform bringing you the latest news, social updates, public opinions, political discussions, trending topics, and viral stories that matter.\nWe highlight people’s voices, important issues, and real stories from Tamil Nadu, India, and beyond.\nStay informed. Stay connected. Stay aware.\nSubscribe to Bythepeople and become part of our growing community.\n#Bythepeople #BythepeopleNews #TamilNews #TamilNaduNews #BreakingNews #LatestNews #PoliticalNews #SocialUpdates #PublicOpinion #ViralNews #TrendingNews #TamilMedia #TamilPolitics #NewsInTamil #TamilYouTubeChannel",
+        "latest_video_at": "2026-12-09T06:08:42Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCezOaBCXO4MZ2FTKsN5T-vQ",
+      "external_id": "UCezOaBCXO4MZ2FTKsN5T-vQ",
+      "name": "RM Tamil News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCezOaBCXO4MZ2FTKsN5T-vQ",
+      "discovered_on": "2026-12-09",
+      "score": 71.04,
+      "metrics": {
+        "subscribers": 14100,
+        "total_views": 61592089,
+        "video_count": 586,
+        "avg_views_per_video": 105105.95,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "TYrlqh558QA",
+            "title": "Makkal Kaavalan Ambedkar Name Removed | மக்கள் காவலன் | Censor Board Explanation 📢",
+            "description": "Makkal Kaavalan Ambedkar Name Removed.. தணிக்கை வாரியம் விளக்கம்! மணிகண்டன் ...",
+            "published_at": "2026-12-09T04:18:35Z",
+            "url": "https://www.youtube.com/watch?v=TYrlqh558QA"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-09T04:18:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCjtoKqKfSC5gXL8uPsMxyeA",
+      "external_id": "UCjtoKqKfSC5gXL8uPsMxyeA",
+      "name": "Indian Film History & News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCjtoKqKfSC5gXL8uPsMxyeA",
+      "discovered_on": "2026-12-09",
+      "score": 70.17,
+      "metrics": {
+        "subscribers": 40100,
+        "total_views": 18256811,
+        "video_count": 11829,
+        "avg_views_per_video": 1543.39,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/indianfilmhistory.official",
+        "youtube": "https://www.youtube.com/channel/UCjtoKqKfSC5gXL8uPsMxyeA"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "9t_ryesiwQU",
+            "title": "Love &amp; War Censor, Eetha Craze, Surya Court Stay &amp; Bigg Boss 20 | Indian Film History",
+            "description": "Love & War Censor, Eetha Craze, Surya Court Stay & Bigg Boss 20 | Indian Film History Catch all the biggest Bollywood and ...",
+            "published_at": "2026-12-09T06:30:06Z",
+            "url": "https://www.youtube.com/watch?v=9t_ryesiwQU"
+          }
+        ],
+        "channel_description": "\n\n\nWelcome to our YouTube Channel ''Indian Film History'' . Here we speak about Indian Cinema - right from Bollywood latest news,  Movies trailers, Song Lyrics, History of Celebrity. नमस्कार दोस्तों मनोरंजन की ख़बरों के लिए आप सभी हमारे चैनल Indian Film History को जरूर सब्सक्राईब कीजिए।\n\nDeveloped and Managed By: \n\nHUVI DIGI LIFE PRIVATE LIMITED\n1/3,Shere Punjab Colony, \nNext to gurudwara, Off,\nMahakali caves road, \nAndheri East. \nMumbai 400 093 \nIndia.\n\nMail Us : Info@indianfilmhistory.com\n\nShare your views and Ideas with us on mail Id \n\nFor Advertising and Promotion : info@indianfilmhistory.com\n\nCall Us : +91 9870337999\n\nFollow us on \nFacebook :  https://www.facebook.com/ifhofficial.\n ► Follow us on Instagram: https://www.instagram.com/indianfilmhistory.official/\nYoutube : https://www.youtube.com/channel/UCjtoKqKfSC5gXL8uPsMxyeA/videos",
+        "latest_video_at": "2026-12-09T06:30:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzD3OZMf-zfblfBZ6Ue6jRA",
+      "external_id": "UCzD3OZMf-zfblfBZ6Ue6jRA",
+      "name": "Max Woman",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzD3OZMf-zfblfBZ6Ue6jRA",
+      "discovered_on": "2026-12-09",
+      "score": 69.94,
+      "metrics": {
+        "subscribers": 96900,
+        "total_views": 39700122,
+        "video_count": 9800,
+        "avg_views_per_video": 4051.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "APAAsh9XQTc",
+            "title": "Digital Journalism: Mainstream Media च्या पलीकडे पत्रकारितेचा नवा चेहरा? सत्याचा शोध सुरूच!",
+            "description": "पत्रकारिता आजही जिवंत आहे का? Mainstream Media च्या पलीकडे सत्य समोर ...",
+            "published_at": "2026-12-08T14:30:36Z",
+            "url": "https://www.youtube.com/watch?v=APAAsh9XQTc"
+          }
+        ],
+        "channel_description": "Max Woman is a prominent online platform to discuss the core issues of women. We largely focus on Socio-political, economic, cultural, educational and other issues of women. \n\nWe aimed to serve all regional- national - international content related to Women politics and Politicians. | #MaxWoman",
+        "latest_video_at": "2026-12-08T14:30:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCMV_6M4FDgYjNZ1QqhccoZQ",
+      "external_id": "UCMV_6M4FDgYjNZ1QqhccoZQ",
+      "name": "Praja Sankalpam",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCMV_6M4FDgYjNZ1QqhccoZQ",
+      "discovered_on": "2026-12-09",
+      "score": 69.8,
+      "metrics": {
+        "subscribers": 23000,
+        "total_views": 12582979,
+        "video_count": 443,
+        "avg_views_per_video": 28404.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "-EOel_ppQ-Y",
+            "title": "| Breaking News | అంబేద్కర్ పై మనువాదుల దాడి ? | Praja Sankalpam",
+            "description": "Ambedkar #MakkalKaavalan #CensorBoard #CBFC #PaRanjith #Manikandan #AmbedkarControversy #TamilCinema ...",
+            "published_at": "2026-12-09T04:27:27Z",
+            "url": "https://www.youtube.com/watch?v=-EOel_ppQ-Y"
+          }
+        ],
+        "channel_description": "Praja Sankalpam is a Telugu political news and analysis channel that brings the latest updates, in-depth discussions, and honest perspectives on Andhra Pradesh, Telangana, and Indian politics. Our channel focuses on political developments, government decisions, elections, policy analysis, and ground-level public issues.\n\nWe cover breaking political news, political debates, leadership analysis, election strategies, and public opinion related to major political leaders and parties. Praja Sankalpam aims to present clear political insights and detailed analysis in a simple and understandable way for Telugu viewers.\n\nOn this channel you will find:\n• Latest Telugu political news\n• Andhra Pradesh politics updates\n• Telangana political analysis\n• Election analysis and political strategies\n• Political leader speeches and reactions\n• Government policies and public issues\n\n#PrajaSankalpam #TeluguPoliticalNews #APPolitics #TelanganaPolitics #PoliticalAnalysis #TeluguNews #IndianPolitics\n\n\n",
+        "latest_video_at": "2026-12-09T04:27:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC-cdtP8gS1Rj4uQ3yeOEHOw",
+      "external_id": "UC-cdtP8gS1Rj4uQ3yeOEHOw",
+      "name": "Middle Class Mic",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC-cdtP8gS1Rj4uQ3yeOEHOw",
+      "discovered_on": "2026-12-09",
+      "score": 64.54,
+      "metrics": {
+        "subscribers": 6030,
+        "total_views": 1289585,
+        "video_count": 787,
+        "avg_views_per_video": 1638.61,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "x": "https://x.com/MiddleClassMic",
+        "instagram": "https://www.instagram.com/middleclassmic_india",
+        "youtube": "https://www.youtube.com/@middleclassmic_india"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "6sJdwucz8fs",
+            "title": "Supreme Court Notice On Fake Journalism:SC Seeks Centre&#39;s Reply On Advocate Rizwan&#39;s PIL #journalism",
+            "description": "\"A balanced legal news report covering the Supreme Court's December 7, 2026 notice to the Central Government on a PIL argued ...",
+            "published_at": "2026-12-08T21:42:26Z",
+            "url": "https://www.youtube.com/watch?v=6sJdwucz8fs"
+          }
+        ],
+        "channel_description": "Middle Class Mic is a platform for real conversations with Middle Class India.\n\nWe talk to people from all walks of life — youth, parents, professionals, artists, and everyday individuals — about love, relationships, marriage, struggles, dreams, and life decisions.\n\nThese are not interviews. These are honest human conversations.\n\nBecause every middle class life has a story worth hearing.\n\n\nFollow Middle Class Mic 🎤\n\n▶ YouTube\nhttps://www.youtube.com/@middleclassmic_india\n\n📸 Instagram\nhttps://www.instagram.com/middleclassmic_india\n\n📘 Facebook\nhttps://www.facebook.com/profile.php?id=61587662009713\n\n🐦 X (Twitter)\nhttps://x.com/MiddleClassMic\n\n👻 Snapchat\nhttps://www.snapchat.com/add/middleclassmic\n\n💬 WhatsApp Channel\nhttps://whatsapp.com/channel/0029Vb7MDHRBfxo4UiwNhn2I\n",
+        "latest_video_at": "2026-12-08T21:42:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCDtwjTtjMA1iDPlFNp9xCAg",
+      "external_id": "UCDtwjTtjMA1iDPlFNp9xCAg",
+      "name": "Odisha News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCDtwjTtjMA1iDPlFNp9xCAg",
+      "discovered_on": "2026-12-09",
+      "score": 59.01,
+      "metrics": {
+        "subscribers": 5510,
+        "total_views": 1911191,
+        "video_count": 1311,
+        "avg_views_per_video": 1457.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "lczLbVUewCw",
+            "title": "Sack Excise Minister Immediately for independent investigation... Walk The Talk... Odisha News",
+            "description": "",
+            "published_at": "2026-12-09T07:07:13Z",
+            "url": "https://www.youtube.com/watch?v=lczLbVUewCw"
+          }
+        ],
+        "channel_description": "Please subscribe to this youtube channel for  latest news. Like, Comment and Share the video. Thanks and Regards. Odisha News Team",
+        "latest_video_at": "2026-12-09T07:07:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCaAEXEe9wKJ1c1BmtG1p4jw",
+      "external_id": "UCaAEXEe9wKJ1c1BmtG1p4jw",
+      "name": "IndependentAus",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCaAEXEe9wKJ1c1BmtG1p4jw",
+      "discovered_on": "2026-12-09",
+      "score": 58.79,
+      "metrics": {
+        "subscribers": 4470,
+        "total_views": 612208,
+        "video_count": 346,
+        "avg_views_per_video": 1769.39,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "yzB_ehJxblI",
+            "title": "Writers discuss the importance of independent media",
+            "description": "Four of Independent Australia's most esteemed writers, Dr Bronwyn Kelly, Professor Carl Rhodes, Professor Jenny Hocking and ...",
+            "published_at": "2026-12-09T04:45:21Z",
+            "url": "https://www.youtube.com/watch?v=yzB_ehJxblI"
+          }
+        ],
+        "channel_description": "Independent Australia is a progressive journal focusing on politics, democracy, the environment, Australian history and Australian identity. It features news and opinion from Australia and around the world.",
+        "latest_video_at": "2026-12-09T04:45:21Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCSEmhf9U3kEonsRtc8fXJHA",
+      "external_id": "UCSEmhf9U3kEonsRtc8fXJHA",
+      "name": "Martyn Lucas Investor CLIPS",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCSEmhf9U3kEonsRtc8fXJHA",
+      "discovered_on": "2026-12-09",
+      "score": 50.22,
+      "metrics": {
+        "subscribers": 2330,
+        "total_views": 455513,
+        "video_count": 5415,
+        "avg_views_per_video": 84.12,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "eaceqOVFx5s",
+            "title": "XRP News in Real Time: The Independent Market Wire #shorts",
+            "description": "A sponsor-free channel claims direct access to breaking market and official data, delivering updates as they're released—without ...",
+            "published_at": "2026-12-09T02:27:30Z",
+            "url": "https://www.youtube.com/watch?v=eaceqOVFx5s"
+          }
+        ],
+        "channel_description": "Martyn Lucas will share clips taken from the main channel Martyn Lucas Investor",
+        "latest_video_at": "2026-12-09T02:27:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCeP57zCgmlMrEGBrYJhZUlA",
       "external_id": "UCeP57zCgmlMrEGBrYJhZUlA",
