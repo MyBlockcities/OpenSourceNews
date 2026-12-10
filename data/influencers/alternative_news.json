@@ -2,19 +2,371 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-09T10:29:56Z",
-  "new_this_run": 11,
-  "total_influencers": 1423,
+  "updated_at": "2026-12-10T10:29:37Z",
+  "new_this_run": 8,
+  "total_influencers": 1431,
   "run_summary": {
-    "run_started_at": "2026-12-09T10:29:48Z",
-    "candidate_count": 24,
-    "existing_count": 1412,
-    "selected_new_count": 11,
+    "run_started_at": "2026-12-10T10:29:29Z",
+    "candidate_count": 19,
+    "existing_count": 1423,
+    "selected_new_count": 8,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCuiyZZRtnpqU0r3gR5t8PoA",
+      "external_id": "UCuiyZZRtnpqU0r3gR5t8PoA",
+      "name": "Talha Ahad",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCuiyZZRtnpqU0r3gR5t8PoA",
+      "discovered_on": "2026-12-10",
+      "score": 70.11,
+      "metrics": {
+        "subscribers": 58500,
+        "total_views": 7574585,
+        "video_count": 852,
+        "avg_views_per_video": 8890.36,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "ZLUw5O0gOIg",
+            "title": "Pakistan&#39;s Media Crisis: Journalism, Censorship &amp; Digital Disruption | Mahim Maher | Episode 226",
+            "description": "In this episode of the Talha Ahad Podcast, journalist Mahim Maher unpacks the changing face of Pakistani journalism, from the ...",
+            "published_at": "2026-12-09T15:14:13Z",
+            "url": "https://www.youtube.com/watch?v=ZLUw5O0gOIg"
+          }
+        ],
+        "channel_description": "Welcome to Talha Ahad Podcast. It was journalism that brought me back to Islamabad from London in 2016. Over the last 6 years, I have been privileged enough to meet with lots of interesting people from former PM Imran Khan, to Guantanamo Bay prisoners, to industry leaders, politicians, creatives, and all kinds of people in between. The stories they shared off-screen were far more fascinating than the ones they told on screen. \n\nI am Talha Ahad, an entrepreneur, journalist, and documentary filmmaker. I am going on a journey to explore who people really are beyond the face they show to the world. And have meaningful conversations about how their stories have shaped them and the way they see the world today. I hope you enjoy it.\n",
+        "latest_video_at": "2026-12-09T15:14:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UChpANFBCBwWG1FxSvfHkmyQ",
+      "external_id": "UChpANFBCBwWG1FxSvfHkmyQ",
+      "name": "Webdunia Malayalam",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UChpANFBCBwWG1FxSvfHkmyQ",
+      "discovered_on": "2026-12-10",
+      "score": 68.81,
+      "metrics": {
+        "subscribers": 88600,
+        "total_views": 45984831,
+        "video_count": 16903,
+        "avg_views_per_video": 2720.51,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "bkwqKVv9ZHg",
+            "title": "സെൻസർബോർഡ് മുട്ടുമടക്കി, അംബേദ്ക്കറിന് മ്യൂട്ടും ബ്ലറും വേണ്ട",
+            "description": "CBFC Bows to Protests, Reverses Censorship Order: Makkal Kaavalan to Screen Without Muting or Blurring 'Ambedkar' Makkal ...",
+            "published_at": "2026-12-10T09:39:59Z",
+            "url": "https://www.youtube.com/watch?v=bkwqKVv9ZHg"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-10T09:39:59Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCVvGObHsH0TJ7L1HciJ8Zig",
+      "external_id": "UCVvGObHsH0TJ7L1HciJ8Zig",
+      "name": "Batmaning TV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCVvGObHsH0TJ7L1HciJ8Zig",
+      "discovered_on": "2026-12-10",
+      "score": 68.26,
+      "metrics": {
+        "subscribers": 25800,
+        "total_views": 12552414,
+        "video_count": 4207,
+        "avg_views_per_video": 2983.7,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "2-9eHWRsJoA",
+            "title": "Muni Network: Pagsuporta sa Independent Journalism",
+            "description": "Ang Muni Network, isang koalisyon ng mga news organizations, ay nagtatag upang protektahan ang malayang media at itaguyod ...",
+            "published_at": "2026-12-10T02:54:30Z",
+            "url": "https://www.youtube.com/watch?v=2-9eHWRsJoA"
+          },
+          {
+            "query": "independent journalism",
+            "video_id": "EZNc6nt22Qg",
+            "title": "Independent Media: Newsrooms Team Up for Future",
+            "description": "A coalition of Southeast Asian newsrooms, the Muni Network, released principles to safeguard independent journalism and ...",
+            "published_at": "2026-12-10T02:09:36Z",
+            "url": "https://www.youtube.com/watch?v=EZNc6nt22Qg"
+          }
+        ],
+        "channel_description": "Global Trends Explained — clear, sourced explainers on the stories the world is searching for.\n\nEvery video is researched from credible reporting and lists its sources in the description. New Shorts and explainers every week on technology & AI, science & space, world events, internet culture and entertainment.\n\nSpotted a mistake? Tell us in the comments — corrections are noted in the video description.\nNarration may use an AI text-to-speech voice.",
+        "latest_video_at": "2026-12-10T02:54:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCPM03mrEiO5xEMl2ozc9SqA",
+      "external_id": "UCPM03mrEiO5xEMl2ozc9SqA",
+      "name": "News Plus Media",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCPM03mrEiO5xEMl2ozc9SqA",
+      "discovered_on": "2026-12-10",
+      "score": 66.34,
+      "metrics": {
+        "subscribers": 17900,
+        "total_views": 18088206,
+        "video_count": 2210,
+        "avg_views_per_video": 8184.71,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "gHndb2cfqX8",
+            "title": "மக்கள் காவலன் #MakkalKaavalan #CBFC #DrAmbedkar #Newsplusmedia",
+            "description": "MakkalKaavalan #MakkalKavalan #MakkalKaavalanMovie #Manikandan #PaRanjith #NeelamProductions #TamilCinema ...",
+            "published_at": "2026-12-09T18:26:10Z",
+            "url": "https://www.youtube.com/watch?v=gHndb2cfqX8"
+          }
+        ],
+        "channel_description": "News Plus Media YouTube Channel. Here You will Find All the Latest News & updates.\n\nSo Keep Supporting and don't forget to Subscribe to us.\n\nநியூஸ் பிளஸ் மீடியா தமிழ் செய்தி தளம். உள்ளுர் முதல் உலகம் வரை அனைத்து முக்கியச் செய்திகளையும் நியூஸ் பிளஸ் மீடியா தளத்தில் அறியலாம். அண்மைத் தகவல்களை மின்னல் வேகத்தில் அறிய சப்ஸ்கிரைப் மற்றும் ஃபாலோ செய்க.\n\n🔴 DISCLAIMER 🔴\n\nஇந்த சேனலில் வெளியிடப்படும் அனைத்து தகவல்களும் பொது வெளியில் கிடைக்கும் செய்திகள் மற்றும் இணையதள ஊடகங்களில் இருந்து பெறப்பட்டவை.\n\nDISCLAIMER:\nContent shared from publicly available sources. Information accuracy not guaranteed. No intention to harm/defame anyone. Fair use for news reporting & educational purposes only.\n\nஉரிமை துறப்பு:\n\n• தனிநபர்/நிறுவனங்களை புண்படுத்தும் நோக்கம் இல்லை\n\n• செய்திகளின் நம்பகத்தன்மை முடிந்தவரை உறுதி செய்யப்பட்டுள்ளது\n\n• தகவல் பிழைகள் இருப்பின் திருத்தப்படும்.",
+        "latest_video_at": "2026-12-09T18:26:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzavxfh8V0wkcSnePE5nABA",
+      "external_id": "UCzavxfh8V0wkcSnePE5nABA",
+      "name": "MOVIE ADDA 360",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzavxfh8V0wkcSnePE5nABA",
+      "discovered_on": "2026-12-10",
+      "score": 65.53,
+      "metrics": {
+        "subscribers": 9570,
+        "total_views": 4392437,
+        "video_count": 324,
+        "avg_views_per_video": 13556.9,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "nkw6x58kJmA",
+            "title": "KING CENSOR REPORT LEAKED? 😱 SRK Ka BEAST MODE Dekh Duniya Hairaan! 🔥",
+            "description": "KING ki censor screening Mumbai aur UAE mein ho chuki hai? Andar ki report keh rahi hai: Shah Rukh Khan is on a BEAST ...",
+            "published_at": "2026-12-10T05:04:27Z",
+            "url": "https://www.youtube.com/watch?v=nkw6x58kJmA"
+          }
+        ],
+        "channel_description": "Welcome to Movie Adda 360 — \n\nYour one-stop destination for Bollywood, South Cinema, Pan-India movies, movie reviews, box office updates, trailers, OTT news, and the latest film updates.\nHere, we bring you the biggest movie news, upcoming releases, celebrity updates, box office reports, reviews, and everything important from the world of cinema in an entertaining and easy-to-follow style.\nIf you’re a true movie lover and don’t want to miss any major updates from Bollywood to South Cinema, subscribe to Movie Adda 360 and stay connected.\n\n🎬 Reviews to the Box Office — Cinema from every angle, 360°!\n\n\n",
+        "latest_video_at": "2026-12-10T05:04:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC64vCtfZnMl2G3cajQj0dHQ",
+      "external_id": "UC64vCtfZnMl2G3cajQj0dHQ",
+      "name": "The Reason Interview With Nick Gillespie",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC64vCtfZnMl2G3cajQj0dHQ",
+      "discovered_on": "2026-12-10",
+      "score": 64.25,
+      "metrics": {
+        "subscribers": 10400,
+        "total_views": 1220302,
+        "video_count": 182,
+        "avg_views_per_video": 6704.96,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "Q9zzvayQnn0",
+            "title": "Substack Co-Founder: We Refuse To Censor Offensive Speech",
+            "description": "Today's guest on The Reason Interview is Hamish McKenzie, co-founder and chief writing officer of Substack. A former journalist ...",
+            "published_at": "2026-12-09T15:30:30Z",
+            "url": "https://www.youtube.com/watch?v=Q9zzvayQnn0"
+          }
+        ],
+        "channel_description": "Want to know what comes next in politics, culture, and libertarian ideas? Reason’s Nick Gillespie hosts relentlessly interesting interviews with the activists, artists, authors, entrepreneurs, newsmakers, and politicians who are defining the 21st century.",
+        "latest_video_at": "2026-12-09T15:30:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCYubemRo4WEm6jtnMPwrNjQ",
+      "external_id": "UCYubemRo4WEm6jtnMPwrNjQ",
+      "name": "Azhar Khan",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCYubemRo4WEm6jtnMPwrNjQ",
+      "discovered_on": "2026-12-10",
+      "score": 60.3,
+      "metrics": {
+        "subscribers": 2840,
+        "total_views": 1055516,
+        "video_count": 158,
+        "avg_views_per_video": 6680.48,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "ha1e2mOBiQ0",
+            "title": "FIRST CENSOR VERDICT OUT?! 🤯👑 KING Has SRK&#39;s BEST Climax Since Baazigar?! #shorts",
+            "description": "Hold everything, SRKians—my jaw literally hit the floor reading this! According to a viral report from Box Office Worldwide, ...",
+            "published_at": "2026-12-09T18:28:35Z",
+            "url": "https://www.youtube.com/watch?v=ha1e2mOBiQ0"
+          }
+        ],
+        "channel_description": "Abhi to filhal REACTIONS hai!!! \nBhai batata chaloon.. Main deta tha reaction and review of srk movies but ab koshish rahti hai almost saari hi  Bollywood movies review and reaction Dene ki ! \nJO PASAND AAYE USHI PE REACT KARNA yahan ka usool hai ;) hehe..\n\nBaaki, PASAN AAYE to LIKE bhi kar Dena. Milte hain aapko jald hi agle reaction ke saath . OKAYY PHIRRR..... \n",
+        "latest_video_at": "2026-12-09T18:28:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC6fkYYd9NvSPZltfFKSAHbQ",
+      "external_id": "UC6fkYYd9NvSPZltfFKSAHbQ",
+      "name": "Rapid Green Cards",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC6fkYYd9NvSPZltfFKSAHbQ",
+      "discovered_on": "2026-12-10",
+      "score": 60.29,
+      "metrics": {
+        "subscribers": 3470,
+        "total_views": 2106991,
+        "video_count": 419,
+        "avg_views_per_video": 5028.62,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "me89Upm4hX4",
+            "title": "O-1 Visa vs H-1B: Real Alternative or Social Media Hype?",
+            "description": "The O-1 visa for people with extraordinary ability is getting a lot of attention as an alternative to the H-1B lottery. USCIS data ...",
+            "published_at": "2026-12-09T18:00:11Z",
+            "url": "https://www.youtube.com/watch?v=me89Upm4hX4"
+          }
+        ],
+        "channel_description": "Welcome to Rapid Green Cards — the one-stop channel for Indians living and thriving abroad.\nWe cover everything that matters to the global Indian:\n🎓 Study Abroad — US, UK, Canada, Australia, Germany\n💼 H1B, O1, EB1A, EB2, F1 — all visa updates\n🟢 Green Card backlog, USCIS news & policy changes\n💰 NRI Finance — investments, taxation, banking, remittance\n🪪 OCI Card — rules, renewal, benefits\n🌍 Immigration news — US, Canada, UK, Australia, Germany\n💻 Tech jobs, AI, layoffs & global career updates\n👨‍👩‍👧 Settlement, legal changes & family immigration\nBuilt for the global Indian —\nInformed. Empowered. Connected. \nSubscribe and never miss an update! \n🌐 Website: https://rapidgreencards.com/\n",
+        "latest_video_at": "2026-12-09T18:00:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCpPulq6BZ1LFVaFz6AdaKDw",
       "external_id": "UCpPulq6BZ1LFVaFz6AdaKDw",

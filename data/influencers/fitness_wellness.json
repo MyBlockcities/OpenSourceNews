@@ -2,19 +2,288 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-09T10:30:09Z",
-  "new_this_run": 8,
-  "total_influencers": 2126,
+  "updated_at": "2026-12-10T10:29:48Z",
+  "new_this_run": 9,
+  "total_influencers": 2135,
   "run_summary": {
-    "run_started_at": "2026-12-09T10:29:48Z",
-    "candidate_count": 48,
-    "existing_count": 2118,
-    "selected_new_count": 8,
+    "run_started_at": "2026-12-10T10:29:29Z",
+    "candidate_count": 39,
+    "existing_count": 2126,
+    "selected_new_count": 9,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCJGWSbqLVGZhMGsaSBh1k7Q",
+      "external_id": "UCJGWSbqLVGZhMGsaSBh1k7Q",
+      "name": "Dr. Sircus",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCJGWSbqLVGZhMGsaSBh1k7Q",
+      "discovered_on": "2026-12-10",
+      "score": 70.65,
+      "metrics": {
+        "subscribers": 43300,
+        "total_views": 3427577,
+        "video_count": 198,
+        "avg_views_per_video": 17310.99,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "7i7v_sBjg2c",
+            "title": "I Slept on Hydrogen for 6 Months — And Avoided Heart Surgery",
+            "description": "Three years ago, I was an emergency vascular patient—and doctors wanted to put stents in. Here is my personal recovery story.",
+            "published_at": "2026-12-09T19:47:47Z",
+            "url": "https://www.youtube.com/watch?v=7i7v_sBjg2c"
+          }
+        ],
+        "channel_description": "Dr. Mark Sircus, Ac., OMD, DM (P) (acupuncturist, doctor of oriental and pastoral medicine) is a prolific writer and author of some astounding medical and health-related books. Dr. Sircus’s methods are based on medical science and long years of clinical experience, not only his own but experiences of doctors from around the world who have been practicing brilliant medicine.\n\nHis books are heavily referenced, but the layperson finds little difficulty in understanding his presentation of medical topics. For many years Dr. Sircus has been researching into the human condition and into the causes of disease; he has distilled many of the divergent medical systems into a new form of medicine that he has coined Natural Allopathic Medicine.",
+        "latest_video_at": "2026-12-09T19:47:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:bdb8afca20f2d4727a38",
+      "external_id": "bdb8afca20f2d4727a38",
+      "name": "Michel",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/Z3EcXKTrvAA5LiNTv/hand-over-what-exactly",
+      "discovered_on": "2026-12-10",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/DarioAmodei"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Hand over what, exactly?"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:0650cdc8c7ec889b7197",
+      "external_id": "0650cdc8c7ec889b7197",
+      "name": "Sara Jacobs",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "A U.S. Foreign Policy for a Multipolar World"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:206848f192ed9fc9839e",
+      "external_id": "206848f192ed9fc9839e",
+      "name": "Peter Nutter",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/ktHNgbeftGRmof6Sn/recent-gpt-models-hide-their-cheating-from-the-final-answer-1",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Recent GPT models hide their cheating from the final answer, but not from a message to another agent"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:cdf979dfc77771ff51b3",
+      "external_id": "cdf979dfc77771ff51b3",
+      "name": "Linda Thomas-Greenfield, Jennifer L. Davis",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "America’s Vanishing Diplomats"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:2ee2843fe48ea66c351e",
+      "external_id": "2ee2843fe48ea66c351e",
+      "name": "JX",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/fxGkkPsd3BqNKnyyq/you-should-start-a-pauseai-chapter-or-join-the-nearest-one",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "You Should Start a PauseAI Chapter (Or Join the Nearest One)"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:41f8ec5163d04fc95932",
+      "external_id": "41f8ec5163d04fc95932",
+      "name": "Emaad Manzoor",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/riYQc8yfdPWs2ibeb/training-humans-with-ai-can-change-workforce-personality",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Training Humans with AI Can Change Workforce Personality"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:21edc9944b244dacd565",
+      "external_id": "21edc9944b244dacd565",
+      "name": "Alexander Heckett",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/PtAHzCjQAnLwsvhbv/sat-debate-and-game-information",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "SAT Debate and Game Information"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7daabb22e7a6133a28cd",
+      "external_id": "7daabb22e7a6133a28cd",
+      "name": "Aden",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/mqxSvsJ985Lz5k5hM/adverbs-preceding-verifiable-tasks",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Adverbs Preceding \"Verifiable Tasks\""
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCbtfgLt2iC8dRNWs6m0-77Q",
       "external_id": "UCbtfgLt2iC8dRNWs6m0-77Q",

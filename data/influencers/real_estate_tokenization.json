@@ -2,19 +2,90 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-09T10:29:53Z",
-  "new_this_run": 1,
-  "total_influencers": 492,
+  "updated_at": "2026-12-10T10:29:34Z",
+  "new_this_run": 2,
+  "total_influencers": 494,
   "run_summary": {
-    "run_started_at": "2026-12-09T10:29:48Z",
-    "candidate_count": 35,
-    "existing_count": 491,
-    "selected_new_count": 1,
+    "run_started_at": "2026-12-10T10:29:29Z",
+    "candidate_count": 32,
+    "existing_count": 492,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCuVrzPvSQmrW_DwXQ62ZcPQ",
+      "external_id": "UCuVrzPvSQmrW_DwXQ62ZcPQ",
+      "name": "Quality Value",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UCuVrzPvSQmrW_DwXQ62ZcPQ",
+      "discovered_on": "2026-12-10",
+      "score": 72.15,
+      "metrics": {
+        "subscribers": 99200,
+        "total_views": 542628,
+        "video_count": 50,
+        "avg_views_per_video": 10852.56,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "tokenized real estate"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "tokenized real estate",
+            "video_id": "h_wW9t5W7u0",
+            "title": "¡Deja de Invertir Solo en el S&amp;P500... Mejor Haz Esto! El Activo que Le Falta a Tu Cartera",
+            "description": "Recibe 100 $ gratis en Reental → https://app.reental.co/auth/signin?referral=qualityvalue · con tu primera inversión de 500 $ Hoy ...",
+            "published_at": "2026-12-09T17:00:06Z",
+            "url": "https://www.youtube.com/watch?v=h_wW9t5W7u0"
+          }
+        ],
+        "channel_description": "Entrevistas de bolsa e inversión con gestores, analistas y expertos: oro, bitcoin, small caps, dividendos, S&P 500, macro y geopolítica.\n\nNuevo episodio cada lunes. Escúchalo también en Spotify e iVoox.\n\nNewsletter gratuita con tesis e ideas de inversión: https://www.qualityvalueinvestments.com/\n",
+        "latest_video_at": "2026-12-09T17:00:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:153d0d5b4b57c12bec68",
+      "external_id": "153d0d5b4b57c12bec68",
+      "name": "David Lawant",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+      "discovered_on": "2026-12-10",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Crypto Long & Short: Crypto had a head start on last week’s security scare"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UC8VDkFIlPtAphvCCICfygCw",
       "external_id": "UC8VDkFIlPtAphvCCICfygCw",
