@@ -2,19 +2,425 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-10T10:29:48Z",
-  "new_this_run": 9,
-  "total_influencers": 2135,
+  "updated_at": "2026-12-11T10:29:59Z",
+  "new_this_run": 11,
+  "total_influencers": 2146,
   "run_summary": {
-    "run_started_at": "2026-12-10T10:29:29Z",
-    "candidate_count": 39,
-    "existing_count": 2126,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-11T10:29:40Z",
+    "candidate_count": 44,
+    "existing_count": 2135,
+    "selected_new_count": 11,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC4Rrzu44rIpYtuVit90Kl5w",
+      "external_id": "UC4Rrzu44rIpYtuVit90Kl5w",
+      "name": "LA Times Studios",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC4Rrzu44rIpYtuVit90Kl5w",
+      "discovered_on": "2026-12-11",
+      "score": 73.35,
+      "metrics": {
+        "subscribers": 53400,
+        "total_views": 31788593,
+        "video_count": 2828,
+        "avg_views_per_video": 11240.66,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "8-SaREtNEO0",
+            "title": "Ozempic Face, Peptides &amp; the Biggest Wellness Myths of 2026",
+            "description": "In this special year-end episode of the Live & Well podcast, celebrity trainer and exercise physiologist Harley Pasternak, ...",
+            "published_at": "2026-12-10T19:19:06Z",
+            "url": "https://www.youtube.com/watch?v=8-SaREtNEO0"
+          },
+          {
+            "query": "wellness peptides",
+            "video_id": "XHUGe0byRc0",
+            "title": "Ozempic Face, Peptides &amp; the Biggest Wellness Myths of 2026",
+            "description": "Is Ozempic changing beauty standards? Are anti-aging peptides safe? Do collagen supplements actually work? And has our ...",
+            "published_at": "2026-12-10T17:00:21Z",
+            "url": "https://www.youtube.com/watch?v=XHUGe0byRc0"
+          }
+        ],
+        "channel_description": "About LA Times Studios\n\nLA Times Studios, part of the Los Angeles Times Media Group (LATMG), is a multiplatform content studio that creates critically acclaimed audio, video, and live event projects. Operating independently from the Los Angeles Times newsroom, it works with internal and external partners on branded partnerships, event production, advertising innovation, and original content development.\n\nOur vision is to be the premier studio for groundbreaking, impactful storytelling. We push the boundaries of traditional media, exploring new formats and platforms to reach a diverse, global audience, sustained by revenue from advertising, branded content, events, products, and business development.\n\nLA Times Publishing, a division of LA Times Studios, creates original content with expert contributors, writers, researchers, and industry voices. Drawing on the Los Angeles Times’ storytelling heritage, it helps contributors reach readers with engaging, credible, carefully produced work.\n",
+        "latest_video_at": "2026-12-10T19:19:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCGtJF4OkGQicOGmj72y6kug",
+      "external_id": "UCGtJF4OkGQicOGmj72y6kug",
+      "name": "Low T Nation",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCGtJF4OkGQicOGmj72y6kug",
+      "discovered_on": "2026-12-11",
+      "score": 65.69,
+      "metrics": {
+        "subscribers": 12600,
+        "total_views": 966103,
+        "video_count": 97,
+        "avg_views_per_video": 9959.82,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "jUhcWgh-VHk",
+            "title": "47 Supplements Before Breakfast?",
+            "description": "Somewhere between the cold plunges and the raw liver, we lost the plot. 47 supplements before breakfast. Mouth tape at night.",
+            "published_at": "2026-12-11T04:41:15Z",
+            "url": "https://www.youtube.com/watch?v=jUhcWgh-VHk"
+          }
+        ],
+        "channel_description": "Feeling off isn’t your new normal.\n\nIf you’re dealing with low energy, brain fog, changes in your weight, poor sleep, or a loss of drive, you deserve to be heard.\n\nLow T Nation is a medically owned clinic helping men and women explore hormone health, medical weight loss, and sexual wellness with real providers who listen. We believe good care starts with your symptoms, your health history, and lab work when appropriate.\n\nHere, we share straightforward conversations about testosterone, women’s hormones, perimenopause, menopause, and the questions you may not know how to ask.\n\nSubscribe for practical information to help you understand your health and feel more confident about your next step.\n\nLearn more or start with a free consultation: https://lowtnation.com\n\n**This content is for educational purposes and is not a substitute for personalized medical advice. Talk with your healthcare provider about your individual health and treatment options.**\n",
+        "latest_video_at": "2026-12-11T04:41:15Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC7TxsLKDZhTrSB7ytb1a1eA",
+      "external_id": "UC7TxsLKDZhTrSB7ytb1a1eA",
+      "name": "Pharmacy Central",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC7TxsLKDZhTrSB7ytb1a1eA",
+      "discovered_on": "2026-12-11",
+      "score": 63.21,
+      "metrics": {
+        "subscribers": 7910,
+        "total_views": 1108532,
+        "video_count": 182,
+        "avg_views_per_video": 6090.84,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "Cg14dWjZVCI",
+            "title": "The Dark Side of Peptides: What ABC News Just Exposed",
+            "description": "Let's talk about this news investigation that was done after a bunch of people ended up in the ER after taking grey market peptides ...",
+            "published_at": "2026-12-10T20:28:02Z",
+            "url": "https://www.youtube.com/watch?v=Cg14dWjZVCI"
+          }
+        ],
+        "channel_description": "Welcome to Pharmacy Central, where we explain prescription and over-the-counter medications in plain language. Whether you’re starting a new medication, helping a loved one manage theirs, or curious about how a medicine works, you’re in the right place.\n\nOur videos cover what medications are used for, how they work, common side effects, potential interactions, and questions to ask your pharmacist or prescriber. Our goal is to help you feel more informed and confident when talking about your medications.\n\nSubscribe for clear, practical medication education. Have a general medication question or a topic you’d like us to cover? Leave it in the comments.\n\nOur videos are for general education. For advice about your own medications, talk with your pharmacist or prescriber.\n",
+        "latest_video_at": "2026-12-10T20:28:02Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCjuwIF3Ngo5fY5BVdFHnaNw",
+      "external_id": "UCjuwIF3Ngo5fY5BVdFHnaNw",
+      "name": "Functional Training Institute",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCjuwIF3Ngo5fY5BVdFHnaNw",
+      "discovered_on": "2026-12-11",
+      "score": 60.57,
+      "metrics": {
+        "subscribers": 9620,
+        "total_views": 1225411,
+        "video_count": 893,
+        "avg_views_per_video": 1372.24,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "IdHJoN3H220",
+            "title": "5 Days of functional training educatiom for fitness professionals at FIT Thailand",
+            "description": "What a week in Thailand! Huge congratulations to every graduate of our five-day program with FIT Thailand. The energy in that ...",
+            "published_at": "2026-12-11T03:19:16Z",
+            "url": "https://www.youtube.com/watch?v=IdHJoN3H220"
+          }
+        ],
+        "channel_description": "Start your journey to becoming a functional training expert with FTI Global. We specialize in helping trainers and enthusiasts around the world elevate their expertise. Get started on your journey with FTI and become a leading expert in functional training and movement. Over 5,000 fitness professionals, coaches, and personal trainers worldwide have been educated in these unique functional training systems. Get started today! \n\nOur Face-to-Face courses and Online correspondence courses include:\n+ Fundamentals of Kettlebell Training Level 1\n+ Fundamentals of Kettlebell Training Level 2\n+ Master Kettlebell Instructor\n+ Fundamentals of Powerbag Training\n+ Fundamentals of Battling Rope Certification\n+ Functional Mobility Course Level 1\n+ Barbell Courses: The Fundamentals of Barbells Training\n+ Rehab FX\n+ CrankIt Essentials & Advanced\n+ More!\n\nFTI also offer functional training equipment for sale, including:\n+ Kettle Bells\n+ Power Bags\n+ Battling Ropes\n+ Instructional DVDs\n+ More!\n\n\n",
+        "latest_video_at": "2026-12-11T03:19:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCZF-s8jsUejc0TpVqnFE1lQ",
+      "external_id": "UCZF-s8jsUejc0TpVqnFE1lQ",
+      "name": "Longevity & Lifestyle - Claudia von Boeselager",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCZF-s8jsUejc0TpVqnFE1lQ",
+      "discovered_on": "2026-12-11",
+      "score": 60.02,
+      "metrics": {
+        "subscribers": 10500,
+        "total_views": 979078,
+        "video_count": 1041,
+        "avg_views_per_video": 940.52,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "N1feHMiV3fA",
+            "title": "Has Your Health Routine Become a Crutch?",
+            "description": "Ben Greenfield explores the relationship between health routines, control and the freedom to adapt your habits. Full conversation ...",
+            "published_at": "2026-12-10T15:00:30Z",
+            "url": "https://www.youtube.com/watch?v=N1feHMiV3fA"
+          }
+        ],
+        "channel_description": "I'm Claudia von Boeselager - co-founder of LUMARA Collective, investor and host of the Longevity & Lifestyle Podcast. After watching my mother live with dementia, I made it my mission to find out what the world's leading doctors and scientists know about protecting the brain and extending healthspan.\n\nOver 260 conversations later, this channel brings you their best science - translated into what you can do today for your memory, focus, energy and long-term health.\n\nNew episodes and Shorts every week on brain health, women's health and hormones, longevity science, and energy and performance.\n\nStart here - get my free 5-minute Brain Blueprint: https://longevity-and-lifestyle.com/brain?utm_source=youtube&utm_medium=about&utm_campaign=brain_blueprint\n",
+        "latest_video_at": "2026-12-10T15:00:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCWYeL6QJUXd2zaDAlu5cesg",
+      "external_id": "UCWYeL6QJUXd2zaDAlu5cesg",
+      "name": "MarkBroadbentPT",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCWYeL6QJUXd2zaDAlu5cesg",
+      "discovered_on": "2026-12-11",
+      "score": 58.1,
+      "metrics": {
+        "subscribers": 2430,
+        "total_views": 1139463,
+        "video_count": 378,
+        "avg_views_per_video": 3014.45,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "X3YFiY_vZH8",
+            "title": "10 Minute MovNat Workout | Natural Movement &amp; Functional Fitness",
+            "description": "Reconnect with natural human movement with this 10-minute MovNat-inspired functional fitness workout. Combining crawling ...",
+            "published_at": "2026-12-10T18:07:43Z",
+            "url": "https://www.youtube.com/watch?v=X3YFiY_vZH8"
+          }
+        ],
+        "channel_description": "Move Better. Live Better. Feel Better.\n\nTraining, Nutrition and Lifestyle education from a 20+ year Master Personal Trainer.\n\nMy focus is HEALTH and Better Movement. \n\nBodybuilders need not apply! 😂  (although you probably need it the most!)\n\nLet me help you Move Better, increase your fitness levels and improve your health.\n\nJoin my FREE 7-Day Move Better Challenge and community on Skool:\nhttps://www.skool.com/movebetterclub-7781/about\n",
+        "latest_video_at": "2026-12-10T18:07:43Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:e478aa6b26aeda383d86",
+      "external_id": "e478aa6b26aeda383d86",
+      "name": "gustaf",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/ziwLfi8SagppgJ5Bb/cryonics-is-available-in-the-us-europe-canada-and-australia-1",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Cryonics is available in the US, Europe, Canada & Australia"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:2d265bf9475cf6080f17",
+      "external_id": "2d265bf9475cf6080f17",
+      "name": "Naomi K",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/EYT5WMyW44LMDcwfW/you-can-just-do-things",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "You can just do things"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:b9ec8288ff16c7eb386a",
+      "external_id": "b9ec8288ff16c7eb386a",
+      "name": "Filippo G. Blancato, Dominik A. Leusder",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "What’s Really Wrong With Europe’s Economy"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:6941977b91de2c1dc904",
+      "external_id": "6941977b91de2c1dc904",
+      "name": "Dareen Khalifa , Noah Bonsey",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "Israel’s New Foreign Policy Should Start in Syria"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:e97907f63efc4d340445",
+      "external_id": "e97907f63efc4d340445",
+      "name": "Ayham",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/hGe8EhCtFxCj5W7cp/could-we-just-stop-using-ai",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Could we just stop using AI?"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCJGWSbqLVGZhMGsaSBh1k7Q",
       "external_id": "UCJGWSbqLVGZhMGsaSBh1k7Q",

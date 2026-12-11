@@ -2,19 +2,99 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-10T10:29:34Z",
+  "updated_at": "2026-12-11T10:29:45Z",
   "new_this_run": 2,
-  "total_influencers": 494,
+  "total_influencers": 496,
   "run_summary": {
-    "run_started_at": "2026-12-10T10:29:29Z",
-    "candidate_count": 32,
-    "existing_count": 492,
+    "run_started_at": "2026-12-11T10:29:40Z",
+    "candidate_count": 31,
+    "existing_count": 494,
     "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC03-8paxFYpBqzsF6ZzkBAw",
+      "external_id": "UC03-8paxFYpBqzsF6ZzkBAw",
+      "name": "INDUSTRIAL EMPIRE",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UC03-8paxFYpBqzsF6ZzkBAw",
+      "discovered_on": "2026-12-11",
+      "score": 61.43,
+      "metrics": {
+        "subscribers": 2420,
+        "total_views": 1027751,
+        "video_count": 1834,
+        "avg_views_per_video": 560.39,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "property tokenization",
+          "real estate tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "real estate tokenization",
+            "video_id": "0jp93s4JkN8",
+            "title": "महाराष्ट्र में बदलेगा प्रॉपर्टी निवेश का तरीका, छोटे निवेशकों को मिलेगा मौका !",
+            "description": "महाराष्ट्र में रियल एस्टेट निवेश का तरीका बदलने की तैयारी है।",
+            "published_at": "2026-12-10T14:30:20Z",
+            "url": "https://www.youtube.com/watch?v=0jp93s4JkN8"
+          },
+          {
+            "query": "property tokenization",
+            "video_id": "0jp93s4JkN8",
+            "title": "महाराष्ट्र में बदलेगा प्रॉपर्टी निवेश का तरीका, छोटे निवेशकों को मिलेगा मौका !",
+            "description": "महाराष्ट्र में रियल एस्टेट निवेश का तरीका बदलने की तैयारी है।",
+            "published_at": "2026-12-10T14:30:20Z",
+            "url": "https://www.youtube.com/watch?v=0jp93s4JkN8"
+          }
+        ],
+        "channel_description": "YouTube Channel Title:\nIndustrial Empire\n\nWelcome to Industrial Empire – your ultimate destination for real stories of business success and entrepreneurship! 🚀\n\nOn this channel, we showcase:\n🔹 Inspiring success stories of entrepreneurs from the ground up\n🔹 Step-by-step guides on how to start your own business\n🔹 In-depth tours of factories and manufacturing units – from raw materials to finished products\n🔹 Behind-the-scenes of small-scale to large-scale industries\n🔹 Expert tips, business models, and ideas that work in the Indian market\n\nWhether you're an aspiring entrepreneur, a business enthusiast, or simply curious about how things are made – Industrial Empire has something for you. \n\n📌 New videos every week | Hindi-English mix content\n📧 For business enquiries: industrialempireworld@gmail.com\n📍 Based in India | Voice of real industries | Powered by ground reporting\n\n#IndustrialEmpire #BusinessStories #FactoryTour #StartupIndia #Entrepreneurship\n\n",
+        "latest_video_at": "2026-12-10T14:30:20Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:bcb622f91f7cd641cf90",
+      "external_id": "bcb622f91f7cd641cf90",
+      "name": "Rob Viglione",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+      "discovered_on": "2026-12-11",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Selling everything is not a security plan"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCuVrzPvSQmrW_DwXQ62ZcPQ",
       "external_id": "UCuVrzPvSQmrW_DwXQ62ZcPQ",
