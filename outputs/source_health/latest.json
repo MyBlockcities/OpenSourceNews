@@ -1,13 +1,12 @@
 {
   "expected_sources": 128,
   "not_attempted": 3,
-  "successful_sources": 119,
-  "degraded_sources": 3,
+  "successful_sources": 120,
+  "degraded_sources": 2,
   "failed_sources": 3,
   "stale_sources": [
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
-    "https://www.blockchainappfactory.com/blog/feed/",
-    "solana"
+    "https://www.blockchainappfactory.com/blog/feed/"
   ],
   "failures": [
     {
@@ -74,7 +73,7 @@
     "UCuV9EB4I9L-xmRoaXd8tmuA": "ok",
     "UCbLhGKVY-bJPcawebgtNfbw": "ok",
     "UC9AdQPUe4BdVJ8M9X7wxHUA": "ok",
-    "solana": "empty",
+    "solana": "ok",
     "crypto funding": "ok",
     "blockchain funding": "ok",
     "web3": "ok",
@@ -150,7 +149,7 @@
     "https://www.theblackvault.com/casefiles/feed/": "ok",
     "https://thegrayzone.com/feed/": "ok"
   },
-  "report_date": "2026-12-11",
-  "generated_at": "2026-12-11T07:25:29Z",
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12T07:23:49Z",
   "schema_version": "source_health.v1"
 }
