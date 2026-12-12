@@ -1,8 +1,32 @@
 {
-  "report_date": "2026-12-11",
+  "report_date": "2026-12-12",
   "limit": 50,
   "quality_gate": 60.0,
   "repos": [
+    {
+      "full_name": "modelcontextprotocol/python-sdk",
+      "repo_id": "d77d0a07574e5ee68597fc93",
+      "score": {
+        "momentum_score": 74.0,
+        "quality_score": 87.5,
+        "community_score": 15.0,
+        "adoption_score": 60.0,
+        "composite_score": 55.38,
+        "passes_quality_gate": true,
+        "quality_gate": 60.0,
+        "weights": {
+          "momentum": 0.25,
+          "quality": 0.25,
+          "community": 0.2,
+          "adoption": 0.2
+        }
+      },
+      "stars_total": 25130,
+      "primary_language": "Python",
+      "public_topics": [
+        "developer_tools"
+      ]
+    },
     {
       "full_name": "modelcontextprotocol/typescript-sdk",
       "repo_id": "6464371c340458f8aae6226b",
@@ -21,7 +45,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 13900,
+      "stars_total": 13901,
       "primary_language": "TypeScript",
       "public_topics": [
         "developer_tools"
@@ -45,7 +69,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 150635,
+      "stars_total": 150684,
       "primary_language": "Python",
       "public_topics": [
         "ai_agents"
@@ -69,7 +93,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 46148,
+      "stars_total": 46214,
       "primary_language": "Python",
       "public_topics": []
     },
@@ -91,7 +115,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 61726,
+      "stars_total": 61770,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools",
@@ -117,7 +141,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 138706,
+      "stars_total": 138861,
       "primary_language": "C++",
       "public_topics": []
     },
@@ -139,7 +163,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 98638,
+      "stars_total": 98681,
       "primary_language": "Python",
       "public_topics": []
     },
@@ -161,7 +185,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 189904,
+      "stars_total": 189921,
       "primary_language": "Go",
       "public_topics": []
     },
@@ -183,7 +207,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 144060,
+      "stars_total": 143996,
       "primary_language": "JavaScript",
       "public_topics": [
         "developer_tools"
@@ -207,7 +231,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 120861,
+      "stars_total": 120928,
       "primary_language": "JavaScript",
       "public_topics": [
         "developer_tools",
@@ -233,7 +257,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 169780,
+      "stars_total": 169738,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools"
@@ -257,7 +281,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 56098,
+      "stars_total": 56096,
       "primary_language": "C++",
       "public_topics": []
     },
@@ -279,7 +303,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 109170,
+      "stars_total": 109113,
       "primary_language": "Rust",
       "public_topics": [
         "developer_tools"
@@ -303,7 +327,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 64697,
+      "stars_total": 64620,
       "primary_language": "TypeScript",
       "public_topics": [
         "developer_tools"
@@ -327,7 +351,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 121916,
+      "stars_total": 121968,
       "primary_language": "C++",
       "public_topics": [
         "3d_visualization",
@@ -352,7 +376,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 113621,
+      "stars_total": 113563,
       "primary_language": "Rust",
       "public_topics": []
     },
@@ -374,7 +398,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 26921,
+      "stars_total": 26934,
       "primary_language": "Shell",
       "public_topics": []
     },
@@ -396,7 +420,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 21643,
+      "stars_total": 21659,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools"
@@ -420,7 +444,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 95328,
+      "stars_total": 95391,
       "primary_language": "TypeScript",
       "public_topics": []
     },
@@ -442,7 +466,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 123221,
+      "stars_total": 123281,
       "primary_language": "Python",
       "public_topics": []
     },
@@ -464,7 +488,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 39680,
+      "stars_total": 39721,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools"
@@ -488,7 +512,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 35982,
+      "stars_total": 36002,
       "primary_language": "Rust",
       "public_topics": []
     },
@@ -496,7 +520,7 @@
       "full_name": "openai/openai-python",
       "repo_id": "18d3c4979d5650cfa02e41ab",
       "score": {
-        "momentum_score": 72.92,
+        "momentum_score": 72.91,
         "quality_score": 87.5,
         "community_score": 15.0,
         "adoption_score": 60.0,
@@ -510,7 +534,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 32345,
+      "stars_total": 32348,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools"
@@ -520,11 +544,11 @@
       "full_name": "expo/expo",
       "repo_id": "f401b673f914540db0df4c97",
       "score": {
-        "momentum_score": 72.71,
+        "momentum_score": 72.67,
         "quality_score": 87.5,
         "community_score": 15.0,
         "adoption_score": 60.0,
-        "composite_score": 55.05,
+        "composite_score": 55.04,
         "passes_quality_gate": true,
         "quality_gate": 60.0,
         "weights": {
@@ -534,32 +558,8 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 54106,
+      "stars_total": 54039,
       "primary_language": "TypeScript",
-      "public_topics": [
-        "developer_tools"
-      ]
-    },
-    {
-      "full_name": "modelcontextprotocol/python-sdk",
-      "repo_id": "d77d0a07574e5ee68597fc93",
-      "score": {
-        "momentum_score": 70.0,
-        "quality_score": 87.5,
-        "community_score": 15.0,
-        "adoption_score": 60.0,
-        "composite_score": 54.38,
-        "passes_quality_gate": true,
-        "quality_gate": 60.0,
-        "weights": {
-          "momentum": 0.25,
-          "quality": 0.25,
-          "community": 0.2,
-          "adoption": 0.2
-        }
-      },
-      "stars_total": 25123,
-      "primary_language": "Python",
       "public_topics": [
         "developer_tools"
       ]
@@ -568,7 +568,7 @@
       "full_name": "modelcontextprotocol/modelcontextprotocol",
       "repo_id": "c6f91287e14c5f7db055587a",
       "score": {
-        "momentum_score": 68.5,
+        "momentum_score": 68.49,
         "quality_score": 87.5,
         "community_score": 15.0,
         "adoption_score": 59.95,
@@ -582,7 +582,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 9887,
+      "stars_total": 9894,
       "primary_language": "TypeScript",
       "public_topics": []
     },
@@ -590,7 +590,7 @@
       "full_name": "OpenZeppelin/openzeppelin-contracts",
       "repo_id": "46b61357a8a45fc29dd65b99",
       "score": {
-        "momentum_score": 53.23,
+        "momentum_score": 53.22,
         "quality_score": 87.5,
         "community_score": 15.0,
         "adoption_score": 60.0,
@@ -604,7 +604,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 27387,
+      "stars_total": 27390,
       "primary_language": "Solidity",
       "public_topics": [
         "blockchain",
@@ -629,7 +629,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 12291,
+      "stars_total": 12295,
       "primary_language": "TypeScript",
       "public_topics": []
     },
@@ -637,11 +637,11 @@
       "full_name": "neo4j/neo4j",
       "repo_id": "cf1a3fdeafe85743b9f26b54",
       "score": {
-        "momentum_score": 27.21,
+        "momentum_score": 27.2,
         "quality_score": 87.5,
         "community_score": 15.0,
         "adoption_score": 60.0,
-        "composite_score": 43.68,
+        "composite_score": 43.67,
         "passes_quality_gate": true,
         "quality_gate": 60.0,
         "weights": {
@@ -651,7 +651,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 17545,
+      "stars_total": 17547,
       "primary_language": "Java",
       "public_topics": []
     },
@@ -673,7 +673,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 16041,
+      "stars_total": 16043,
       "primary_language": "JavaScript",
       "public_topics": [
         "developer_tools",
@@ -699,7 +699,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 4157,
+      "stars_total": 4160,
       "primary_language": "Python",
       "public_topics": [
         "developer_tools"
@@ -709,10 +709,10 @@
       "full_name": "postgis/postgis",
       "repo_id": "2dc06826d8425e7b94ad52c8",
       "score": {
-        "momentum_score": 6.93,
+        "momentum_score": 6.92,
         "quality_score": 87.5,
         "community_score": 15.0,
-        "adoption_score": 52.15,
+        "adoption_score": 52.16,
         "composite_score": 37.04,
         "passes_quality_gate": true,
         "quality_gate": 60.0,
@@ -723,7 +723,7 @@
           "adoption": 0.2
         }
       },
-      "stars_total": 2277,
+      "stars_total": 2279,
       "primary_language": "PLpgSQL",
       "public_topics": []
     }
