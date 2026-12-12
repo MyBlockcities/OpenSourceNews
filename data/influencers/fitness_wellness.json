@@ -2,19 +2,290 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-11T10:29:59Z",
-  "new_this_run": 11,
-  "total_influencers": 2146,
+  "updated_at": "2026-12-12T10:27:46Z",
+  "new_this_run": 8,
+  "total_influencers": 2154,
   "run_summary": {
-    "run_started_at": "2026-12-11T10:29:40Z",
-    "candidate_count": 44,
-    "existing_count": 2135,
-    "selected_new_count": 11,
+    "run_started_at": "2026-12-12T10:27:05Z",
+    "candidate_count": 43,
+    "existing_count": 2146,
+    "selected_new_count": 8,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCiuyFYaJ-nULEZ3ebNAdt3Q",
+      "external_id": "UCiuyFYaJ-nULEZ3ebNAdt3Q",
+      "name": "Lucas Dasilva ",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCiuyFYaJ-nULEZ3ebNAdt3Q",
+      "discovered_on": "2026-12-12",
+      "score": 69.36,
+      "metrics": {
+        "subscribers": 24400,
+        "total_views": 7731385,
+        "video_count": 362,
+        "avg_views_per_video": 21357.42,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "XFLHt3XAOw4",
+            "title": "Work 1:1 with Me – Check the Link in Bio",
+            "description": "Ready to take your training to the next level? Join me for personalized 1‑on‑1 coaching. Find the link in my bio to get started today.",
+            "published_at": "2026-12-11T20:46:29Z",
+            "url": "https://www.youtube.com/watch?v=XFLHt3XAOw4"
+          }
+        ],
+        "channel_description": "l am Lucas Dasilva l am body builder l am USA",
+        "latest_video_at": "2026-12-11T20:46:29Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC4hJ8CPrrFvJDIZEhbOIM4w",
+      "external_id": "UC4hJ8CPrrFvJDIZEhbOIM4w",
+      "name": "Pashka Fitonyashka",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC4hJ8CPrrFvJDIZEhbOIM4w",
+      "discovered_on": "2026-12-12",
+      "score": 69.0,
+      "metrics": {
+        "subscribers": 74400,
+        "total_views": 46114659,
+        "video_count": 12150,
+        "avg_views_per_video": 3795.45,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "tk4tCHZQyo8",
+            "title": "Функциональный тренинг #бодибилдинг #какнакачатьбицепс",
+            "description": "",
+            "published_at": "2026-12-12T09:30:29Z",
+            "url": "https://www.youtube.com/watch?v=tk4tCHZQyo8"
+          }
+        ],
+        "channel_description": "\nСпортивный диетолог.\nСудья WPC региональной категории.\nМастер спорта международного класса. \nЭлита WPC. \nРекордсмен России 2014г, 2016г, 2018г.\nРекордсмен Европы 2016г.\nРекордсмен Мира 2016 г. \nЧемпион России 2014, 2016, 2017, 2018 г.г.\nАбсолютный чемпион России 2017 г.\nАбсолютный Чемпион России 2024 г.\n",
+        "latest_video_at": "2026-12-12T09:30:29Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCFeUGDD61Y5NZYifSUC7j4g",
+      "external_id": "UCFeUGDD61Y5NZYifSUC7j4g",
+      "name": "Taras Kot",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCFeUGDD61Y5NZYifSUC7j4g",
+      "discovered_on": "2026-12-12",
+      "score": 53.43,
+      "metrics": {
+        "subscribers": 2000,
+        "total_views": 428068,
+        "video_count": 587,
+        "avg_views_per_video": 729.25,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "k9rmnR6Wel4",
+            "title": "С чего я начинаю биохакинг, прежде чем выбирать добавки",
+            "description": "В эфире спросили про биохакинг. Я начал с простого: когда ложусь спать, как планирую работу, что ем и сколько времени ...",
+            "published_at": "2026-12-11T06:15:05Z",
+            "url": "https://www.youtube.com/watch?v=k9rmnR6Wel4"
+          }
+        ],
+        "channel_description": "🎥 Taras Kotenko | Кето. Биохакинг. Долголетие. Сознание.\n\nЭтот канал — для тех, кто не хочет стареть по графику,\nне верит в таблетки от усталости\nи ищет не просто диету, а систему жизни.\n\nЗдесь ты узнаешь:\n🔬 Как с помощью кетодиеты перезапустить метаболизм,\n🧬 Как с помощью биохакинга управлять энергией, сном, гормонами,\n⏳ Как выстраивать долголетие как стратегию,\n🧠 И как всё это связано с мышлением, телом и сознанием.\n\n⚡ Развенчиваем мифы:\n– Сахар нужен для мозга?\n– Без углеводов нет сил?\n– Частое питание — это норма?\n– Старость = неизбежный спад?\n\nНет. Здесь — другая реальность.\nЗдесь ты учишься управлять собой, а не «лечиться».\n\n💡 В каждом видео — прикладные инструменты.\n💬 В каждом разборе — живой опыт.\n🔥 В каждом подходе — смысл, который работает.\n\n👇 Хочешь начать? Присоединяйся в Telegram-группу:\nhttps://t.me/tikotenko\n",
+        "latest_video_at": "2026-12-11T06:15:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:2bc9d6e87f18f6a098db",
+      "external_id": "2bc9d6e87f18f6a098db",
+      "name": "nicole x",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai",
+      "discovered_on": "2026-12-12",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/Sam_McCandlish"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Open problems for technical researchers thinking about AI policy"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:c8f6506c01b333f86d9a",
+      "external_id": "c8f6506c01b333f86d9a",
+      "name": "Jamie Huang",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/9CP4BPgzwffR6LwR4/dario-amodei-is-time-s-2026-person-of-the-year",
+      "discovered_on": "2026-12-12",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Dario Amodei Is TIME’s 2026 Person of the Year"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:102ddc7a14cc7fff550f",
+      "external_id": "102ddc7a14cc7fff550f",
+      "name": "Denis Gorodkov",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/jorjAyedpfN4fgBLM/decision-layers-in-llms",
+      "discovered_on": "2026-12-12",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Decision layers in LLMs"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:98fb7f344047754d605b",
+      "external_id": "98fb7f344047754d605b",
+      "name": "Daniele Pace",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming",
+      "discovered_on": "2026-12-12",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "What Does a Misaligned AI Do (or modern in-context scheming capabilities)"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:ef90b3b1ac21d52eede3",
+      "external_id": "ef90b3b1ac21d52eede3",
+      "name": "Anders Lindström",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/duBHEpxbzebimFjj7/verba-ratio-a-dedicated-place-to-read-lesswrong-classics",
+      "discovered_on": "2026-12-12",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Verba Ratio: a dedicated place to read LessWrong classics"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UC4Rrzu44rIpYtuVit90Kl5w",
       "external_id": "UC4Rrzu44rIpYtuVit90Kl5w",
