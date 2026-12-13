@@ -2,19 +2,109 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-12T10:27:43Z",
-  "new_this_run": 3,
-  "total_influencers": 732,
+  "updated_at": "2026-12-13T10:27:57Z",
+  "new_this_run": 2,
+  "total_influencers": 734,
   "run_summary": {
-    "run_started_at": "2026-12-12T10:27:05Z",
-    "candidate_count": 9,
-    "existing_count": 729,
-    "selected_new_count": 3,
+    "run_started_at": "2026-12-13T10:27:42Z",
+    "candidate_count": 11,
+    "existing_count": 732,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCzMuKFow6bT-xsqDrIfa71Q",
+      "external_id": "UCzMuKFow6bT-xsqDrIfa71Q",
+      "name": "Joe Cannon",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCzMuKFow6bT-xsqDrIfa71Q",
+      "discovered_on": "2026-12-13",
+      "score": 64.88,
+      "metrics": {
+        "subscribers": 19900,
+        "total_views": 2992408,
+        "video_count": 828,
+        "avg_views_per_video": 3614.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "KsrGR3NCyUc",
+            "title": "Dietary Supplement Talk LIVE! Ask Me Anything!",
+            "description": "In this video I share the results of human studies on creatine and hair loss and kidney function urolithin A for memory and muscle ...",
+            "published_at": "2026-12-12T13:31:23Z",
+            "url": "https://www.youtube.com/watch?v=KsrGR3NCyUc"
+          }
+        ],
+        "channel_description": "Science-based supplement reviews to help you avoid scams, save money, and get real results.\n\nAbout:\nI’m Joe Cannon, MS in Exercise Science, BS in Chemistry and Biology, and I’ve been investigating supplement research since the 1990s. I'm independent and unbiased. I also wrote the first book for the public about rhabdomyolysis and exercise. \n\nMy mission? To help you cut through the noise and find out which supplements actually work, so you don’t waste your money or risk your health.\n\nFollow for science-based reviews, honest insights, and practical advice on supplements, fitness, and health.\n\nWebsites: SupplementClarity.com • Joe-Cannon.com\n\nDisclaimer: I'm not a doctor, pharmasist or dietitian. Videos are for educational purposes only and do not constitute medical advice. Always consult your doctor for personal health decisions. I participate in the Amazon Associates program. \n\nFauldhouse LLC DBA SupplementClarity & Joe-Cannon.com\n\n",
+        "latest_video_at": "2026-12-12T13:31:23Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCgJC7KqgYYYxOCuEF7IfUwA",
+      "external_id": "UCgJC7KqgYYYxOCuEF7IfUwA",
+      "name": "Dr. John Spencer Ellis: Men's Health & Longevity",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCgJC7KqgYYYxOCuEF7IfUwA",
+      "discovered_on": "2026-12-13",
+      "score": 59.81,
+      "metrics": {
+        "subscribers": 8370,
+        "total_views": 495763,
+        "video_count": 423,
+        "avg_views_per_video": 1172.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "vI35taAjD1A",
+            "title": "Peptides for older guys. What you will want to know #peptides ￼",
+            "description": "Injectable Peptides: Emerging Possibilities for Men's Health, Rejuvenation and Longevity Injectable peptides represent an ...",
+            "published_at": "2026-12-13T01:53:03Z",
+            "url": "https://www.youtube.com/watch?v=vI35taAjD1A"
+          }
+        ],
+        "channel_description": "Men’s sleep, brain optimization, health, fitness and longevity — evidence first, hype never.\n\nI’m Dr. John Spencer Ellis, a Sleep Performance & Life Optimization Coach.\n\nMy channel offers you a wide range of relaxation, meditation and sleep music and soundscapes to optimize your rest and recovery. \n\nWhat we cover:\n• Building and keeping muscle after 40 and 50\n• Testosterone — what raises it, and the truth about “boosters”\n• Supplements: creatine, vitamin D, omega-3, NAD, what to stop buying\n• Deep sleep, recovery and energy\n• Belly fat, body composition and looking your best\n• Blood pressure, heart health, bloodwork and prostate screening\n• Brain health, memory and cognitive decline\n• Alcohol, inflammation and biological age\n• Strength, VO2 max and training for the decade you’re in\n\n\nLook, feel and perform as you did 10 years ago.\n\nWork with me: https://johnspencerellis.com/health-longevity-aesthetic-optimization-for-men-40/",
+        "latest_video_at": "2026-12-13T01:53:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCb0Nz0CfHf9KfR80WFWyd9A",
       "external_id": "UCb0Nz0CfHf9KfR80WFWyd9A",
