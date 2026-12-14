@@ -2,19 +2,244 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-13T10:27:57Z",
-  "new_this_run": 2,
-  "total_influencers": 734,
+  "updated_at": "2026-12-14T10:29:48Z",
+  "new_this_run": 5,
+  "total_influencers": 739,
   "run_summary": {
-    "run_started_at": "2026-12-13T10:27:42Z",
-    "candidate_count": 11,
-    "existing_count": 732,
-    "selected_new_count": 2,
+    "run_started_at": "2026-12-14T10:29:33Z",
+    "candidate_count": 14,
+    "existing_count": 734,
+    "selected_new_count": 5,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCpXrDTA2rxhW4J9fzshWMmg",
+      "external_id": "UCpXrDTA2rxhW4J9fzshWMmg",
+      "name": "Jordan Dorn | Zuma Nutrition",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCpXrDTA2rxhW4J9fzshWMmg",
+      "discovered_on": "2026-12-14",
+      "score": 71.9,
+      "metrics": {
+        "subscribers": 45700,
+        "total_views": 6587609,
+        "video_count": 231,
+        "avg_views_per_video": 28517.79,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "d30Boe1JZO0",
+            "title": "Nutritionist Reacts: What&#39;s Really in Peptides?",
+            "description": "Almost every guy at my gym is on peptides right now, so I looked into what's actually in them. Here's my honest take as a ...",
+            "published_at": "2026-12-13T18:20:58Z",
+            "url": "https://www.youtube.com/watch?v=d30Boe1JZO0"
+          }
+        ],
+        "channel_description": "I'm Jordan Dorn, certified nutritionist and co-founder of Zuma Nutrition. I started this channel to do what the supplement industry usually won't: show the mechanism, name the tradeoffs, and put real data on screen.\n\nZuma is a whole-plant supplement brand I co-founded with master herbalist Richard Helfrich, whose 40+ years of clinical formulation work is the foundation of every product we make. No fillers, no fairy-dusted ingredients, no marketing claims we can't defend.\n\nWhat you'll find here:\n\n🌿 Mechanism-first education on minerals, adaptogens, gut health, and cortisol\n🧬 Honest ingredient label audits and the supplement claims that don't hold up\n🎙️ Conversations with Richard, our herbalist Sharon, and practitioners in our network\n📋 Self-experiments with real bloodwork — what worked, what didn't\n\nIf you read labels, question marketing, and want the mechanism instead of the slogan, you're in the right place.\n\n👉 Shop our formulas at zumanutrition.com\n",
+        "latest_video_at": "2026-12-13T18:20:58Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC0gLPQp4uz6IvkYyGFYzt2A",
+      "external_id": "UC0gLPQp4uz6IvkYyGFYzt2A",
+      "name": "Андрей  Морозов",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC0gLPQp4uz6IvkYyGFYzt2A",
+      "discovered_on": "2026-12-14",
+      "score": 61.11,
+      "metrics": {
+        "subscribers": 7280,
+        "total_views": 4912847,
+        "video_count": 1891,
+        "avg_views_per_video": 2598.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "w898XpWfOvA",
+            "title": "Вся ПРАВДА❗️ о пептидах 🧬💉для восстановления после травм: BPC-157 / TB-500",
+            "description": "",
+            "published_at": "2026-12-14T04:19:13Z",
+            "url": "https://www.youtube.com/watch?v=w898XpWfOvA"
+          }
+        ],
+        "channel_description": "⚡️Обучаю тренироваться и применять 💉безопасно\n🔥Программы тренировок и знания о фарме — на сайте👇\n❗️Информация о консультации — на сайте\n",
+        "latest_video_at": "2026-12-14T04:19:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCKvC9HdqFbGz0s7ZJ2hw-Yg",
+      "external_id": "UCKvC9HdqFbGz0s7ZJ2hw-Yg",
+      "name": "PharmaCamp | RegAtrium",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCKvC9HdqFbGz0s7ZJ2hw-Yg",
+      "discovered_on": "2026-12-14",
+      "score": 59.63,
+      "metrics": {
+        "subscribers": 4250,
+        "total_views": 173236,
+        "video_count": 62,
+        "avg_views_per_video": 2794.13,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "yAuuEwl5i9s",
+            "title": "Why Eli Lilly took the FDA to federal court #biotech #legal #pharma",
+            "description": "Did a simple counting error in amino acids trigger a battle between Eli Lilly and the FDA? In this video, we break down the ...",
+            "published_at": "2026-12-14T01:30:14Z",
+            "url": "https://www.youtube.com/watch?v=yAuuEwl5i9s"
+          }
+        ],
+        "channel_description": "Welcome to PharmaCamp with Neha | RegAtrium.\n\nThis channel focuses on practical learning in Regulatory Affairs, Regulatory CMC, biologics, drug-device combination products, digitalisation, and pharma careers.\n\nI am Neha Parashar, RAC, PMP, Founder of RegAtrium, with 13+ years of Regulatory Affairs experience, including nearly a decade in Germany. My experience spans global CMC strategy, biologics, submissions, lifecycle management, Health Authority interactions, combination products, and regulatory digitalisation.\n\nThrough RegAtrium, I work across Strategy & Advisory, Academy, and Publications, helping organisations solve regulatory challenges and professionals build practical regulatory thinking.\n\nExpect case studies, real-world CMC situations, RAC preparation, career guidance, and discussions on the future of Regulatory Affairs.\n\nWebsite: https://regatrium.com/\nLinkedIn: https://linkedin.com/in/neha-parashar\n\nDisclaimer: Content is for educational purposes only.\n\n",
+        "latest_video_at": "2026-12-14T01:30:14Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCsgUhWFW8qEzifY-4tvOY6A",
+      "external_id": "UCsgUhWFW8qEzifY-4tvOY6A",
+      "name": "Op. Dr. Altay Nihat ACAR",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCsgUhWFW8qEzifY-4tvOY6A",
+      "discovered_on": "2026-12-14",
+      "score": 58.47,
+      "metrics": {
+        "subscribers": 2370,
+        "total_views": 325534,
+        "video_count": 88,
+        "avg_views_per_video": 3699.25,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "AAlOk81G_ys",
+            "title": "56/100 🧬 Bir peptidin sosyal medyada sıkça görülmesi, güvenli ya da etkili olduğunu kanıtlamaz.",
+            "description": "BPC‑157 ve ipamorelin gibi peptitlerde yarar ve uzun dönem güvenliği değerlendirmek için yeterli insan verisi yok. FDA da bu ...",
+            "published_at": "2026-12-13T18:00:16Z",
+            "url": "https://www.youtube.com/watch?v=AAlOk81G_ys"
+          }
+        ],
+        "channel_description": "Merhaba, ben Op. Dr. Altay Nihat Acar. Bu kanalda, tıbbın sadece bugününe değil, 'Check-Forward' yaklaşımıyla geleceğine odaklanıyoruz. Zayıflama süreçleri, metabolik sağlık, uzun yaşamın (longevity) sırları ve en yeni sağlık teknolojilerini bilimsel veriler ışığında, ancak herkesin anlayabileceği samimi bir dille masaya yatırıyoruz. Kendi 30 kiloluk zayıflama serüvenimden cerrah robotlara, biyoteknolojik gelişmelerden günlük yaşam kalitenizi artıracak ipuçlarına kadar sağlığa dair her şeyi birlikte keşfedelim. Daha sağlıklı bir gelecek için abone olmayı unutmayın!",
+        "latest_video_at": "2026-12-13T18:00:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC3gIeX8YgoRoFa9CKZUvjRg",
+      "external_id": "UC3gIeX8YgoRoFa9CKZUvjRg",
+      "name": "Compound Wisdom Podcast",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC3gIeX8YgoRoFa9CKZUvjRg",
+      "discovered_on": "2026-12-14",
+      "score": 56.97,
+      "metrics": {
+        "subscribers": 4770,
+        "total_views": 87133,
+        "video_count": 125,
+        "avg_views_per_video": 697.06,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "8INP3KzEH2M",
+            "title": "A Peptide User Had Heavy Metals in His Blood — What Could Be Inside a $50 Vial?",
+            "description": "A man who bought $45–$55 peptides later found heavy metals in his blood—what was really in the vial? From the risks of ...",
+            "published_at": "2026-12-14T08:44:03Z",
+            "url": "https://www.youtube.com/watch?v=8INP3KzEH2M"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-14T08:44:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCzMuKFow6bT-xsqDrIfa71Q",
       "external_id": "UCzMuKFow6bT-xsqDrIfa71Q",

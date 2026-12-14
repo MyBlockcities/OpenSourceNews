@@ -2,19 +2,578 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-13T10:27:49Z",
-  "new_this_run": 10,
-  "total_influencers": 1466,
+  "updated_at": "2026-12-14T10:29:40Z",
+  "new_this_run": 13,
+  "total_influencers": 1479,
   "run_summary": {
-    "run_started_at": "2026-12-13T10:27:42Z",
-    "candidate_count": 29,
-    "existing_count": 1456,
-    "selected_new_count": 10,
+    "run_started_at": "2026-12-14T10:29:33Z",
+    "candidate_count": 23,
+    "existing_count": 1466,
+    "selected_new_count": 13,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCMhKoaEoEr_cTS6-1K1aRFg",
+      "external_id": "UCMhKoaEoEr_cTS6-1K1aRFg",
+      "name": "Les Moutons Rebelles",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCMhKoaEoEr_cTS6-1K1aRFg",
+      "discovered_on": "2026-12-14",
+      "score": 75.23,
+      "metrics": {
+        "subscribers": 55800,
+        "total_views": 22316467,
+        "video_count": 99,
+        "avg_views_per_video": 225418.86,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "PTVr2UikZHE",
+            "title": "David Lisnard en 2027 : véritable alternative ou construction médiatique ?",
+            "description": "Sur CNews, on affirme que « le système n'avait pas vu venir David Lisnard ». À l'approche de la présidentielle de 2027, le maire ...",
+            "published_at": "2026-12-13T11:10:57Z",
+            "url": "https://www.youtube.com/watch?v=PTVr2UikZHE"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-13T11:10:57Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCmDUuX_Te7h3HU0mKmMNoYw",
+      "external_id": "UCmDUuX_Te7h3HU0mKmMNoYw",
+      "name": "WatchingTheWorld777",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCmDUuX_Te7h3HU0mKmMNoYw",
+      "discovered_on": "2026-12-14",
+      "score": 72.45,
+      "metrics": {
+        "subscribers": 87000,
+        "total_views": 23355880,
+        "video_count": 1562,
+        "avg_views_per_video": 14952.55,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "7Sv_bu4XCxY",
+            "title": "Nolan Wells Case: Can It Be Reopened? Ben Crump’s Next Move? Legal Review LIVE 📱",
+            "description": "Is the Nolan Wells case really over, or could a new legal battle be just beginning? Tonight on Watching the World's **Weekly ...",
+            "published_at": "2026-12-14T01:10:13Z",
+            "url": "https://www.youtube.com/watch?v=7Sv_bu4XCxY"
+          }
+        ],
+        "channel_description": "Watching the World 777 — Where Truth Meets Justice.\n\nIndependent court coverage and pattern analysis on the stories shaping\nAmerica. We break down high-profile trials, political scandals, and the\nconnections mainstream media misses — no team, no spin, just receipts.\n\nWe provide extensive coverage of the Nolan Wells case, including investigative reports, Horn Island field reporting, GPS evidence, witness statements, legal developments, the Sea Tow call and what happened on July 4, 2026. #Garretdiscovery #nolanwellscase #bencrump \n\nWhat you'll find here:\n🏛️ Court Watch — plain-English breakdowns of trials that matter\n📰 News at Noon — daily independent news rundown\n🔎 The Bigger Picture — long-form analysis connecting the dots\n\nSupport Independent Media:\nCash App: $WatchingTheWorld\n\nDISCLAIMER: This channel provides independent commentary and journalism.\nHost is not a licensed attorney; nothing on this channel constitutes \nlegal advice.\n",
+        "latest_video_at": "2026-12-14T01:10:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCLVa2X8tYjms3U8k1cSBdBA",
+      "external_id": "UCLVa2X8tYjms3U8k1cSBdBA",
+      "name": "PRO Новости ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCLVa2X8tYjms3U8k1cSBdBA",
+      "discovered_on": "2026-12-14",
+      "score": 70.63,
+      "metrics": {
+        "subscribers": 34500,
+        "total_views": 96376363,
+        "video_count": 4086,
+        "avg_views_per_video": 23586.97,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "0ZS0wOlLFt0",
+            "title": "Беларусь вошла в топ 12 стран по уровню интернет цензуры #новости #беларусь",
+            "description": "",
+            "published_at": "2026-12-13T11:22:08Z",
+            "url": "https://www.youtube.com/watch?v=0ZS0wOlLFt0"
+          }
+        ],
+        "channel_description": "ПРО-Новости каждый день",
+        "latest_video_at": "2026-12-13T11:22:08Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCA8utVPO29iJxH65PLXgkPg",
+      "external_id": "UCA8utVPO29iJxH65PLXgkPg",
+      "name": "FILMY TELLING",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCA8utVPO29iJxH65PLXgkPg",
+      "discovered_on": "2026-12-14",
+      "score": 64.32,
+      "metrics": {
+        "subscribers": 23800,
+        "total_views": 11196569,
+        "video_count": 5170,
+        "avg_views_per_video": 2165.68,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "srlny56uakg",
+            "title": "Breaking News : King Movie Shocking Update | King Overseas Major Censor Report Leaked | ",
+            "description": "King trailer Tomorrow announcement time 30. King movie Arshad Warsi 31. King movie Jaideep Ahlawat 32. King movie Abhay ...",
+            "published_at": "2026-12-13T15:55:51Z",
+            "url": "https://www.youtube.com/watch?v=srlny56uakg"
+          }
+        ],
+        "channel_description": "Welcome to the \"FILMY TELLING\" Public❤️\n\n   Bollywood, Hollywood & Indian Regional Movie Reviews\n   Indian & Foreign Movies And Web Series Review Others… \n\n\nContact :- \nEMAIL ID:- Filmytelling46@gmail.com\n",
+        "latest_video_at": "2026-12-13T15:55:51Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCDhT-F5KqqC4PIbx7gH5cig",
+      "external_id": "UCDhT-F5KqqC4PIbx7gH5cig",
+      "name": "Citizen Rights Jamaica",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCDhT-F5KqqC4PIbx7gH5cig",
+      "discovered_on": "2026-12-14",
+      "score": 64.26,
+      "metrics": {
+        "subscribers": 15600,
+        "total_views": 6182399,
+        "video_count": 1624,
+        "avg_views_per_video": 3806.9,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "eXnb0fOBzsE",
+            "title": "KaBu Warn Andre Stephenson Cyber Crimes &amp; Civic Rights in Jamaica: Andre Stevens &amp; Global Agreements",
+            "description": "Press freedom, independent journalism, cyber law enforcement, and international agreements take center stage in this broadcast ...",
+            "published_at": "2026-12-13T18:45:09Z",
+            "url": "https://www.youtube.com/watch?v=eXnb0fOBzsE"
+          }
+        ],
+        "channel_description": "Welcome to Citizen Rights Jamaica — the independent public advocacy platform dedicated to defending everyday Jamaicans, explaining your constitutional rights, and demanding accountability from public systems.\n\nWhen you're dealing with police road stops, traffic court, hospital neglect, high utility costs, housing disputes, or delayed disaster recovery, you need straight facts—not political excuses or complicated legal jargon.\n\nWe break down the issues affecting ordinary citizens daily:\n⚖️ Police & Citizen Encounters: Your real legal protections during searches, detentions, and traffic stops.\n🏥 Healthcare & Public Systems: Patient rights, hospital accountability, and challenging poor service.\n🏠 Housing, Land & Recovery: Squatter rights, land titling, NHT regulations, and transparency in national relief spending.\n💼 The Jamaican Economy & Pocket: Cost of living, consumer rights, labor policies, and surviving the system.\n\nWe bridge the gap between Jamaican law\n",
+        "latest_video_at": "2026-12-13T18:45:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCGjgLLytrpLsR2qNEXu913Q",
+      "external_id": "UCGjgLLytrpLsR2qNEXu913Q",
+      "name": "News Forge",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCGjgLLytrpLsR2qNEXu913Q",
+      "discovered_on": "2026-12-14",
+      "score": 63.22,
+      "metrics": {
+        "subscribers": 2280,
+        "total_views": 13530505,
+        "video_count": 388,
+        "avg_views_per_video": 34872.44,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "932eXGFT8qE",
+            "title": "Nick Shirley Just Got a Major Award!",
+            "description": "Independent journalist Nick Shirley has received the Courage Award for his reporting and investigative work. His recognition ...",
+            "published_at": "2026-12-13T21:00:37Z",
+            "url": "https://www.youtube.com/watch?v=932eXGFT8qE"
+          }
+        ],
+        "channel_description": "Welcome to NewsForge - your fast source for breaking news, major headlines, political developments, and stories making waves across America and around the world.\n\nWe bring you quick updates, trending stories, political reactions, and the latest developments - keeping you informed on the stories everyone is talking about.\n\nSubscribe to NewsForge and stay ahead of the news.\n\nBreaking News - Latest News - US News - World News - Politics - News Updates - Trending News - Today News - \n",
+        "latest_video_at": "2026-12-13T21:00:37Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCTpjCjctl1KvJ5fr_GRmZqQ",
+      "external_id": "UCTpjCjctl1KvJ5fr_GRmZqQ",
+      "name": "Trending On Ickonic",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCTpjCjctl1KvJ5fr_GRmZqQ",
+      "discovered_on": "2026-12-14",
+      "score": 62.87,
+      "metrics": {
+        "subscribers": 16200,
+        "total_views": 2156459,
+        "video_count": 1131,
+        "avg_views_per_video": 1906.68,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "M8-KGhKds9w",
+            "title": "The Alternative Media Has a Problem Nobody Wants to Talk About | Trending Ep481",
+            "description": "Do we really question everything, or only the things we disagree with? In today's Trending, Jaymie discusses the release of ...",
+            "published_at": "2026-12-14T09:59:06Z",
+            "url": "https://www.youtube.com/watch?v=M8-KGhKds9w"
+          }
+        ],
+        "channel_description": "Trending is Ickonic's new daily fast-paced news and current affairs show. Join Gareth, Richard and Jaymie 10am UK time every weekday morning to get insights, analysis and commentary on the stories making the headlines overnight. Expect balance, controversy and even some humour along the way.\n\nChannel Sponsor - https://organised.co/HEALTHCODE\n\nAt Ickonic we're passionate about freedom of speech, freedom of expression and deep diving into the mysteries of reality. \n\nWe're a member’s platform, no corporate investors, no tech-giant support, and that means no censorship and no one to answer to but the people who watch us. \n\nLearn more about our content and platform at - https://bit.ly/watchtrending\n\nOur range of content includes - \n- Global Current Affairs \n- Consciousness \n- Health and Wellbeing \n- Occult and Hidden Mysteries \n\nBrand new content every single day, 365 days a year. \n\nIckonic - Question Everything\n\n",
+        "latest_video_at": "2026-12-14T09:59:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCttzKW8uoglOso9MCcmqnnA",
+      "external_id": "UCttzKW8uoglOso9MCcmqnnA",
+      "name": "UrbanKhabroo",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCttzKW8uoglOso9MCcmqnnA",
+      "discovered_on": "2026-12-14",
+      "score": 60.67,
+      "metrics": {
+        "subscribers": 2420,
+        "total_views": 4626135,
+        "video_count": 466,
+        "avg_views_per_video": 9927.33,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "-Pr7eldxxXs",
+            "title": "King vs Doomsday | SRK&#39;s KING Censor Screening Done! 3h 17m Runtime &amp; Don-Level Climax? 🔥",
+            "description": "Shah Rukh Khan ki upcoming film KING ko lekar badi updates! India aur UAE mein film ki censor screening ho chuki hai, aur ...",
+            "published_at": "2026-12-14T07:00:00Z",
+            "url": "https://www.youtube.com/watch?v=-Pr7eldxxXs"
+          }
+        ],
+        "channel_description": "Urban Khabroo | News • Entertainment • Trends\n\nUrban Khabroo - your destination for the latest news, viral stories, entertainment updates, celebrity buzz and trending conversations from India and around the world.\n\nWe bring you fast, engaging and easy-to-understand content covering the stories people are talking about - from breaking developments and social-media trends to entertainment and pop culture.\n\nNews | Entertainment | Viral Stories | Celebrity Updates | Trending Topics\n\nStay informed. Stay connected.\n\nSubscribe to @UrbanKhabroo and never miss what’s making headlines\n",
+        "latest_video_at": "2026-12-14T07:00:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCRrHJq1AF7VJc01OiFleajA",
+      "external_id": "UCRrHJq1AF7VJc01OiFleajA",
+      "name": "Democracy Broadcasting",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCRrHJq1AF7VJc01OiFleajA",
+      "discovered_on": "2026-12-14",
+      "score": 60.0,
+      "metrics": {
+        "subscribers": 3100,
+        "total_views": 1678979,
+        "video_count": 326,
+        "avg_views_per_video": 5150.24,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "EpVzwUXGviI",
+            "title": "From Censorship to the Cinema: COVID Whistleblowers Speak Out in Mikki Willis’ ‘Bad Medicine’",
+            "description": "http://DemocracyBroadcasting.com What happens when nurses and patients' families question the very hospital treatment ...",
+            "published_at": "2026-12-14T01:00:11Z",
+            "url": "https://www.youtube.com/watch?v=EpVzwUXGviI"
+          }
+        ],
+        "channel_description": "\"The success of democracy relies upon an informed populace\" - Thomas Jefferson",
+        "latest_video_at": "2026-12-14T01:00:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC14zygC24nlNDRxIweApO0A",
+      "external_id": "UC14zygC24nlNDRxIweApO0A",
+      "name": "Within Podcast",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC14zygC24nlNDRxIweApO0A",
+      "discovered_on": "2026-12-14",
+      "score": 59.87,
+      "metrics": {
+        "subscribers": 14300,
+        "total_views": 126591,
+        "video_count": 140,
+        "avg_views_per_video": 904.22,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "CWzp9CYVIns",
+            "title": "Journalism vs Social Media: Is Credibility Dead? | Pragya Chhabra",
+            "description": "What is the REAL difference between journalism and social media? Is the credibility of journalism in danger? And how much of ...",
+            "published_at": "2026-12-13T06:30:25Z",
+            "url": "https://www.youtube.com/watch?v=CWzp9CYVIns"
+          }
+        ],
+        "channel_description": "Within Podcast is a Nagpur-based podcast platform dedicated to meaningful conversations, real stories and perspectives that matter.\n\nFounded by Sujay Majumdar (Founder & Host), alongside Sagar Dharmik (Co-founder, Camera & Editing), Within Podcast brings together entrepreneurs, startup founders, professionals, creators, artists and individuals from different walks of life to share their experiences, challenges, ideas and lessons.\n\nFrom entrepreneurship and business to personal journeys, social issues, career insights and untold stories, every conversation aims to offer something valuable, insightful and thought-provoking.\n\nBased in Nagpur, Maharashtra, India.\n\nGo Beyond. Go Within.\n\nFor collaborations, guest appearances and podcast recording enquiries, connect with us.\n\nSubscribe to Within Podcast and be part of a community that believes in meaningful conversations and learning from real experiences.\n",
+        "latest_video_at": "2026-12-13T06:30:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UClaW81dtt_AjHkt4MvtI2VA",
+      "external_id": "UClaW81dtt_AjHkt4MvtI2VA",
+      "name": "FILMY SPARK",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UClaW81dtt_AjHkt4MvtI2VA",
+      "discovered_on": "2026-12-14",
+      "score": 59.8,
+      "metrics": {
+        "subscribers": 2330,
+        "total_views": 2635749,
+        "video_count": 377,
+        "avg_views_per_video": 6991.38,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "Otg7uC0U7KI",
+            "title": "Makkal Kaavalan Movie Censor Board बाबासाहेब आंबेडकरांचं नाव हटवलं?",
+            "description": "YouTube Keywords: Dr Babasaheb Ambedkar, Makkal Kaavalan Movie Controversy, Ambedkar Name Removed, Censor Board ...",
+            "published_at": "2026-12-14T08:28:25Z",
+            "url": "https://www.youtube.com/watch?v=Otg7uC0U7KI"
+          }
+        ],
+        "channel_description": "🎬 Lights, Camera, Reviews! 🍿\n.\n🎞️ Join me on this cinematic journey! 🎥",
+        "latest_video_at": "2026-12-14T08:28:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC47AcN3u0vQ3QpfPpCLL_wA",
+      "external_id": "UC47AcN3u0vQ3QpfPpCLL_wA",
+      "name": "Erwin Taams",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC47AcN3u0vQ3QpfPpCLL_wA",
+      "discovered_on": "2026-12-14",
+      "score": 57.24,
+      "metrics": {
+        "subscribers": 3130,
+        "total_views": 138290,
+        "video_count": 97,
+        "avg_views_per_video": 1425.67,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "tYQPYdWskSI",
+            "title": "Tijd om de kloof te dichten? PATRICK KICKEN over de alternatieve VS. de reguliere media.",
+            "description": "In deze uitzending praat ik met podcastmaker & voormalig radio Veronica DJ Patrick Kicken vanuit zijn eigen levenservaring over ...",
+            "published_at": "2026-12-13T19:05:32Z",
+            "url": "https://www.youtube.com/watch?v=tYQPYdWskSI"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-13T19:05:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC2-BJe6f346jfmfUrGu0Gow",
+      "external_id": "UC2-BJe6f346jfmfUrGu0Gow",
+      "name": "Qnews",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC2-BJe6f346jfmfUrGu0Gow",
+      "discovered_on": "2026-12-14",
+      "score": 57.02,
+      "metrics": {
+        "subscribers": 12500,
+        "total_views": 4598537,
+        "video_count": 24941,
+        "avg_views_per_video": 184.38,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "NJI1mK7tPko",
+            "title": "Global news outlets urge Israel to lift ban on foreign journalists independently entering Gaza",
+            "description": "Global news outlets urge Israel to lift ban on foreign journalists independently entering Gaza #Qnews #newsbulletin #lebanon ...",
+            "published_at": "2026-12-13T21:15:00Z",
+            "url": "https://www.youtube.com/watch?v=NJI1mK7tPko"
+          }
+        ],
+        "channel_description": "QNews: A Cairo-based comprehensive media platform that presents accurate and quick news service 24/7 via its social networks and live stream, relying on a network of reporters around the world's capitals\n\n",
+        "latest_video_at": "2026-12-13T21:15:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UC0FWt3B5PcQv1P7qBpHMNPw",
       "external_id": "UC0FWt3B5PcQv1P7qBpHMNPw",
