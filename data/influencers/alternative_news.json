@@ -2,19 +2,286 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-14T10:29:40Z",
-  "new_this_run": 13,
-  "total_influencers": 1479,
+  "updated_at": "2026-12-15T10:29:25Z",
+  "new_this_run": 6,
+  "total_influencers": 1485,
   "run_summary": {
-    "run_started_at": "2026-12-14T10:29:33Z",
-    "candidate_count": 23,
-    "existing_count": 1466,
-    "selected_new_count": 13,
+    "run_started_at": "2026-12-15T10:29:17Z",
+    "candidate_count": 25,
+    "existing_count": 1479,
+    "selected_new_count": 6,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCDWUHIwYjzgr3uQfPw9CIZQ",
+      "external_id": "UCDWUHIwYjzgr3uQfPw9CIZQ",
+      "name": "UTKOfficial",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCDWUHIwYjzgr3uQfPw9CIZQ",
+      "discovered_on": "2026-12-15",
+      "score": 68.28,
+      "metrics": {
+        "subscribers": 42600,
+        "total_views": 1725927,
+        "video_count": 290,
+        "avg_views_per_video": 5951.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "CD4hS1tb_os",
+            "title": "THE BIRTH OF A NEW MEDIA EMPIRE | Behind the Scenes of UTK Media",
+            "description": "Every revolution starts somewhere. Ours started on the White Cliffs of Dover. Explore the new website: utkmedia.com Go ...",
+            "published_at": "2026-12-14T20:00:09Z",
+            "url": "https://www.youtube.com/watch?v=CD4hS1tb_os"
+          }
+        ],
+        "channel_description": "UTK (Unite The Kingdom) was created to give UK citizens a platform to come together, connect, and stand united during a period of significant national change. We are driven by the belief that a strong country is built on an informed, engaged, and united population.\n\nFounded on the principle of By the People, For the People, UTK Events is not owned by corporations or controlled by political institutions. Our focus is the people of the United Kingdom and the impact that policies, governance, and social change have on everyday life.\n",
+        "latest_video_at": "2026-12-14T20:00:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCTUeVV5hTrRFdihMdvJEA4g",
+      "external_id": "UCTUeVV5hTrRFdihMdvJEA4g",
+      "name": "The HighWire with Del Bigtree",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCTUeVV5hTrRFdihMdvJEA4g",
+      "discovered_on": "2026-12-15",
+      "score": 65.05,
+      "metrics": {
+        "subscribers": 8370,
+        "total_views": 389328,
+        "video_count": 747,
+        "avg_views_per_video": 521.19,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news",
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "jFFu9b0P_jA",
+            "title": "Your Tax Dollars Funded The Censorship Machine",
+            "description": "Cut off their advertising revenue, bury their content on social media, and if that doesn't silence their voices, remove them from the ...",
+            "published_at": "2026-12-15T01:00:37Z",
+            "url": "https://www.youtube.com/watch?v=jFFu9b0P_jA"
+          },
+          {
+            "query": "independent journalism",
+            "video_id": "EUsOFrMlty4",
+            "title": "The USAID Files Just Dropped, And The Media Is Silent",
+            "description": "What does it say about the state of journalism today when the public has to rely on independent researchers to find out what its ...",
+            "published_at": "2026-12-14T23:00:23Z",
+            "url": "https://www.youtube.com/watch?v=EUsOFrMlty4"
+          }
+        ],
+        "channel_description": "News they don’t want you to hear.\nUnfiltered. Uncensored. Backed by facts.\n",
+        "latest_video_at": "2026-12-15T01:00:37Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCmQoHmnqQBjnCGr0oM4OWKw",
+      "external_id": "UCmQoHmnqQBjnCGr0oM4OWKw",
+      "name": "Chân Trời Mới Media",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCmQoHmnqQBjnCGr0oM4OWKw",
+      "discovered_on": "2026-12-15",
+      "score": 64.43,
+      "metrics": {
+        "subscribers": 13400,
+        "total_views": 8458551,
+        "video_count": 1659,
+        "avg_views_per_video": 5098.58,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "Y-txyVM4W8g",
+            "title": "TÔ LÂM ĐƯỢC INDEX ON CENSORSHIP VINH DANH ỨNG VIÊN BẠO CHÚA CỦA NĂM 2026🔴",
+            "description": "",
+            "published_at": "2026-12-14T23:00:06Z",
+            "url": "https://www.youtube.com/watch?v=Y-txyVM4W8g"
+          }
+        ],
+        "channel_description": "Cập nhật thông tin trên tất cả các lĩnh vực đời sống. Những bình luận, tin tức về những vấn đề kinh tế, chính trị, xã hội của Việt Nam cũng như những vấn đề mà người Việt quan tâm.\n \nRất mong được sự quan tâm theo dõi và ủng hộ từ quý vị.\n",
+        "latest_video_at": "2026-12-14T23:00:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCVfJpB_UPs5T7gKHp0iCNnQ",
+      "external_id": "UCVfJpB_UPs5T7gKHp0iCNnQ",
+      "name": "WTN Sindhi",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCVfJpB_UPs5T7gKHp0iCNnQ",
+      "discovered_on": "2026-12-15",
+      "score": 60.82,
+      "metrics": {
+        "subscribers": 14500,
+        "total_views": 3599484,
+        "video_count": 4160,
+        "avg_views_per_video": 865.26,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "jiCpIjG5xug",
+            "title": "News Bulleion | Iran Te Hamlan Lae Istemal Thiyandar Har Foji Adday Khe Nishano | WTN Sindhi",
+            "description": "Welcome to WTN Sindhi – Your Voice, Your News, Your Trust! WTN Sindhi is an independent digital news platform dedicated to ...",
+            "published_at": "2026-12-15T07:04:13Z",
+            "url": "https://www.youtube.com/watch?v=jiCpIjG5xug"
+          }
+        ],
+        "channel_description": "Committed to truth, transparency, and fearless reporting.\n\nWe aim to bring fast, accurate, and unbiased news to every corner of Sindh and beyond, using the power of modern technology and digital media.\n\nLearn more on: www.wtnsindhi.com\n",
+        "latest_video_at": "2026-12-15T07:04:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCmGz9OXL-OzjrnjZELTCY1Q",
+      "external_id": "UCmGz9OXL-OzjrnjZELTCY1Q",
+      "name": "Grace in Jesus",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCmGz9OXL-OzjrnjZELTCY1Q",
+      "discovered_on": "2026-12-15",
+      "score": 57.68,
+      "metrics": {
+        "subscribers": 3720,
+        "total_views": 888651,
+        "video_count": 650,
+        "avg_views_per_video": 1367.16,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "clclsKEHqvk",
+            "title": "Can Ryan Clark’s Independent Media Empire Beat Traditional Sports TV?",
+            "description": "Ryan Clark is building something much bigger than a traditional sports television career after leaving ESPN in July ...",
+            "published_at": "2026-12-15T05:45:12Z",
+            "url": "https://www.youtube.com/watch?v=clclsKEHqvk"
+          }
+        ],
+        "channel_description": "Welcome to our channel dedicated to Jesus Christ 🙏\nHere you’ll find daily Bible verses, prayers, and powerful messages to strengthen your faith and bring peace to your life.\n\n📖 Grow in faith\n🙏 Stay connected with God\n✨ Be inspired every day\n\nSubscribe and walk with Jesus daily.\n",
+        "latest_video_at": "2026-12-15T05:45:12Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCpNaxJOD2vR1avkW-4qezcQ",
+      "external_id": "UCpNaxJOD2vR1avkW-4qezcQ",
+      "name": "6G Agenda",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCpNaxJOD2vR1avkW-4qezcQ",
+      "discovered_on": "2026-12-15",
+      "score": 56.04,
+      "metrics": {
+        "subscribers": 3900,
+        "total_views": 214658,
+        "video_count": 356,
+        "avg_views_per_video": 602.97,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "HA2Trehj9Gk",
+            "title": "Mockingbird Influencer Industrial Complex Pt. 2 w/ Ben",
+            "description": "6GAgenda #MIIC #OperationMockingbird #ControlledOpposition #EndOfTheWorldNews #InfluencerIndustrialComplex ...",
+            "published_at": "2026-12-14T13:00:11Z",
+            "url": "https://www.youtube.com/watch?v=HA2Trehj9Gk"
+          }
+        ],
+        "channel_description": "6G Agenda is a hard-hitting podcast that dives deep into the shadows of global power, technology, and hidden history. \nWe talk about what they won’t.\nLinks Below ⬇️ \n\nlinktr.ee/6gagendapod",
+        "latest_video_at": "2026-12-14T13:00:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCMhKoaEoEr_cTS6-1K1aRFg",
       "external_id": "UCMhKoaEoEr_cTS6-1K1aRFg",

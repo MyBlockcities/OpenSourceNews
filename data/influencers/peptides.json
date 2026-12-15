@@ -2,19 +2,154 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-14T10:29:48Z",
-  "new_this_run": 5,
-  "total_influencers": 739,
+  "updated_at": "2026-12-15T10:29:32Z",
+  "new_this_run": 3,
+  "total_influencers": 742,
   "run_summary": {
-    "run_started_at": "2026-12-14T10:29:33Z",
-    "candidate_count": 14,
-    "existing_count": 734,
-    "selected_new_count": 5,
+    "run_started_at": "2026-12-15T10:29:17Z",
+    "candidate_count": 17,
+    "existing_count": 739,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCjtumpKkGM5KoTAwRigtL1w",
+      "external_id": "UCjtumpKkGM5KoTAwRigtL1w",
+      "name": "Chris Kresser",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCjtumpKkGM5KoTAwRigtL1w",
+      "discovered_on": "2026-12-15",
+      "score": 66.43,
+      "metrics": {
+        "subscribers": 28200,
+        "total_views": 1656638,
+        "video_count": 366,
+        "avg_views_per_video": 4526.33,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "TB-500 peptide",
+            "video_id": "gMNh-PPccMo",
+            "title": "RHR: Peptides: Separating the Evidence From the Hype",
+            "description": "Peptides have become one of the hottest trends in health optimization and longevity, promising faster injury recovery, improved ...",
+            "published_at": "2026-12-15T05:00:36Z",
+            "url": "https://www.youtube.com/watch?v=gMNh-PPccMo"
+          }
+        ],
+        "channel_description": "Chris Kresser M.S., L.Ac. is the co-founder of the California Center for Functional Medicine, the founder of Kresser Institute, the host of the top-ranked health podcast Revolution Health Radio, the creator of chriskresser.com, and the New York Times best-selling author of The Paleo Cure and Unconventional Medicine. He is one of the most respected clinicians and educators in the fields of Functional Medicine and ancestral health and has trained over 2,000 clinicians and health coaches from over 50 countries in his unique approach. Chris was named one of the 100 most influential people in health and fitness by Greatist.com and has appeared as a featured guest on Dr. Oz, Time, The Atlantic, NPR, Fox & Friends, and other national media outlets. He has recently launched Adapt Naturals, a supplement line designed to add back in what the modern world has squeezed out and help people perform and feel their best.",
+        "latest_video_at": "2026-12-15T05:00:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC4kDYRXra7eeiyhQfYukNJQ",
+      "external_id": "UC4kDYRXra7eeiyhQfYukNJQ",
+      "name": "MyVitalC",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC4kDYRXra7eeiyhQfYukNJQ",
+      "discovered_on": "2026-12-15",
+      "score": 62.13,
+      "metrics": {
+        "subscribers": 20400,
+        "total_views": 2033591,
+        "video_count": 2070,
+        "avg_views_per_video": 982.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "XVjP9MlJI5c",
+            "title": "Why You Can&#39;t Heal in the Environment That Keeps You Sick | Dr. Daniel Chille",
+            "description": "Peptides are one of the hottest topics in biohacking and longevity right now. But what if you're skipping the steps that decide ...",
+            "published_at": "2026-12-15T06:00:23Z",
+            "url": "https://www.youtube.com/watch?v=XVjP9MlJI5c"
+          }
+        ],
+        "channel_description": "You deserve a happier, fuller life, filled with Wellness, and MyVitalC is here to help. \n\nOur ESS60 supplement is backed by science to promote longevity, boost energy, and enhance mental clarity. \n\nWe make cutting-edge, well-researched supplements available and easily incorporated into your daily routine. \n\nJoin the thousands who trust MyVitalC to optimize their well-being and live beyond the norms. \n\n\n",
+        "latest_video_at": "2026-12-15T06:00:23Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCEEqQHe-JS9eQpuHpmWmm9w",
+      "external_id": "UCEEqQHe-JS9eQpuHpmWmm9w",
+      "name": "Si tuvieras 30",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCEEqQHe-JS9eQpuHpmWmm9w",
+      "discovered_on": "2026-12-15",
+      "score": 61.65,
+      "metrics": {
+        "subscribers": 8450,
+        "total_views": 2061964,
+        "video_count": 763,
+        "avg_views_per_video": 2702.44,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "kpZzmPF1-eQ",
+            "title": "La moda de los péptidos",
+            "description": "Cada vez escuchamos más sobre los beneficios de los péptidos, pero ¿qué tan respaldadas por la ciencia están todas estas ...",
+            "published_at": "2026-12-15T00:03:13Z",
+            "url": "https://www.youtube.com/watch?v=kpZzmPF1-eQ"
+          }
+        ],
+        "channel_description": "Bienvenidos a Si tuvieras 30\nNuevos episodios todos los lunes\nPor Paola Ovalles y Jaqueline Kalach\n\n",
+        "latest_video_at": "2026-12-15T00:03:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCpXrDTA2rxhW4J9fzshWMmg",
       "external_id": "UCpXrDTA2rxhW4J9fzshWMmg",

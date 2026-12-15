@@ -2,19 +2,462 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-14T10:29:51Z",
-  "new_this_run": 9,
-  "total_influencers": 2170,
+  "updated_at": "2026-12-15T10:29:35Z",
+  "new_this_run": 14,
+  "total_influencers": 2184,
   "run_summary": {
-    "run_started_at": "2026-12-14T10:29:33Z",
-    "candidate_count": 44,
-    "existing_count": 2161,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-15T10:29:17Z",
+    "candidate_count": 43,
+    "existing_count": 2170,
+    "selected_new_count": 14,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC7g8vIvMbQEPl7g2LYciRmg",
+      "external_id": "UC7g8vIvMbQEPl7g2LYciRmg",
+      "name": "J_PERFORMANCE",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC7g8vIvMbQEPl7g2LYciRmg",
+      "discovered_on": "2026-12-15",
+      "score": 76.45,
+      "metrics": {
+        "subscribers": 40500,
+        "total_views": 3185080,
+        "video_count": 116,
+        "avg_views_per_video": 27457.59,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@infospreadkr"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "o9stzDWr6kE",
+            "title": "NOVEMBER REPS | FUNCTIONAL TRAINING, LANDMINE EXERCISES &amp; STRENGTH TRAINING",
+            "description": "November Reps — a look back at what my clients have been working on throughout the month. From landmine exercises and ...",
+            "published_at": "2026-12-15T01:01:40Z",
+            "url": "https://www.youtube.com/watch?v=o9stzDWr6kE"
+          }
+        ],
+        "channel_description": "US ARMY VET | CPT | CSCS\n• UC Berkeley Grad (B.A. Business | B.S. Exercise Biology via UC Joint Intercampus Degree at Davis) \n• U.S. Army Combat Veteran (Ranger / Pathfinder / Airborne Qualified)\n• 10+ Years Coaching (Former South Korean National Team Strength Coach)\n• Core Focus: Bodybuilding | Strength & Conditioning | Neuromuscular Training | Biomechanics\n° Integrating Exercise Science with Real-World Experience\n\nContents:\n• Supplement & Ingredient Analysis\n• Evidence-Based Training\n• Functional Movement & Biomechanics\n\n📸 Instagram @jay.performance.kr\n🌐 English Blog 👉 https://jmhealthperformance.blogspot.com/\n🇰🇷 Naver Blog 👉 https://blog.naver.com/jay_coach\nBusiness / Training Inquiry: 214fitness.jay@gmail.com\n\n🔬 InfoSpread | Evidence-Based Health & Nutrition (primarily in Korean).\n▶ YouTube: https://www.youtube.com/@infospreadkr\n\n\"Glory to God in highest heaven, and peace on earth to those with whom God is pleased\" Luke 2:14 NIV\n",
+        "latest_video_at": "2026-12-15T01:01:40Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCc3uJw0QhLXJhReHsUvSk_g",
+      "external_id": "UCc3uJw0QhLXJhReHsUvSk_g",
+      "name": "Mr Cyborg",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCc3uJw0QhLXJhReHsUvSk_g",
+      "discovered_on": "2026-12-15",
+      "score": 70.29,
+      "metrics": {
+        "subscribers": 11000,
+        "total_views": 50259911,
+        "video_count": 282,
+        "avg_views_per_video": 178226.63,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "YGep_3D-Vmw",
+            "title": "The Role of Tyre Throws in Functional Fitness",
+            "description": "",
+            "published_at": "2026-12-15T03:10:31Z",
+            "url": "https://www.youtube.com/watch?v=YGep_3D-Vmw"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-15T03:10:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCEIcjbDwta1Kgogw91k4YEw",
+      "external_id": "UCEIcjbDwta1Kgogw91k4YEw",
+      "name": "Linda Del Grego ",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCEIcjbDwta1Kgogw91k4YEw",
+      "discovered_on": "2026-12-15",
+      "score": 57.69,
+      "metrics": {
+        "subscribers": 4000,
+        "total_views": 1664666,
+        "video_count": 1339,
+        "avg_views_per_video": 1243.22,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "RRj_3LAmWmQ",
+            "title": "Si te cuesta ser constante con los suplementos, busca uno que disfrutes",
+            "description": "Si te cuesta ser constante con los suplementos, busca uno que disfrutes. Este colágeno Vital Proteins sabe a chocolate, aporta ...",
+            "published_at": "2026-12-15T02:12:16Z",
+            "url": "https://www.youtube.com/watch?v=RRj_3LAmWmQ"
+          }
+        ],
+        "channel_description": "Linda es una actriz profesional, creadora de contenido, VO, comediante que en la actualidad hace TikTok shop, UGC content y podcasts. Ha actuado en más de 15 programas de televisión desde 2007 hasta hoy. En teatro tambien ha aparecido en más de 27 producciones hasta la fecha. Es posible que la hayas visto en Netflix para las producciones latinoamericanas de “La Reina del Sur” Telemundo e “Isa TK+” de Nickelodeon. También fue presentadora de los programas de televisión pública para las escuelas del condado de Okaloosa. Profesora de español y Role Play para las fuerzas especiales del ejército de USA. Linda tiene un (BFA) en Teatro. Un título técnico en dirección y producción de cine y televisión. Recientemente obtuvo una Maestría en Estudios Avanzados de Teatro de la Universidad UNIR y una Maestría en Educación de la Universidad Funiber. Linda estudió Teatro Musical en Northwest Florida State College (NWFSC) Ama enseñar y conectar con su audiencia. ",
+        "latest_video_at": "2026-12-15T02:12:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:2addcf18a5f1e4152e73",
+      "external_id": "2addcf18a5f1e4152e73",
+      "name": "waterruupto",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/Dwfd5SGqXbdpAwanG/recursive-self-accumulation",
+      "discovered_on": "2026-12-15",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/asimov_co"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Recursive Self-Accumulation"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:08e1ff57f29996e6857b",
+      "external_id": "08e1ff57f29996e6857b",
+      "name": "Jackson Eippert",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/RyRgXfJyyfaDWnhgd/the-algolanche",
+      "discovered_on": "2026-12-15",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/polynoamial"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "The Algolanche"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:4efb8c8d512ba8dabc26",
+      "external_id": "4efb8c8d512ba8dabc26",
+      "name": "omegastick",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:a8fdd3d9ab4ad4c28b35",
+      "external_id": "a8fdd3d9ab4ad4c28b35",
+      "name": "Yelarys Yertaiuly",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/28KDewZZAF6eZbkRL/stress-testing-activation-based-interventions-against-reward",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Stress-testing activation-based interventions against reward hacking in RL"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:a9a6a52b6460c1462098",
+      "external_id": "a9a6a52b6460c1462098",
+      "name": "Samuel Oates",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/DhoNHicdaeGzdxXjh/how-we-learned-to-control-trains",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "How we learned to control trains"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7395bb41f508fd6e86a0",
+      "external_id": "7395bb41f508fd6e86a0",
+      "name": "Sam Wallace",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/TmC9Nkzg9XNnomfag/consider-regency",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Consider Regency"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:a2bb9febb2210b3b8ffc",
+      "external_id": "a2bb9febb2210b3b8ffc",
+      "name": "Nirupama Rao",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/india/india-after-america-rao",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "India After America"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:1a3e4493346d2f6080e6",
+      "external_id": "1a3e4493346d2f6080e6",
+      "name": "Maha Yahya",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The End of Lebanon"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:37f9f1418a9a39fc7d67",
+      "external_id": "37f9f1418a9a39fc7d67",
+      "name": "Kimberly Clausing",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "After Populist Economics"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:4fa1b28f09959d07df19",
+      "external_id": "4fa1b28f09959d07df19",
+      "name": "Kevin Rudd",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "China’s New World Order"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7ab618bb1048f6e40094",
+      "external_id": "7ab618bb1048f6e40094",
+      "name": "Brad Setser",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
+      "discovered_on": "2026-12-15",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "The World Is Re-Risking"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCtgFUCbgfKDPXIX1b8VWo-w",
       "external_id": "UCtgFUCbgfKDPXIX1b8VWo-w",
