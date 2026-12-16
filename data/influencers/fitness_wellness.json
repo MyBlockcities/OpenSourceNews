@@ -2,19 +2,445 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-15T10:29:35Z",
-  "new_this_run": 14,
-  "total_influencers": 2184,
+  "updated_at": "2026-12-16T10:25:10Z",
+  "new_this_run": 13,
+  "total_influencers": 2197,
   "run_summary": {
-    "run_started_at": "2026-12-15T10:29:17Z",
-    "candidate_count": 43,
-    "existing_count": 2170,
-    "selected_new_count": 14,
+    "run_started_at": "2026-12-16T10:24:49Z",
+    "candidate_count": 42,
+    "existing_count": 2184,
+    "selected_new_count": 13,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC-am4LI5QDFOYWkYAEVZREg",
+      "external_id": "UC-am4LI5QDFOYWkYAEVZREg",
+      "name": "Alifa Ed-tech",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC-am4LI5QDFOYWkYAEVZREg",
+      "discovered_on": "2026-12-16",
+      "score": 67.4,
+      "metrics": {
+        "subscribers": 25100,
+        "total_views": 31495786,
+        "video_count": 3789,
+        "avg_views_per_video": 8312.43,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "VM5FHEfPCqw",
+            "title": "Building a Stronger Future | Inspiring Young Athlete&#39;s Fitness Training",
+            "description": "Looking for a K-12 school education in China for your child? Visit https://alifaedtech.com/schools Alifa Education Services helps ...",
+            "published_at": "2026-12-16T09:33:48Z",
+            "url": "https://www.youtube.com/watch?v=VM5FHEfPCqw"
+          }
+        ],
+        "channel_description": "Welcome to our YouTube channel! 🎥✨ We are excited to explore the transformative role of AI in education and share innovative educational practices with you. Our content will also focus into key areas, including STEM/STEAM education, exciting exchange program activities, and enriching extracurricular programs (ECA/CCA) offered by our partner schools in China.\n\nOur mission is to provide valuable insights and resources to parents, guardians, educators, and education policymakers interested in the Chinese approach to K-12 education. Through engaging videos and influential voices, we aim to showcase best practices, highlight diverse opinions, and foster an open community dedicated to knowledge sharing and growth.\n\nJoin us on this exciting journey of exploration and discovery! Don't forget to subscribe and turn on notifications to stay updated with the latest trends and initiatives in international education for K12. Your support is essential in helping our channel grow! 📚🌟\n\n",
+        "latest_video_at": "2026-12-16T09:33:48Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCgqST-1FKNf-uZuLNwS4pw",
+      "external_id": "UCCgqST-1FKNf-uZuLNwS4pw",
+      "name": "Wellness Curated",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCCgqST-1FKNf-uZuLNwS4pw",
+      "discovered_on": "2026-12-16",
+      "score": 66.13,
+      "metrics": {
+        "subscribers": 53800,
+        "total_views": 929963,
+        "video_count": 584,
+        "avg_views_per_video": 1592.4,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "G6EAsEhxtz8",
+            "title": "The Hidden Risks of Peptides | What You Need To Know",
+            "description": "Are peptides safe for your longevity goals? Dr Natalie Hammer provides a clear look at how these compounds influence your ...",
+            "published_at": "2026-12-16T01:30:27Z",
+            "url": "https://www.youtube.com/watch?v=G6EAsEhxtz8"
+          }
+        ],
+        "channel_description": "Anshu Bahanda's diverse background uniquely positions her to approach wellness from an integrative lens. Inspired by her personal journey navigating a loved one’s illness, Anshu seeks to enlighten listeners about the power of complementary therapies. Dive into enlightening discussions, where tradition meets innovation, and discover the profound impact of holistic wellness.\n\nDisclaimer: The information provided is for educational purposes only and is not intended to be a substitute for professional medical advice, diagnosis or treatment.\n",
+        "latest_video_at": "2026-12-16T01:30:27Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCImFP8wSvoYgXlrFnijssrQ",
+      "external_id": "UCImFP8wSvoYgXlrFnijssrQ",
+      "name": "Vero Scotti",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCImFP8wSvoYgXlrFnijssrQ",
+      "discovered_on": "2026-12-16",
+      "score": 58.86,
+      "metrics": {
+        "subscribers": 3920,
+        "total_views": 326265,
+        "video_count": 149,
+        "avg_views_per_video": 2189.7,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "YQ5sr0XbrhY",
+            "title": "Reto Metabólico en Club Mi Tribu: 9 Ejercicios 🔥",
+            "description": "Reto metabólico en Club Mi Tribu 9 ejercicios, 2 vueltas y mucha intensidad en este entrenamiento SIN PARAR. Devil press ...",
+            "published_at": "2026-12-16T08:00:38Z",
+            "url": "https://www.youtube.com/watch?v=YQ5sr0XbrhY"
+          }
+        ],
+        "channel_description": "Bienvenida a la comunidad de Vero Scotti ✨\n\nAquí entrenamos fuerza, confianza y energía.\nProgramas para mujeres +35 que quieren sentirse fuertes, ágiles y bien con su cuerpo sin obsesiones ni rutinas imposibles.\n\nEncontrarás:\n🩷 Entrenamientos de fuerza y HIIT\n🩷 Rutinas desde casa y en estudio\n🩷 Motivación real y hábitos sostenibles\n🩷 Comunidad femenina y acompañamiento\n\n📍Madrid & Online\n\nEntrena conmigo ↓\n",
+        "latest_video_at": "2026-12-16T08:00:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCl03PpRWoRjkiK5VT4uDKgA",
+      "external_id": "UCl03PpRWoRjkiK5VT4uDKgA",
+      "name": "Calamocha TV",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCl03PpRWoRjkiK5VT4uDKgA",
+      "discovered_on": "2026-12-16",
+      "score": 57.82,
+      "metrics": {
+        "subscribers": 9310,
+        "total_views": 6496461,
+        "video_count": 16080,
+        "avg_views_per_video": 404.01,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "ZeDF_fB0F9Y",
+            "title": "David Pellicer y Clara del Castillo suben al pódium mundial del Funtional Fitness",
+            "description": "Los deportistas del CD Crossfit Jiloca consiguieron un 2º y un 3er puesto en sus respectiva categorías. Además, otros seis atletas ...",
+            "published_at": "2026-12-15T19:13:21Z",
+            "url": "https://www.youtube.com/watch?v=ZeDF_fB0F9Y"
+          }
+        ],
+        "channel_description": "Bienvenidos al Canal de Youtube de CalamochaTV, aquí podréis ver la mayoría de nuestros programas y vídeos de la Comarca del Jiloca",
+        "latest_video_at": "2026-12-15T19:13:21Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:3f7020e40570b0310c86",
+      "external_id": "3f7020e40570b0310c86",
+      "name": "tbs",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/f8q2pqHftnJ9FHYdn/grace-as-an-alignment-target",
+      "discovered_on": "2026-12-16",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/tszzl"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Grace as an alignment target"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:9729cba332ad0af95fef",
+      "external_id": "9729cba332ad0af95fef",
+      "name": "moral_mazes",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/mGYEwmcBWAbujs6qC/absolutely-spectacular-design",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Absolutely Spectacular Design"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:3ee6bf0f0b2c204d712a",
+      "external_id": "3ee6bf0f0b2c204d712a",
+      "name": "keivnc",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/d2bdDhipbFum5Guev/when-chinese-breaks-hhh-alignment",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "When Chinese breaks HHH alignment"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:ba2a987491904a3ad21b",
+      "external_id": "ba2a987491904a3ad21b",
+      "name": "cqb",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/vmKPBRZBRoPpG64Ab/the-fundamentals-are-best-described-by-mathematics-rather",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "the fundamentals are best described by mathematics rather than words"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:04936a3494880a67d8ae",
+      "external_id": "04936a3494880a67d8ae",
+      "name": "Will Beddow",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/gaBXooDbw7PHPPhup/extreme-power-concentration-is-beginning",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Extreme Power Concentration is Beginning"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:176f6462e541b1f5b5c4",
+      "external_id": "176f6462e541b1f5b5c4",
+      "name": "Tharin",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/6kK28bEAgnmsiJHE2/by-system-or-spirit",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "By System or Spirit"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:f249b928505735f3d421",
+      "external_id": "f249b928505735f3d421",
+      "name": "Omer Kamal Ali EBEAD",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/fviCaBMvMsz88cJtN/a-generative-model-of-contextual-integrity-and-identity-1",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "A Generative Model of Contextual Integrity And Identity Theft"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:c08265a4f562790b911f",
+      "external_id": "c08265a4f562790b911f",
+      "name": "Craig Mundie, Andrew Burt",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "Only AI Can Govern AI"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:9c29d623a70b5f60207f",
+      "external_id": "9c29d623a70b5f60207f",
+      "name": "Aliaksei Kaliutau",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/qYKLRLbwygF8vCu2r/lean-is-the-true-winner-in-the-millennium-prize-saga",
+      "discovered_on": "2026-12-16",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Lean is the True Winner in the Millennium Prize Saga"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UC7g8vIvMbQEPl7g2LYciRmg",
       "external_id": "UC7g8vIvMbQEPl7g2LYciRmg",
