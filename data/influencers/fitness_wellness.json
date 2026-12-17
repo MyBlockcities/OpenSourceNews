@@ -2,19 +2,690 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-16T10:25:10Z",
-  "new_this_run": 13,
-  "total_influencers": 2197,
+  "updated_at": "2026-12-17T10:25:32Z",
+  "new_this_run": 18,
+  "total_influencers": 2215,
   "run_summary": {
-    "run_started_at": "2026-12-16T10:24:49Z",
-    "candidate_count": 42,
-    "existing_count": 2184,
-    "selected_new_count": 13,
+    "run_started_at": "2026-12-17T10:25:14Z",
+    "candidate_count": 45,
+    "existing_count": 2197,
+    "selected_new_count": 18,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC0BEe_rA6j7ifuMtbr84x1w",
+      "external_id": "UC0BEe_rA6j7ifuMtbr84x1w",
+      "name": "FredClips",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UC0BEe_rA6j7ifuMtbr84x1w",
+      "discovered_on": "2026-12-17",
+      "score": 76.45,
+      "metrics": {
+        "subscribers": 83400,
+        "total_views": 255949351,
+        "video_count": 573,
+        "avg_views_per_video": 446682.99,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "YkOpnf8Vaw8",
+            "title": "JORLAN VIEIRA REVELA COMO UMA SIMPLES IDA AO SUPERMERCADO MUDOU SUA MANEIRA DE ENXERGAR A MUSCULAÇÃO",
+            "description": "Uma simples ida ao supermercado fez Jorlan Vieira repensar completamente seus objetivos na musculação. O experiente ...",
+            "published_at": "2026-12-17T01:25:44Z",
+            "url": "https://www.youtube.com/watch?v=YkOpnf8Vaw8"
+          }
+        ],
+        "channel_description": "Fred Clips é o canal que traz os melhores momentos e entrevistas mais incríveis da internet.\nInscreva-se agora e ative todas as notificações para não perder nenhum corte!\n",
+        "latest_video_at": "2026-12-17T01:25:44Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCER5m9x5SBQ54DP7dk6mZQw",
+      "external_id": "UCER5m9x5SBQ54DP7dk6mZQw",
+      "name": "Cinimex",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCER5m9x5SBQ54DP7dk6mZQw",
+      "discovered_on": "2026-12-17",
+      "score": 66.8,
+      "metrics": {
+        "subscribers": 13800,
+        "total_views": 2550872,
+        "video_count": 175,
+        "avg_views_per_video": 14576.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "biohacking routine"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "biohacking routine",
+            "video_id": "MiOw4AkLjKk",
+            "title": "Jake Paul&#39;s Daily Fighter Supplement Stack 💊 | Jake Paul On YouTube",
+            "description": "Jake Paul breaks down the exact morning supplement stack he takes during fight camp to boost natural testosterone, energy, and ...",
+            "published_at": "2026-12-16T21:33:28Z",
+            "url": "https://www.youtube.com/watch?v=MiOw4AkLjKk"
+          }
+        ],
+        "channel_description": "Love movies? So do we! Here at In Recap, we break down and analyze the most thrilling, mind-blowing, and thought-provoking films. From dystopian thrillers to hidden gems, we dive deep into the stories, themes, and secrets behind your favorite movies. Subscribe now and never miss a recap.",
+        "latest_video_at": "2026-12-16T21:33:28Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCShFEhaz_k_cuMKmdlG-oCQ",
+      "external_id": "UCShFEhaz_k_cuMKmdlG-oCQ",
+      "name": "Nicole Weider",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCShFEhaz_k_cuMKmdlG-oCQ",
+      "discovered_on": "2026-12-17",
+      "score": 66.18,
+      "metrics": {
+        "subscribers": 26700,
+        "total_views": 334607,
+        "video_count": 77,
+        "avg_views_per_video": 4345.55,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "cxkyTG0avrQ",
+            "title": "The Dangers of Injectable Peptides",
+            "description": "Are injectable peptides as safe as the wellness industry makes them seem? They are everywhere online now with influencers and ...",
+            "published_at": "2026-12-16T17:00:18Z",
+            "url": "https://www.youtube.com/watch?v=cxkyTG0avrQ"
+          }
+        ],
+        "channel_description": "Welcome to Pretty Real 💖\n\n\nI’m Nicole Weider. I actually started this YouTube channel back in 2011 when I was 25, but life took me in a different direction. I got married, became a mom of 3, and spent the next chapter of my life raising my family. Then life threw me a wake-up call I never saw coming- I fought cancer and survived it.\n\nNow I’m back at 40 with a completely different perspective on life- and a lot more to talk about. Pretty Real is where beauty meets real life. I share honest conversations about beauty, aging, faith, motherhood, reinvention, confidence, and the experiences that change us. \n\nFrom the beauty products and treatments I actually use to the deeper conversations about faith, getting older, starting over, motherhood, and making the most of this life- I’m sharing it all.\n\nIf there’s one thing I’ve learned, it’s that life is too precious not to make it beautiful. ✨\n\nNew episodes every week. Subscribe and come along with me. ",
+        "latest_video_at": "2026-12-16T17:00:18Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCm9-LFirMd8L-vb-sxZQ2CQ",
+      "external_id": "UCm9-LFirMd8L-vb-sxZQ2CQ",
+      "name": "Learn By Doing Podcast ",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCm9-LFirMd8L-vb-sxZQ2CQ",
+      "discovered_on": "2026-12-17",
+      "score": 62.21,
+      "metrics": {
+        "subscribers": 3450,
+        "total_views": 380529,
+        "video_count": 31,
+        "avg_views_per_video": 12275.13,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "8AnNyWOyFt0",
+            "title": "How Quick Commerce Are Fuelling India&#39;s Colon Cancer Risk by 95%",
+            "description": "Can you really reverse ageing? Are expensive supplements, biohacking routines and anti-ageing treatments helping us live ...",
+            "published_at": "2026-12-16T13:05:38Z",
+            "url": "https://www.youtube.com/watch?v=8AnNyWOyFt0"
+          }
+        ],
+        "channel_description": "Masters’ Union University brings the world’s best operators to campus: former CEOs, VP-level leaders, founders, professors, and bestselling authors.\n\nThey talk to our students about business, sales, marketing, finance, strategy, and AI. This channel brings those conversations to everyone else.\n\nIf you want to learn how real companies are built, sold, and scaled—from the people who have actually done it—subscribe to the channel.\n",
+        "latest_video_at": "2026-12-16T13:05:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCDnLeVlYMm7ILFWRnXIE8Vw",
+      "external_id": "UCDnLeVlYMm7ILFWRnXIE8Vw",
+      "name": "HIDRON ",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCDnLeVlYMm7ILFWRnXIE8Vw",
+      "discovered_on": "2026-12-17",
+      "score": 60.99,
+      "metrics": {
+        "subscribers": 2000,
+        "total_views": 2385298,
+        "video_count": 159,
+        "avg_views_per_video": 15001.87,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "6wWlhWkc9KY",
+            "title": "Hai mai provato il Functional Training? | Hidron",
+            "description": "Se in sala pesi fai la stessa scheda da mesi, al Functional Training gli esercizi cambiano ogni volta Sono 45 minuti di ...",
+            "published_at": "2026-12-17T09:03:17Z",
+            "url": "https://www.youtube.com/watch?v=6wWlhWkc9KY"
+          }
+        ],
+        "channel_description": "Benvenuto nel canale ufficiale di Hidron 🧡\n\nHidron è un mondo di Sport, Salute e Divertimento.\n\nDa oltre 15 anni lavoriamo per promuovere uno stile di vita sano, attivo e orientato al benessere, offrendo un’esperienza completa che integra fitness, nuoto, attività acquatiche, agonismo, wellness e intrattenimento.\n\nSituato a Campi Bisenzio, alle porte di Firenze, Hidron è oggi uno dei centri sportivi più innovativi e completi del territorio, un luogo dove persone di ogni età possono allenarsi, migliorare il proprio benessere e vivere lo sport in tutte le sue forme.\n\nSu questo canale troverai:\n🏋️ Allenamenti e attività fitness\n🏊 Nuoto e agonismo\n🏖️ Piscine e parco esterno\n💙 Progetti dedicati a salute e prevenzione\n🎉 Eventi, iniziative e vita del mondo Hidron\n\nLa nostra missione è semplice: aiutare le persone a stare meglio attraverso il movimento, creando esperienze che uniscono sport, salute e divertimento.\n\nIscriviti al canale e scopri tutto il mondo Hidron.\n",
+        "latest_video_at": "2026-12-17T09:03:17Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCFOWjzHYc_JCwdCz16uLjaA",
+      "external_id": "UCFOWjzHYc_JCwdCz16uLjaA",
+      "name": "What is Sandra Doing?",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCFOWjzHYc_JCwdCz16uLjaA",
+      "discovered_on": "2026-12-17",
+      "score": 58.71,
+      "metrics": {
+        "subscribers": 3770,
+        "total_views": 1866636,
+        "video_count": 862,
+        "avg_views_per_video": 2165.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "NE2rmjsglfU",
+            "title": "I’m Trying ARA-290 for CRPS &amp; Nerve Pain | A Doctor Explains Peptides",
+            "description": "Would you try an investigational peptide to help manage your chronic pain? Well, I am! In this episode, I sit down with Dr. Sara ...",
+            "published_at": "2026-12-16T16:26:15Z",
+            "url": "https://www.youtube.com/watch?v=NE2rmjsglfU"
+          }
+        ],
+        "channel_description": "Welcome to What Is Sandra Doing? Real life, chronic pain, wellness, motherhood, honest conersations, food, humor and whatever I happen to get myself into next!\n\nI live with Complex Regional Pain Syndrome (CRPS) and fibromyalgia and I share the real side of it, flare-ups, good days, bad days and what has helped me along the way. But CRPS is only part of my life, not my entire life. You’ll also find everyday adventures, reviews, food, things I’m trying, hacks, tips, educational videos and tutorials and plenty of randomness.\n\nSubscribe and come hang out with me!\n\nBusiness: WhatisSandraDoing@gmail.com\n\nMail: Light Therapy Resource\n2245-B Ventura Blvd., Camarillo, CA 93010\n\n👉 linktr.ee/WhatisSandraDoing\n👉 LightTherapyResource.com\n👉 ScrambleMyPain.com\n\nSome links are affiliate links and I may earn a commission from qualifying purchases. 0728",
+        "latest_video_at": "2026-12-16T16:26:15Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCE64hxwmDxcC1egZYUVHzg",
+      "external_id": "UCCE64hxwmDxcC1egZYUVHzg",
+      "name": "Sheeplin",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCCE64hxwmDxcC1egZYUVHzg",
+      "discovered_on": "2026-12-17",
+      "score": 58.18,
+      "metrics": {
+        "subscribers": 3360,
+        "total_views": 998221,
+        "video_count": 502,
+        "avg_views_per_video": 1988.49,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "0SEjJZCnJcI",
+            "title": "James functional fitness girlfriend 🌈🌈",
+            "description": "",
+            "published_at": "2026-12-17T03:42:33Z",
+            "url": "https://www.youtube.com/watch?v=0SEjJZCnJcI"
+          }
+        ],
+        "channel_description": "Just a composer that composes for fun.\n\nRemember if it says arrangement, version, theme or cover on the video. Those are not my original compositions. \n",
+        "latest_video_at": "2026-12-17T03:42:33Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCHS6XTtS2JHiC_NZ4t88yQ",
+      "external_id": "UCCHS6XTtS2JHiC_NZ4t88yQ",
+      "name": "MTNTOUGH Podcast",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCCHS6XTtS2JHiC_NZ4t88yQ",
+      "discovered_on": "2026-12-17",
+      "score": 55.98,
+      "metrics": {
+        "subscribers": 3190,
+        "total_views": 277526,
+        "video_count": 357,
+        "avg_views_per_video": 777.38,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "JTKdZlrn5Qk",
+            "title": "Building a stronger version of you #transformation #fitness #discipline",
+            "description": "Join Dustin Diefenderfer, Founder of MTNTOUGH Fitness Lab and creator of the MTNTOUGH+ Fitness App in the top podcast for ...",
+            "published_at": "2026-12-16T21:13:59Z",
+            "url": "https://www.youtube.com/watch?v=JTKdZlrn5Qk"
+          }
+        ],
+        "channel_description": "Join Dustin Diefenderfer, Founder of MTNTOUGH Fitness Lab and creator of the MTNTOUGH+ Fitness App. Here we explore the intersection of physical fitness and mental toughness. Whether you're a seasoned backcountry hunter, an outdoorsman, or simply someone who wants to level up your mindset, the MTNTOUGH Podcast is your go-to source for inspiration, expert insights, campfire tales, entrepreneurship, and stories of perseverance and triumph. \n\n🐏 Get Your First Month of MTNTOUGH+ Free Use Code \"MTNPOD\" @ https://mtntough.com/\n\nWhat is MTNTOUGH Fitness?\nMTNTOUGH+ is the #1 Fitness App Trusted By The Dedicated. Premier functional fitness programming is conveniently packaged for hunters, first responders, military, and mountain athletes. Train at home, at the gym, or on the go\n\nMTNTOUGH+ subscribers get ad-free access to this podcast on the MTNTOUGH+ App. Watch for free with ads on YouTube, Apple, and Spotify. ",
+        "latest_video_at": "2026-12-16T21:13:59Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCO63BHtAJZqzFy007_3OFQw",
+      "external_id": "UCO63BHtAJZqzFy007_3OFQw",
+      "name": "Hyrox & Crossfit Motivation",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCO63BHtAJZqzFy007_3OFQw",
+      "discovered_on": "2026-12-17",
+      "score": 55.59,
+      "metrics": {
+        "subscribers": 2040,
+        "total_views": 1557387,
+        "video_count": 1284,
+        "avg_views_per_video": 1212.92,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "v2EejFuDRrw",
+            "title": "Crossfit Hyrox Workout Mix | 3+ Hours Functional Fitness Mix",
+            "description": "Step onto the competition floor with the Crossfit Hyrox Workout Mix, engineered for high-intensity race day grit. Enjoy this full 3+ ...",
+            "published_at": "2026-12-17T04:00:25Z",
+            "url": "https://www.youtube.com/watch?v=v2EejFuDRrw"
+          }
+        ],
+        "channel_description": "Race-day CrossFit and Hyrox mixes. Competitive WODs, heat times, sleds, wall balls, and athletes going all out, cut to hard workout music.\n\nThis channel is for people training for a race, a Games-style workout, or a Hyrox Sunday. Full mixes for long sessions, plus Shorts when you need a quick hit before the clock starts.\n",
+        "latest_video_at": "2026-12-17T04:00:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCMFww8V7ENwAp_nFwUwlaZg",
+      "external_id": "UCMFww8V7ENwAp_nFwUwlaZg",
+      "name": "Dialed In Health",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCMFww8V7ENwAp_nFwUwlaZg",
+      "discovered_on": "2026-12-17",
+      "score": 54.78,
+      "metrics": {
+        "subscribers": 2070,
+        "total_views": 267288,
+        "video_count": 327,
+        "avg_views_per_video": 817.39,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "wellness peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "wellness peptides",
+            "video_id": "9kQVzXv_z7w",
+            "title": "Peptides Explained: What&#39;s Safe, What&#39;s Hype",
+            "description": "Peptides explained by a PA who prescribes them: what is safe, what is hype, and what to ask before you start. Free Peptides ...",
+            "published_at": "2026-12-16T15:01:13Z",
+            "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w"
+          }
+        ],
+        "channel_description": "This show exists to close the gap between people taking health into their own hands and the practitioners trained to help.\n\nDialed In Health is the health podcast where licensed practitioners answer the questions people are actually searching. Hormone replacement therapy, peptides, longevity, GLP-1s, functional medicine, end of life care, water quality, men's health, audiology, chiropractic, skin treatments, supplements, and more.\n\nHosted by Melissa Goodwin. Chemist. 15+ years leading innovation in health and wellness. 140+ launches. 10K+ ideas analyzed. Bush Foundation Fellow.\n\nProduced by Vitality Growth Labs. \n🩺 Providers apply: dialedin.health\n📬 Topics: melissa@vitalitygrowthlabs.com\n🔔 Subscribe so you never miss an episode.\n\nFor informational purposes only. Not a substitute for medical advice. Consult your healthcare provider. Guest opinions are their own.\n",
+        "latest_video_at": "2026-12-16T15:01:13Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCJzRjjsOpAO1py8JS6_YOzw",
+      "external_id": "UCJzRjjsOpAO1py8JS6_YOzw",
+      "name": "Ganas gym equipment",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCJzRjjsOpAO1py8JS6_YOzw",
+      "discovered_on": "2026-12-17",
+      "score": 54.76,
+      "metrics": {
+        "subscribers": 2180,
+        "total_views": 499512,
+        "video_count": 664,
+        "avg_views_per_video": 752.28,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "cD-UR_OgBfg",
+            "title": "Functional Training Rigs for Commercial Gyms | GANAS Custom Gym Equipment",
+            "description": "WhatsApp:+86 136 4252 0076 Take your functional training space to the next level with GANAS! Explore our functional training rig ...",
+            "published_at": "2026-12-17T02:08:00Z",
+            "url": "https://www.youtube.com/watch?v=cD-UR_OgBfg"
+          }
+        ],
+        "channel_description": "We are professional gym equipment manufacturer,the top 10 gym equipment manufacturer in China with 21 years experience.We specialized in producing full gym equipments since 2004,including treadmill,strength machines and exercise bikes,everything for a gym.\nAnd cooperated many government gym projects,professional gym clubs,hotel gyms in the world.\n",
+        "latest_video_at": "2026-12-17T02:08:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:725b537c5ed8a2c02487",
+      "external_id": "725b537c5ed8a2c02487",
+      "name": "less_throng",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/c9qEH3SRHdhjaJSno/how-it-feels-to-be-alive-in-the-singularity",
+      "discovered_on": "2026-12-17",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/growing_daniel"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "how it feels to be alive in the singularity"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:4db1fa74ad7c5977c0a6",
+      "external_id": "4db1fa74ad7c5977c0a6",
+      "name": "surya v",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/9MexcctBhkBcjHzBw/jf-lens-4",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "JF Lens"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:8d5170edbf36415cf45d",
+      "external_id": "8d5170edbf36415cf45d",
+      "name": "marrison",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/NgaoGX8sBDegLYiCE/china-could-become-a-reluctant-exporter-of-authoritarianism",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "China Could Become A Reluctant Exporter of Authoritarianism"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:aee4d547a1ff4d6b3b06",
+      "external_id": "aee4d547a1ff4d6b3b06",
+      "name": "Mulugeta Gebrehiwot Berhe, Alex de Waal",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.foreignaffairs.com/ethiopia/even-bigger-war-horn-africa",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "foreignaffairs.com",
+        "feed_urls": [
+          "https://www.foreignaffairs.com/rss.xml"
+        ],
+        "sample_titles": [
+          "An Even Bigger War in the Horn of Africa"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7f52bc8a4343dfa2568d",
+      "external_id": "7f52bc8a4343dfa2568d",
+      "name": "Maxwell Peterson",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/6M6s6A4GbaNwCvwpA/add-variance-when-you-re-losing",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Add variance when you’re losing"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:c43047807e7f8e70599c",
+      "external_id": "c43047807e7f8e70599c",
+      "name": "Kenneth Oldman",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/LpbQsSKX2Pot9FbZ8/claude-s-new-constitution-doesn-t-make-a-lot-of-sense",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Claude's New Constitution Doesn't Make a Lot of Sense"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:c6bc437cd3f18fcb52cb",
+      "external_id": "c6bc437cd3f18fcb52cb",
+      "name": "Jason R Brown",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/R2mWrAjrAgiQGDndy/ai-safety-research-futarchy-a-brief-follow-up",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "AI Safety Research Futarchy: A Brief Follow-Up"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UC-am4LI5QDFOYWkYAEVZREg",
       "external_id": "UC-am4LI5QDFOYWkYAEVZREg",

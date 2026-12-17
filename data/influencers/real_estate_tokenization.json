@@ -2,19 +2,146 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-16T10:24:55Z",
+  "updated_at": "2026-12-17T10:25:19Z",
   "new_this_run": 4,
-  "total_influencers": 511,
+  "total_influencers": 515,
   "run_summary": {
-    "run_started_at": "2026-12-16T10:24:49Z",
-    "candidate_count": 38,
-    "existing_count": 507,
+    "run_started_at": "2026-12-17T10:25:14Z",
+    "candidate_count": 39,
+    "existing_count": 511,
     "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCRw1y2JAiHN3mcjjCtrBBng",
+      "external_id": "UCRw1y2JAiHN3mcjjCtrBBng",
+      "name": "Canal Bardo",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UCRw1y2JAiHN3mcjjCtrBBng",
+      "discovered_on": "2026-12-17",
+      "score": 58.45,
+      "metrics": {
+        "subscribers": 11500,
+        "total_views": 1180029,
+        "video_count": 1851,
+        "avg_views_per_video": 637.51,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "real estate tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "real estate tokenization",
+            "video_id": "mDNS4-tmJ7o",
+            "title": "¿CÓMO LA INTELIGENCIA ARTIFICIAL Y EL BLOCKCHAIN ESTÁN TRANSFORMANDO EL REAL ESTATE?",
+            "description": "La tecnología está cambiando la forma de hacer negocios, y el mercado inmobiliario no es la excepción. En este vivo de Bardo ...",
+            "published_at": "2026-12-16T09:52:54Z",
+            "url": "https://www.youtube.com/watch?v=mDNS4-tmJ7o"
+          }
+        ],
+        "channel_description": "💣BARDO EN VIVO💣 De Mendoza para el mundo. Hacer cosas en Argentina, en el rubro que sea... Es un Bardo !!\nVivir en Argentina es un Bardo. Por eso hicimos un canal donde cada Bardo tenga su lugar en el streaming. Se vienen cositas lindas para este 2026, sumate a nuestro bardo.\n \n",
+        "latest_video_at": "2026-12-16T09:52:54Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:48f89d2d97a157bc63fa",
+      "external_id": "48f89d2d97a157bc63fa",
+      "name": "Martin Gaspar",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:2f6e511ca50c39f16a16",
+      "external_id": "2f6e511ca50c39f16a16",
+      "name": "Jay Yarow",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "For the first time in three years, bitcoin is falling harder than other coins"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:785522e84e187b243d0b",
+      "external_id": "785522e84e187b243d0b",
+      "name": "Brian Cubellis",
+      "platform": "rss_author",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "discovered_on": "2026-12-17",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "coindesk.com",
+        "feed_urls": [
+          "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+        ],
+        "sample_titles": [
+          "Bitcoin's obituaries are back, and that's a good thing"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCBzf74fqsI0nyiz4MRKn_qA",
       "external_id": "UCBzf74fqsI0nyiz4MRKn_qA",
