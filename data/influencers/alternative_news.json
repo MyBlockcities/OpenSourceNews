@@ -2,19 +2,502 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-17T10:25:21Z",
-  "new_this_run": 6,
-  "total_influencers": 1503,
+  "updated_at": "2026-12-18T10:25:01Z",
+  "new_this_run": 11,
+  "total_influencers": 1514,
   "run_summary": {
-    "run_started_at": "2026-12-17T10:25:14Z",
-    "candidate_count": 23,
-    "existing_count": 1497,
-    "selected_new_count": 6,
+    "run_started_at": "2026-12-18T10:24:53Z",
+    "candidate_count": 18,
+    "existing_count": 1503,
+    "selected_new_count": 11,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCqGPQFQuW6bOBITDARaJDiw",
+      "external_id": "UCqGPQFQuW6bOBITDARaJDiw",
+      "name": "Lead India Publishers Association - LIPA",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCqGPQFQuW6bOBITDARaJDiw",
+      "discovered_on": "2026-12-18",
+      "score": 71.49,
+      "metrics": {
+        "subscribers": 98000,
+        "total_views": 8929219,
+        "video_count": 1097,
+        "avg_views_per_video": 8139.67,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "zPW73bP9fmc",
+            "title": "Independent journalist vs content creator?",
+            "description": "What is the legal distinction between an Independent Journalist and a Content Creator?** Are independent journalists and ...",
+            "published_at": "2026-12-17T13:00:32Z",
+            "url": "https://www.youtube.com/watch?v=zPW73bP9fmc"
+          }
+        ],
+        "channel_description": "We believe till regional media is struggling and not getting its due respect it will exhaust its energy and will be helpless to raise the public voice.\n\nThat’s why ‘Lead India Publishers Association’ (LIPA) has been instituted to bring them together over a single platform. It’s a non-government organization with the vision of uniting regional media publishers on one platform.\n\n'Lead India Publishers Association' (LIPA) is a visionary effort of “Lead India Group”. Lead India Group was researching on this subject for the long time. After complete study and research, Mr. Subhash Singh, chairman and editor in chief of Lead India Group discussed this matter with honorable Dr. APJ Kalam. After long discussion LIPA came to an existence to do this task. Dr. Kalam suggested the name Lead India Publishers Association and sworn Lead India Team to work on decided vision and mission for this the welfare of Regional media.",
+        "latest_video_at": "2026-12-17T13:00:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCDKRUXbNwEEu9t9zx6EbwHA",
+      "external_id": "UCDKRUXbNwEEu9t9zx6EbwHA",
+      "name": "TopPopularShow",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCDKRUXbNwEEu9t9zx6EbwHA",
+      "discovered_on": "2026-12-18",
+      "score": 65.42,
+      "metrics": {
+        "subscribers": 2350,
+        "total_views": 7376271,
+        "video_count": 80,
+        "avg_views_per_video": 92203.39,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "kDgnYGOTVuY",
+            "title": "Did the Real Good Morning, Vietnam DJ Defy the Censors?",
+            "description": "Robin Williams played Adrian Cronauer in *Good Morning, Vietnam* (1987). The real Cronauer did work on Armed Forces Radio ...",
+            "published_at": "2026-12-17T15:17:05Z",
+            "url": "https://www.youtube.com/watch?v=kDgnYGOTVuY"
+          }
+        ],
+        "channel_description": "Famous people tell their best stories in talk shows and interviews, and we turn each one into a complete story \n\nRemember the movies and TV shows you grew up with?\n\nOn Top Popular Show, the stars you remember share the stories they still laugh about and the moments they’ll never forget\n\nFrom mishaps on classic movie sets to memories of wartime service, each story is told by someone who was there\n\nWe bring these interviews to life in one-minute Shorts with archival photos and a little history along the way\n\nSubscribe for a laugh, a surprise, and a trip down memory lane\n\nA new story every day! 🎧🏅🎥\n\n",
+        "latest_video_at": "2026-12-17T15:17:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCKB2d15DhTku7ik1_Of-Hvg",
+      "external_id": "UCKB2d15DhTku7ik1_Of-Hvg",
+      "name": "The Piaz",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCKB2d15DhTku7ik1_Of-Hvg",
+      "discovered_on": "2026-12-18",
+      "score": 65.02,
+      "metrics": {
+        "subscribers": 2600,
+        "total_views": 2444414,
+        "video_count": 1464,
+        "avg_views_per_video": 1669.68,
+        "matched_queries": 1,
+        "sample_videos": 2
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@thepiaznews"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "eGdpmdufyxM",
+            "title": "Meta Staff Say a Palestine Letter and Watermelon Cupcakes Were Shut Down",
+            "description": "In December 2023, Meta data scientist Saima Akhter circulated a letter to company leadership about censorship of Palestine on ...",
+            "published_at": "2026-12-17T18:50:47Z",
+            "url": "https://www.youtube.com/watch?v=eGdpmdufyxM"
+          },
+          {
+            "query": "censorship news",
+            "video_id": "kHg2_W-EMII",
+            "title": "Meta Fired the Engineer Who Found Gaza Photos Flagged as Pornography",
+            "description": "In late 2023, Meta assigned a Palestinian American engineer to find out why pro-Palestine accounts were disappearing from ...",
+            "published_at": "2026-12-17T17:47:49Z",
+            "url": "https://www.youtube.com/watch?v=kHg2_W-EMII"
+          }
+        ],
+        "channel_description": "The Piaz is an independent, reader-funded newsroom covering West Asia, U.S. foreign policy and how major outlets frame both. No advertisers, no investors, no corporate owners.\n\nOn this channel:\n- Explainers that check headlines against the documents\n- Interviews with reporters, analysts and people on the ground\n- Daily Shorts on Iran, Gaza, Lebanon, Yemen and Washington\n\nRead the full reporting: https://piaz.news\nBecome a founding member: https://piaz.news/founding\nSubscribe: https://www.youtube.com/@thepiaznews?sub_confirmation=1\nContact and tips: info@piaz.news\n",
+        "latest_video_at": "2026-12-17T18:50:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzBCNpJWFBIF4u_hEUOGuYg",
+      "external_id": "UCzBCNpJWFBIF4u_hEUOGuYg",
+      "name": "Guru Tech TV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzBCNpJWFBIF4u_hEUOGuYg",
+      "discovered_on": "2026-12-18",
+      "score": 64.23,
+      "metrics": {
+        "subscribers": 7520,
+        "total_views": 21596868,
+        "video_count": 2071,
+        "avg_views_per_video": 10428.23,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "FsZkrIms-P8",
+            "title": "King Movie Gets Ua Certificate After 22 Second Of Censor Cuts #king #sharukhkhan #bollywood",
+            "description": "King Movie Gets Ua Certificate After 22 Second Of Censor Cuts #king #sharukhkhan #bollywood Disclaimer ---- video is for ...",
+            "published_at": "2026-12-18T09:20:53Z",
+            "url": "https://www.youtube.com/watch?v=FsZkrIms-P8"
+          }
+        ],
+        "channel_description": "💛ಕನ್ನಡವೇ ನಮ್ಮಮ್ಮ ಅವಳಿಗೆ ಕೈ ಮುಗಿಯಮ್ಮ❤️ \nಸರ್ವಂ ಸಿನಿಮಾಮಯಂ...ನಿಮ್ಮ ಪ್ರೀತಿ, ಅಭಿಮಾನ ಸಹಕಾರ, ಆಶೀರ್ವಾದ, ಬೆಂಬಲ ಸದಾ ಜೊತೆಗಿರಲಿ..🙏❤️\nಹೊಸ ಚಲನಚಿತ್ರಗಳ ಮಾಹಿತಿ\nFollow me on:-\nFacebook:-Guru Tech Tv\nBusiness email:- siddayyasguru@gmail.com\n\n",
+        "latest_video_at": "2026-12-18T09:20:53Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCsxybp64wy6eqUNicwnmECw",
+      "external_id": "UCsxybp64wy6eqUNicwnmECw",
+      "name": "Brasil Sem Filtro",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCsxybp64wy6eqUNicwnmECw",
+      "discovered_on": "2026-12-18",
+      "score": 59.09,
+      "metrics": {
+        "subscribers": 8430,
+        "total_views": 4149357,
+        "video_count": 3132,
+        "avg_views_per_video": 1324.83,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "9pCNZFaxHPM",
+            "title": "Críticas à imprensa e ao cenário político brasileiro #shorts",
+            "description": "Uma análise crítica do cenário político brasileiro aborda a imprensa, o Supremo e as disputas eleitorais, defendendo o jornalismo ...",
+            "published_at": "2026-12-17T09:03:35Z",
+            "url": "https://www.youtube.com/watch?v=9pCNZFaxHPM"
+          }
+        ],
+        "channel_description": "Aqui você vê o Brasil como ele realmente é.\n\nNo Brasil Sem Filtro, reunimos os melhores cortes de jornais, jornalistas, debates e programas de TV que estão repercutindo o cenário político brasileiro. Tudo direto ao ponto, sem enrolação e sem filtro.\n\n🔥 Cortes das falas que estão dando o que falar\n📰 Momentos marcantes do jornalismo brasileiro\n🎙️ Debates políticos que movimentam o país\n⚡ Trechos polêmicos que viralizam nas redes\n\nSe você quer acompanhar o que está acontecendo na política brasileira, as declarações mais fortes, os debates mais intensos e os momentos que a TV mostrou e a internet repercutiu, esse canal é para você.\n\n📢 Aqui o Brasil fala. E você vê tudo.\n\n👍 Inscreva-se no canal\n🔔 Ative o sininho para não perder nenhum corte\n📲 Compartilhe com quem quer entender o Brasil de hoje\n\nBrasil Sem Filtro — o Brasil como você nunca viu.\n\n#política #brasil #notícias #jornalismo #debate #cortes #brasilsemfiltro\n",
+        "latest_video_at": "2026-12-17T09:03:35Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCgk3NtX1etHXlJN0IQ_ehCA",
+      "external_id": "UCgk3NtX1etHXlJN0IQ_ehCA",
+      "name": "News Fest",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCgk3NtX1etHXlJN0IQ_ehCA",
+      "discovered_on": "2026-12-18",
+      "score": 55.99,
+      "metrics": {
+        "subscribers": 5590,
+        "total_views": 896392,
+        "video_count": 2524,
+        "avg_views_per_video": 355.15,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "MBr9eVBpjiI",
+            "title": "दूसरे फिल्म फेस्टिवल में बिना सेंसरशिप दिखाई गई फिल्म भोपाल में स्क्रीनिंग क्यों रोकी गई",
+            "description": "Bhopal #FilmFestival #FilmScreening #Censorship #SaubhataThakur #भोपाल #फिल्मफेस्टिवल ...",
+            "published_at": "2026-12-17T12:30:11Z",
+            "url": "https://www.youtube.com/watch?v=MBr9eVBpjiI"
+          }
+        ],
+        "channel_description": "\"News Fest\" देश के चर्चित पत्रकार कृष्णमोहन झा के मार्गदर्शन में संचालित है हमारे इस चैनल का प्रमुख\nउद्देश्य है – **सच्ची, बेबाक और प्रभावशाली पत्रकारिता**, वो खबरें जो दबा दी जाती हैं, समाज के सामने लाना। \"News Fest\" मध्यप्रदेश और छत्तीसगढ़ के प्रत्येक जिले व विकासखंड से जुड़ी समस्याओं, जन-सरोकार और प्रशासनिक जवाबदेही से जुड़ी हर आवाज़ को सामने लाने का मंच है| मध्यप्रदेश और छत्तीसगढ़ के एक एक ग्रामपंचायत तक की समस्या को सामने लाना और समाधान का प्रयास करना ",
+        "latest_video_at": "2026-12-17T12:30:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCyOQyqXQzreqA2q5rpuAioA",
+      "external_id": "UCyOQyqXQzreqA2q5rpuAioA",
+      "name": "Talha Ahad Podcast Clips",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCyOQyqXQzreqA2q5rpuAioA",
+      "discovered_on": "2026-12-18",
+      "score": 55.96,
+      "metrics": {
+        "subscribers": 4840,
+        "total_views": 1158821,
+        "video_count": 1708,
+        "avg_views_per_video": 678.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "Tp3xGumPGw4",
+            "title": "Is Any Journalist Truly Independent?",
+            "description": "Every newsroom has someone paying the bills, and that someone shapes the story. Amber Shamsi explains why no journalism is ...",
+            "published_at": "2026-12-17T10:11:55Z",
+            "url": "https://www.youtube.com/watch?v=Tp3xGumPGw4"
+          }
+        ],
+        "channel_description": "This channel is for Talha Ahad Podcast clips. \n\nFollow the main Channel: http://youtube.com/talhaahad\n",
+        "latest_video_at": "2026-12-17T10:11:55Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCv7e-Z331NW4ph51v34EfnQ",
+      "external_id": "UCv7e-Z331NW4ph51v34EfnQ",
+      "name": "Psicólogo Leonardo Della Pasqua",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCv7e-Z331NW4ph51v34EfnQ",
+      "discovered_on": "2026-12-18",
+      "score": 55.14,
+      "metrics": {
+        "subscribers": 6440,
+        "total_views": 439893,
+        "video_count": 2244,
+        "avg_views_per_video": 196.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "pL99t6udkVY",
+            "title": "É assim que a censura trabalha no seu sonho.",
+            "description": "Siga @leonardodellapasqua Como funciona a censura do sonho segundo Freud? Ela corta, desfoca e muda o enquadramento ...",
+            "published_at": "2026-12-17T18:47:33Z",
+            "url": "https://www.youtube.com/watch?v=pL99t6udkVY"
+          }
+        ],
+        "channel_description": "Meu nome é Leonardo Della Pasqua. Este canal existe para fortalecer o consultório de psicólogas e psicanalistas com o método da interpretação dos sonhos, e guiar quem busca compreender o próprio inconsciente através da psicoterapia individual e em grupo.\n\nPara psicólogas e psicanalistas:\n• Interpretação dos sonhos na psicanálise, do clássico ao contemporâneo\n• Diagnóstico da estrutura do paciente em sessão: estruturas autística, psicótica, borderline, perversa e neurótica\n• Intervenções clínicas precisas para aumentar a adesão e reduzir abandonos no tratamento\n• Crescimento ético e agenda previsível no consultório\n\nPara quem deseja entender os próprios sonhos:\n• O sentido dos seus sonhos e pesadelos sem adivinhação ou misticismo\n• Interpretação de conflitos inconscientes para o tratamento pessoal\n\n👉 Inscreva-se e ative o sininho 🔔 para acompanhar mais conteúdos e atualizações.\n\n",
+        "latest_video_at": "2026-12-17T18:47:33Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCkl5MPxOr1ijZdeANfCjwgQ",
+      "external_id": "UCkl5MPxOr1ijZdeANfCjwgQ",
+      "name": "Unfiltered Vision News",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCkl5MPxOr1ijZdeANfCjwgQ",
+      "discovered_on": "2026-12-18",
+      "score": 53.36,
+      "metrics": {
+        "subscribers": 2510,
+        "total_views": 527560,
+        "video_count": 1628,
+        "avg_views_per_video": 324.05,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "vxiYGEBDl1U",
+            "title": "How Independent Reporters Got Into NASCAR &amp; Inter Miami! 🔥",
+            "description": "Ever wondered how independent journalists get press credentials for major sporting events? Sam Anthony of yourNEWS.com ...",
+            "published_at": "2026-12-17T15:05:52Z",
+            "url": "https://www.youtube.com/watch?v=vxiYGEBDl1U"
+          }
+        ],
+        "channel_description": "Unfiltered Vision News – Bold Christian News, Faith-Based News & Biblical Truth on Current Events\n\nWelcome to Unfiltered Vision News, your trusted source for Christian news, faith-based news, faith-based analysis, and biblical perspectives on today's biggest stories. \n\nWe cover politics through a Christian worldview, social issues, global events, cultural trends, end times prophecy, prophetic signs, spiritual warfare, and more—with integrity, clarity, and conviction. \n\nGet full episodes exclusively through subscription at unfilteredvisionnews.com — plus exclusive content, and extended interviews. Visit now to subscribe and unlock it all.\n\nSubscribe here for updates, notifications, and clips! Hit the bell 🔔 to stay informed and share the truth.\n\n\"Then you will know the truth, and the truth will set you free.\" – John 8:32\n\nBusiness inquiries: unfilteredvisionnews@gmail.com\n",
+        "latest_video_at": "2026-12-17T15:05:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzPbCtNEf-oH05zlNPh9kqg",
+      "external_id": "UCzPbCtNEf-oH05zlNPh9kqg",
+      "name": "The Age of Transitions",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzPbCtNEf-oH05zlNPh9kqg",
+      "discovered_on": "2026-12-18",
+      "score": 51.95,
+      "metrics": {
+        "subscribers": 2440,
+        "total_views": 4739,
+        "video_count": 27,
+        "avg_views_per_video": 175.52,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "TsbyHccMd84",
+            "title": "Alternative Media Hijacked - The Conspiracy is the Conspiracy",
+            "description": "Clip taken from one of my Patreon livestreams. To say that alt media has been hijacked is an understatement. I'm currently ...",
+            "published_at": "2026-12-17T17:00:26Z",
+            "url": "https://www.youtube.com/watch?v=TsbyHccMd84"
+          }
+        ],
+        "channel_description": "Technological Singularity or control freak panopticon?\r\n\r\nOfficial youtube channel of author and filmmaker Aaron Franz. I've been publicly critiquing technological utopian ideas like transhumanism since 2008. That was the year I published the original \"The Age of Transitions\" to Google Video. Since that time, I've done a podcast by the same name, wrote the book \"Revolve: Man's Scientific Rise to Gohood,\" and simply been present within the alternative media world. I'm currently working on a video series about Conspiracy Culture, which will be published to this channel. Stay tuned! \n\nBe sure to check out TheAgeofTransitions.com for more great material. ",
+        "latest_video_at": "2026-12-17T17:00:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCx2jBsFsQFRI7s_QFzle9mA",
+      "external_id": "UCx2jBsFsQFRI7s_QFzle9mA",
+      "name": "SHIMJELLY TV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCx2jBsFsQFRI7s_QFzle9mA",
+      "discovered_on": "2026-12-18",
+      "score": 50.36,
+      "metrics": {
+        "subscribers": 2060,
+        "total_views": 7465,
+        "video_count": 44,
+        "avg_views_per_video": 169.66,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "-OV3tgDtZNw",
+            "title": "SHIMJELLY TV Livesteam MEDIA to POLITICS PIPELINE",
+            "description": "MEDIA IS GOVERNMENT GOVERNMENT IS MEDIA 🎙️ New to streaming or looking to level up? Check out StreamYard and get ...",
+            "published_at": "2026-12-16T21:21:10Z",
+            "url": "https://www.youtube.com/watch?v=-OV3tgDtZNw"
+          }
+        ],
+        "channel_description": "SHIMJELLY TV\n\nJim Torma and Shelley Batcules. Two minds. One pulse.\nSHIMJELLY is a real-world couple collaboration—masculine and feminine, street-sense and studio craft. Jim brings the fighter’s eye: history, power, and the questions most people are trained not to ask. Shelley brings the artist’s eye: image, design, and the force that makes an idea land. Two sets of eyes. One merged mind. A multi-faceted signal no single creator can fake.\nThis channel is the live current: podcasts, interviews, and raw conversation.\n\nJim on Rich Does Politics: https://richdoespolitics.com/\nThe book lives on SHIMJELLY CHRONICLES — SHIMJELLY BEEN: Supernatural Love, Dream to Reality.\nSUBSTACKS\n\nJim: https://tormatime.substack.com\n\nShelley: https://substack.com/@jellyintheshimjelly\nMobile studio. Love as wealth. Evidence as method.\n\nwww.shimjelly.com\n",
+        "latest_video_at": "2026-12-16T21:21:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCBNjIHgKNfTMd6GsB6vntag",
       "external_id": "UCBNjIHgKNfTMd6GsB6vntag",
