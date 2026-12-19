@@ -2,19 +2,199 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-18T10:25:09Z",
-  "new_this_run": 5,
-  "total_influencers": 759,
+  "updated_at": "2026-12-19T10:25:04Z",
+  "new_this_run": 4,
+  "total_influencers": 763,
   "run_summary": {
-    "run_started_at": "2026-12-18T10:24:53Z",
-    "candidate_count": 17,
-    "existing_count": 754,
-    "selected_new_count": 5,
+    "run_started_at": "2026-12-19T10:24:50Z",
+    "candidate_count": 10,
+    "existing_count": 759,
+    "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCl782AHcTLkwSW6b7ZXRXiA",
+      "external_id": "UCl782AHcTLkwSW6b7ZXRXiA",
+      "name": "Dr. Morales Plastic Surgery",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCl782AHcTLkwSW6b7ZXRXiA",
+      "discovered_on": "2026-12-19",
+      "score": 64.8,
+      "metrics": {
+        "subscribers": 15100,
+        "total_views": 3904549,
+        "video_count": 763,
+        "avg_views_per_video": 5117.36,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "iUYqgHsO6YQ",
+            "title": "BPC-157 Side Effects: 4 Potential Risks of Taking Too Much",
+            "description": "Everyone talks about the benefits of BPC-157, but what happens when you take too much? Could higher doses of this popular ...",
+            "published_at": "2026-12-18T20:05:37Z",
+            "url": "https://www.youtube.com/watch?v=iUYqgHsO6YQ"
+          }
+        ],
+        "channel_description": "Dr. Rolando Morales Jr. MD, FACS, FICS is a well-known reconstructive and plastic surgeon for the Aesthetic Center for Plastic Surgery (ACPS).  As an experienced and ambitious plastic surgeon and surgical doctor, Morales consistently produces excellent results and provides the level of safety, care and attention his patients expect and deserve, providing plastic surgery for men and women in Houston, TX.",
+        "latest_video_at": "2026-12-18T20:05:37Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCrIXhRJJPHrwG69q6MlAgLA",
+      "external_id": "UCrIXhRJJPHrwG69q6MlAgLA",
+      "name": "Dr Sunita Tandulwadkar - Best Gynecologist in Pune, IVF & Fertility Expert - Solo Clinic IVF",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCrIXhRJJPHrwG69q6MlAgLA",
+      "discovered_on": "2026-12-19",
+      "score": 58.41,
+      "metrics": {
+        "subscribers": 3630,
+        "total_views": 1471779,
+        "video_count": 743,
+        "avg_views_per_video": 1980.86,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "8NTmLLHzZD4",
+            "title": "Peptides for Egg Quality? | Dr. Sunita Tandulwadkar",
+            "description": "Peptides for egg quality are being talked about online, but they are not approved for this use yet. The research is still ongoing, and ...",
+            "published_at": "2026-12-19T04:30:32Z",
+            "url": "https://www.youtube.com/watch?v=8NTmLLHzZD4"
+          }
+        ],
+        "channel_description": "Dr. Sunita Tandulwadkar, one of India's the leading infertility experts, provides a wide variety of infertility treatments and in-vitro related procedures such as IVF-ICSI, Natural Cycle IVF, genetic testing, preserving fertility in cancer patients, stemcell and regenerative treatments - to name a few. Her continuous innovation of new techniques has made her a pioneer in her field and is recommended as one of the best infertility specialists who patients fly to from all over the world for treatment. \n\nDr. Sunita Tandulwadkar & her team at Solo Clinic are dedicated to helping patients achieve their dream of parenthood.",
+        "latest_video_at": "2026-12-19T04:30:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCtcS0CmqrSUEpyklANYBVFw",
+      "external_id": "UCtcS0CmqrSUEpyklANYBVFw",
+      "name": "Ирина Хаустова",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCtcS0CmqrSUEpyklANYBVFw",
+      "discovered_on": "2026-12-19",
+      "score": 57.98,
+      "metrics": {
+        "subscribers": 4790,
+        "total_views": 429355,
+        "video_count": 388,
+        "avg_views_per_video": 1106.59,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "WEXPNPj5A7E",
+            "title": "Пептидотерапия, с чего начать если хочется получить максимум пользы.#пептиды#геронтология#здоровье ",
+            "description": "Пептидотерапия. Цитомаксы и цитогены. Как правильно принимать. Показания, личный опыт, противопоказания. Запись ...",
+            "published_at": "2026-12-18T12:56:08Z",
+            "url": "https://www.youtube.com/watch?v=WEXPNPj5A7E"
+          }
+        ],
+        "channel_description": "Авторский канал Ирины Хаустовой - специалиста по естественному оздоровлению с огромным практическим опытом работы (более 20 лет). Здесь можно найти немало интересного и полезного, как для самостоятельного оздоровления, так и о тех методах, которые использует автор на Практических программах, проводимых в форме живых программ.  Данный канал даст вам возможность посмотреть на здоровье глазами практика, понять связь причин и следствий, узнать как простыми средствами и методами вернуть здоровье себе и своим близким.\nИнтегративная медицина натуральными средствами и методами - это путь профилактики заболеваний и естественного оздоровления и омоложения. \nИрина Хаустова - медик с опытом работы, как в академической медицине, так и в традиционной народной медицине. Объединяя эти подходы - получаем отличные результаты в восстановлении здоровья! \n\nТелеграмм канал: https://t.me/iodaine_888",
+        "latest_video_at": "2026-12-18T12:56:08Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC__1aTDqHjrbAOHcfne7kuQ",
+      "external_id": "UC__1aTDqHjrbAOHcfne7kuQ",
+      "name": "Debbie Potts FDN-P & CPT",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC__1aTDqHjrbAOHcfne7kuQ",
+      "discovered_on": "2026-12-19",
+      "score": 53.69,
+      "metrics": {
+        "subscribers": 4040,
+        "total_views": 438535,
+        "video_count": 2262,
+        "avg_views_per_video": 193.87,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "HfElRNvbaJY",
+            "title": "Peptides After 40: What to Take, When to Start &amp; Why Foundations Matter with Dr. Gajer",
+            "description": "Are peptides the missing link for muscle health, metabolism, mitochondrial function and longevity after 40 — or are you skipping ...",
+            "published_at": "2026-12-18T19:48:53Z",
+            "url": "https://www.youtube.com/watch?v=HfElRNvbaJY"
+          }
+        ],
+        "channel_description": "To be fit and healthy from the inside out.  The FutureYou Method™ | Build Resilience from the Inside Out\nThis channel is for active adults over 40, endurance athletes, and driven high performers who want to stay strong, energized, resilient, and mentally sharp as they age—not just for the next race, goal, or milestone, but for a lifetime of health, performance, and longevity.\n\nIf you're exercising consistently, eating well, prioritizing sleep, and doing all the \"right\" things—but still struggling with declining muscle, stubborn body fat, low energy, poor recovery, disrupted sleep, digestive issues, or changing metabolism—you are not broken.  Your body is adapting to the signals it's receiving. \n\nI'm Debbie Potts, FDN-P, F-NTP, NASM-CPT, and creator of The FutureYou Blueprint Method™.  For more than 30 years, I've helped active adults improve metabolism, resilience, performance, and healthy aging through functional nutrition, metabolic assessment, and personalized lifestyle strategies.\n",
+        "latest_video_at": "2026-12-18T19:48:53Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCwy1yQAVee0FtG8GxnXc6Ng",
       "external_id": "UCwy1yQAVee0FtG8GxnXc6Ng",
