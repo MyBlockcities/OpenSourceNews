@@ -2,19 +2,161 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-19T10:25:07Z",
-  "new_this_run": 12,
-  "total_influencers": 2237,
+  "updated_at": "2026-12-20T10:24:59Z",
+  "new_this_run": 4,
+  "total_influencers": 2241,
   "run_summary": {
-    "run_started_at": "2026-12-19T10:24:50Z",
-    "candidate_count": 42,
-    "existing_count": 2225,
-    "selected_new_count": 12,
+    "run_started_at": "2026-12-20T10:24:41Z",
+    "candidate_count": 39,
+    "existing_count": 2237,
+    "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCOe2d1hLARB60z2hg039l9g",
+      "external_id": "UCOe2d1hLARB60z2hg039l9g",
+      "name": "Nina Ruge",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCOe2d1hLARB60z2hg039l9g",
+      "discovered_on": "2026-12-20",
+      "score": 68.57,
+      "metrics": {
+        "subscribers": 42600,
+        "total_views": 9649118,
+        "video_count": 1416,
+        "avg_views_per_video": 6814.35,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "longevity protocol"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "longevity protocol",
+            "video_id": "qjBlGFRiFVo",
+            "title": "3 Tage Protokoll: So wirst du Spion deines Darms",
+            "description": "Wie wirst du zum Spion deines Darms? Nina Ruge gibt den Tipp von Gastroenterologe Prof. Dr. Martin Raithel weiter: hinfühlen ...",
+            "published_at": "2026-12-19T12:01:25Z",
+            "url": "https://www.youtube.com/watch?v=qjBlGFRiFVo"
+          }
+        ],
+        "channel_description": "Seit 10 Jahren bin ich verknallt in die Forschung und Entwicklungen für ein gesundes, langes Leben. Auf meinem Kanal teile ich Podcasts und Interviews, Berichte und Selbsttest zu den verschiedenen Themen rund um Healthy Longevity & Healthspan.",
+        "latest_video_at": "2026-12-19T12:01:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCJkxjzp8DFadQRiJp3yUdKg",
+      "external_id": "UCJkxjzp8DFadQRiJp3yUdKg",
+      "name": "AngieFitnessTV Rebounding Workouts",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCJkxjzp8DFadQRiJp3yUdKg",
+      "discovered_on": "2026-12-20",
+      "score": 66.96,
+      "metrics": {
+        "subscribers": 52800,
+        "total_views": 6287985,
+        "video_count": 2616,
+        "avg_views_per_video": 2403.66,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "MAWcmRmzeuI",
+            "title": "BALANCE ISSUES DON’T HAVE TO MEAN THE END OF MOVEMENT!",
+            "description": "My dad has balance challenges, but he adapts. His walking stick and rebounder stability bar help him continue staying active.",
+            "published_at": "2026-12-20T02:18:38Z",
+            "url": "https://www.youtube.com/watch?v=MAWcmRmzeuI"
+          }
+        ],
+        "channel_description": "New to rebounding? Start with a gentle health bounce or a quick beginner workout. Already love it? Find your next follow-along cardio, strength, or full-body class.\n\nI’m Angie, a Certified Rebounding Educator with 28+ years in fitness and movement education and a background in physical therapy, massage therapy, Pilates, and yoga.\n\nOn AngieFitnessTV, you’ll find:\n\n💗 Health bouncing, beginner basics & technique tips  \n🚶 Rebounder walking & low-impact cardio  \n💪 Strength, core & full-body workouts  \n⚖️ Balance, mobility & stretching  \n\nWhether you’re over 40, an active senior, or getting back into a routine, I’ll give you clear instruction and options to move at your own pace.\n\n✨ Find free workout plans, my rebounder quiz, and equipment guides at Bounce Into Life in link below.\n\n🔔 Subscribe and bounce with confidence!\n",
+        "latest_video_at": "2026-12-20T02:18:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:f40dac2134cb9b37f8d8",
+      "external_id": "f40dac2134cb9b37f8d8",
+      "name": "ankitbiswas",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/PDACeHcsevoHB659Y/twelve-days-of-takeoff",
+      "discovered_on": "2026-12-20",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Twelve Days of Takeoff"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:af9e66601095df496c19",
+      "external_id": "af9e66601095df496c19",
+      "name": "ParrotRobot",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/knJRyMhb4CzkQgdGd/efficient-worldviews",
+      "discovered_on": "2026-12-20",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Efficient Worldviews"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCu6Oj7L-dfVjv8jjGjXACbw",
       "external_id": "UCu6Oj7L-dfVjv8jjGjXACbw",

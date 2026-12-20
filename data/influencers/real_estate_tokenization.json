@@ -2,19 +2,62 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "real_estate_tokenization",
   "topic_label": "Real Estate Tokenization",
-  "updated_at": "2026-12-19T10:24:55Z",
-  "new_this_run": 3,
-  "total_influencers": 522,
+  "updated_at": "2026-12-20T10:24:46Z",
+  "new_this_run": 1,
+  "total_influencers": 523,
   "run_summary": {
-    "run_started_at": "2026-12-19T10:24:50Z",
-    "candidate_count": 35,
-    "existing_count": 519,
-    "selected_new_count": 3,
+    "run_started_at": "2026-12-20T10:24:41Z",
+    "candidate_count": 36,
+    "existing_count": 522,
+    "selected_new_count": 1,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC4S1A-YJdhj8sp-IcFCGDTQ",
+      "external_id": "UC4S1A-YJdhj8sp-IcFCGDTQ",
+      "name": "Token City",
+      "platform": "youtube",
+      "topic_key": "real_estate_tokenization",
+      "topic_label": "Real Estate Tokenization",
+      "primary_url": "https://www.youtube.com/channel/UC4S1A-YJdhj8sp-IcFCGDTQ",
+      "discovered_on": "2026-12-20",
+      "score": 51.11,
+      "metrics": {
+        "subscribers": 2730,
+        "total_views": 115929,
+        "video_count": 284,
+        "avg_views_per_video": 408.2,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "property tokenization"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "property tokenization",
+            "video_id": "onlZ9-E6zpw",
+            "title": "Institutional real estate in the US: Building Inc",
+            "description": "",
+            "published_at": "2026-12-16T20:50:11Z",
+            "url": "https://www.youtube.com/watch?v=onlZ9-E6zpw"
+          }
+        ],
+        "channel_description": "Token City ofrece los servicios tecnológicos, jurídicos y financieros que permiten cubrir al completo el ciclo de vida de los activos tokenizados mediante un solo proveedor. Emite deuda o capital de forma nativa on-chain, con plena validez jurídica, para llegar a más inversores y financiar tus proyectos. Invierte con seguridad a través de los vehículos regulados de Token City.",
+        "latest_video_at": "2026-12-16T20:50:11Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCdav33uRlmAbZcFhyqFqXXw",
       "external_id": "UCdav33uRlmAbZcFhyqFqXXw",

@@ -2,19 +2,208 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-19T10:25:04Z",
+  "updated_at": "2026-12-20T10:24:56Z",
   "new_this_run": 4,
-  "total_influencers": 763,
+  "total_influencers": 767,
   "run_summary": {
-    "run_started_at": "2026-12-19T10:24:50Z",
-    "candidate_count": 10,
-    "existing_count": 759,
+    "run_started_at": "2026-12-20T10:24:41Z",
+    "candidate_count": 9,
+    "existing_count": 763,
     "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC-f_G8N53-9PSuwjU6dRwfg",
+      "external_id": "UC-f_G8N53-9PSuwjU6dRwfg",
+      "name": "Saúl Nutri",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC-f_G8N53-9PSuwjU6dRwfg",
+      "discovered_on": "2026-12-20",
+      "score": 77.11,
+      "metrics": {
+        "subscribers": 17700,
+        "total_views": 8431436,
+        "video_count": 178,
+        "avg_views_per_video": 47367.62,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "aEqWxXE7_E8",
+            "title": "Péptidos (BPC-157, MOTS-c, semaglutida): qué está probado y qué no",
+            "description": "Semaglutida, BPC-157, MOTS-c, epitalón… Te cuento qué son los péptidos, cuáles están probados en personas y cuáles solo en ...",
+            "published_at": "2026-12-19T15:39:04Z",
+            "url": "https://www.youtube.com/watch?v=aEqWxXE7_E8"
+          },
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "aEqWxXE7_E8",
+            "title": "Péptidos (BPC-157, MOTS-c, semaglutida): qué está probado y qué no",
+            "description": "Semaglutida, BPC-157, MOTS-c, epitalón… Te cuento qué son los péptidos, cuáles están probados en personas y cuáles solo en ...",
+            "published_at": "2026-12-19T15:39:04Z",
+            "url": "https://www.youtube.com/watch?v=aEqWxXE7_E8"
+          }
+        ],
+        "channel_description": "Te ayudo a mejorar la dieta según la evidencia científica, para morir joven lo más tarde posible.\n\n",
+        "latest_video_at": "2026-12-19T15:39:04Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCmqTEUhQhbEOoq7alSp2Dsw",
+      "external_id": "UCmqTEUhQhbEOoq7alSp2Dsw",
+      "name": "Will Rants",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCmqTEUhQhbEOoq7alSp2Dsw",
+      "discovered_on": "2026-12-20",
+      "score": 64.54,
+      "metrics": {
+        "subscribers": 2970,
+        "total_views": 885590,
+        "video_count": 20,
+        "avg_views_per_video": 44279.5,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "KpGl8hJelA0",
+            "title": "What Peptides ACTUALLY Do to Your Body (Ozempic, Reta, &amp; Wolverine)",
+            "description": "Peptides are becoming increasingly popular in the worlds of fitness, bodybuilding, weight loss, and anti-aging. From Ozempic and ...",
+            "published_at": "2026-12-19T17:04:48Z",
+            "url": "https://www.youtube.com/watch?v=KpGl8hJelA0"
+          }
+        ],
+        "channel_description": "A place to vent\n\nE-mail: willtalks12@gmail.com\n",
+        "latest_video_at": "2026-12-19T17:04:48Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCwuAghzOgiHR2hjgPtJChQQ",
+      "external_id": "UCwuAghzOgiHR2hjgPtJChQQ",
+      "name": "DrAndyRosenfarb",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCwuAghzOgiHR2hjgPtJChQQ",
+      "discovered_on": "2026-12-20",
+      "score": 60.7,
+      "metrics": {
+        "subscribers": 8400,
+        "total_views": 797585,
+        "video_count": 454,
+        "avg_views_per_video": 1756.8,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "L8D1aICtqqY",
+            "title": "Peptides aren&#39;t just for building muscle or anti-aging.",
+            "description": "Peptides aren't just for building muscle or anti-aging. They might help your eyes too. Peptides are amino acid chains, the building ...",
+            "published_at": "2026-12-19T17:02:29Z",
+            "url": "https://www.youtube.com/watch?v=L8D1aICtqqY"
+          }
+        ],
+        "channel_description": "Dr. Andy Rosenfarb, ND, DTCM, MTOM, L.Ac.\nrtACA Alternating Current Microcurrent Therapy, Ophthalmic Acupuncture/ Micro Acupuncture 48 & Acu-Laser Photobiomodulation Therapy, Hyperbaric Oxygen Therapy, Red Light Therapy for Macular Degeneration (wet and dry), Retinitis Pigmentosa, Usher Syndrome, Glaucoma, Optic Nerve Atrophy, Retinal Occlusions/Eye Strokes, Retinal Detachments, Stargardt's, NAION, Dry Eye, Cataracts  etc.\n--------------------------------\nSubscribe here ► https://bit.ly/3kD1Kxz\nContact me at ► @dr.rosenfarb@acuvisionacupuncture.com.\n---------------------------------\nFor more information visit:  www.eyehealthinstitute.com \nVisit our new website ► https://acuvisionacupuncture.com/\nJoin the eye health group on Facebook ► https://www.facebook.com/groups/66021...",
+        "latest_video_at": "2026-12-19T17:02:29Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCKBPfW1wXFV9I_D5g0X5x1w",
+      "external_id": "UCKBPfW1wXFV9I_D5g0X5x1w",
+      "name": "Wave美亦恒医学美容",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCKBPfW1wXFV9I_D5g0X5x1w",
+      "discovered_on": "2026-12-20",
+      "score": 56.55,
+      "metrics": {
+        "subscribers": 2960,
+        "total_views": 769704,
+        "video_count": 686,
+        "avg_views_per_video": 1122.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "wUuF2P0vouk",
+            "title": "48岁更年期真实体验｜从失眠、疲惫到一觉睡8小时，6周瘦16磅？BHRT荷尔蒙疗法到底是什么？",
+            "description": "明明睡了一整晚，醒来却还是很累？ 记忆力下降、脑雾、情绪不稳定，体重也越来越难控制？ 很多女性在40岁以后开始经历这些 ...",
+            "published_at": "2026-12-19T17:00:04Z",
+            "url": "https://www.youtube.com/watch?v=wUuF2P0vouk"
+          }
+        ],
+        "channel_description": "WAVE美亦恒医学美容 WAVE Plastic Surgery\n21年的创建历史, 5家分店，30,000逾例理想手术案例.\n4名美国整形外科协会认证医师，最权威医美信息平台RealSelf排名前1%顶尖医生!\n洛杉矶 | 旧金山 | 罗兰岗 | 亚凯迪亚 | 橙县\n\n关注我们的微信公众号：WAVE整容整形\n﻿﻿﻿Follow us on Instagram: @wavebeauties\n官方网站： https://waveplasticsurgery.com/\n中文咨询客服电话：(213) 335-2686\n小红书ID：1057687370﻿\n",
+        "latest_video_at": "2026-12-19T17:00:04Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCl782AHcTLkwSW6b7ZXRXiA",
       "external_id": "UCl782AHcTLkwSW6b7ZXRXiA",
