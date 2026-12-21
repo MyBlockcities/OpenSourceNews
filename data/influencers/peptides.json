@@ -2,19 +2,109 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-20T10:24:56Z",
-  "new_this_run": 4,
-  "total_influencers": 767,
+  "updated_at": "2026-12-21T10:25:25Z",
+  "new_this_run": 2,
+  "total_influencers": 769,
   "run_summary": {
-    "run_started_at": "2026-12-20T10:24:41Z",
+    "run_started_at": "2026-12-21T10:25:10Z",
     "candidate_count": 9,
-    "existing_count": 763,
-    "selected_new_count": 4,
+    "existing_count": 767,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCxf_RcTP6cfEiimpEWBFQRQ",
+      "external_id": "UCxf_RcTP6cfEiimpEWBFQRQ",
+      "name": "Jean Paul Romero | Longevidad",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCxf_RcTP6cfEiimpEWBFQRQ",
+      "discovered_on": "2026-12-21",
+      "score": 70.04,
+      "metrics": {
+        "subscribers": 26800,
+        "total_views": 4711028,
+        "video_count": 184,
+        "avg_views_per_video": 25603.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "yiKd2hnCCvc",
+            "title": "¿Péptidos sin aprobación de la FDA, pero con acceso provisional? 😳",
+            "description": "Péptidos sin aprobación de la FDA, pero con una nueva vía de acceso? ¿Qué? Estados Unidos abrió una política provisional ...",
+            "published_at": "2026-12-21T00:05:24Z",
+            "url": "https://www.youtube.com/watch?v=yiKd2hnCCvc"
+          }
+        ],
+        "channel_description": "Soy Jean Paul Romero, divulgador y fundador de Longevix™. Convierto evidencia científica sobre salud, bienestar, entrenamiento y longevidad en acciones simples para mejorar tu energía, fuerza, sueño, alimentación y recuperación, aunque tengas poco tiempo.\n\nAquí encontrarás videos prácticos y Shorts sobre entrenamiento de fuerza, cardio, nutrición, descanso, estrés, hábitos saludables y rendimiento sostenible. Sin extremos, humo ni fórmulas mágicas.\n\nTambién encontrarás The Long Game, mi podcast sobre longevidad, salud y cómo construir una vida de alto rendimiento que puedas sostener durante años.\n\n🎁 Descarga el recurso gratuito del mes en el primer enlace.\nSuscríbete para recibir nuevos videos y Shorts cada semana.",
+        "latest_video_at": "2026-12-21T00:05:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC5peo8jC5YswuJW1NuEGDHQ",
+      "external_id": "UC5peo8jC5YswuJW1NuEGDHQ",
+      "name": "GYAN FACTS OFFICIAL",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC5peo8jC5YswuJW1NuEGDHQ",
+      "discovered_on": "2026-12-21",
+      "score": 56.95,
+      "metrics": {
+        "subscribers": 11700,
+        "total_views": 308633,
+        "video_count": 1575,
+        "avg_views_per_video": 195.96,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "72_7qYa7_xg",
+            "title": "A weight-loss drug without nausea? Two natural peptides",
+            "description": "Stanford researchers found two natural peptides that cut hunger and weight in mice without triggering signs of nausea, working ...",
+            "published_at": "2026-12-21T06:20:03Z",
+            "url": "https://www.youtube.com/watch?v=72_7qYa7_xg"
+          }
+        ],
+        "channel_description": "Welcome to Gyan Facts Official – Your Ultimate Destination for Knowledge!\n\nDive into the world of mind-blowing facts and unsolved mysteries with Gyan Facts Official! Here, we explore the most captivating topics in science, history, technology, and the unknown. From ancient civilizations to space exploration, AI innovations, etc. Our daily videos are packed with the latest discoveries and hidden gems.\n\nAt Gyan Facts Official, we bring you engaging stories and insightful analysis that will spark your curiosity and expand your knowledge. Our content is designed to fuel your intellectual curiosity.\n\nWhy Subscribe?\n\n•Daily uploads on trending and exciting topics.\n\n•In-depth research into the world’s biggest mysteries and breakthroughs.\n\n•Engaging, informative, and entertaining videos.\n\nJoin our community of knowledge seekers! Hit the subscribe button and stay updated with the latest knowledge and discoveries. Don’t forget to hit the bell icon for instant updates!",
+        "latest_video_at": "2026-12-21T06:20:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UC-f_G8N53-9PSuwjU6dRwfg",
       "external_id": "UC-f_G8N53-9PSuwjU6dRwfg",

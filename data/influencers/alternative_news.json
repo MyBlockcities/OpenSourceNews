@@ -2,19 +2,406 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-20T10:24:48Z",
-  "new_this_run": 7,
-  "total_influencers": 1529,
+  "updated_at": "2026-12-21T10:25:17Z",
+  "new_this_run": 9,
+  "total_influencers": 1538,
   "run_summary": {
-    "run_started_at": "2026-12-20T10:24:41Z",
-    "candidate_count": 17,
-    "existing_count": 1522,
-    "selected_new_count": 7,
+    "run_started_at": "2026-12-21T10:25:10Z",
+    "candidate_count": 21,
+    "existing_count": 1529,
+    "selected_new_count": 9,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCBjYkFiXLyhrKih63we7NIw",
+      "external_id": "UCBjYkFiXLyhrKih63we7NIw",
+      "name": "CAPITOL NOW",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCBjYkFiXLyhrKih63we7NIw",
+      "discovered_on": "2026-12-21",
+      "score": 74.02,
+      "metrics": {
+        "subscribers": 83500,
+        "total_views": 58188114,
+        "video_count": 1785,
+        "avg_views_per_video": 32598.38,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "EfCG3LduD0o",
+            "title": "China Pulls CNN Off Air During This Nvidia Report #China #Nvidia #News",
+            "description": "China Pulls CNN Off Air During This Nvidia Report #China #Nvidia #News During a CNN international broadcast by ...",
+            "published_at": "2026-12-20T18:00:01Z",
+            "url": "https://www.youtube.com/watch?v=EfCG3LduD0o"
+          }
+        ],
+        "channel_description": "Welcome to CAPITOL NOW – The Pulse of American Politics!\n\nStay informed with the latest US political news, breaking headlines, Washington updates, congressional developments, presidential decisions, elections, government policies, and major political events across America.\n\nOur mission is to bring you timely updates, informative reports, and in-depth analysis of the political developments shaping the United States.\n\nFrom the White House to Capitol Hill, we cover the stories that matter.\n\nSubscribe to CAPITOL NOW and stay connected with American politics.\n\n🔔 Subscribe for the latest political updates!\n\nCAPITOL NOW – The Pulse of American Politics.",
+        "latest_video_at": "2026-12-20T18:00:01Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCAoKEayL5zrWYMF_Dyrg9Bw",
+      "external_id": "UCAoKEayL5zrWYMF_Dyrg9Bw",
+      "name": "Tom Loves His Cat",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCAoKEayL5zrWYMF_Dyrg9Bw",
+      "discovered_on": "2026-12-21",
+      "score": 71.92,
+      "metrics": {
+        "subscribers": 46600,
+        "total_views": 9041375,
+        "video_count": 322,
+        "avg_views_per_video": 28078.8,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "E0StmdGLYRk",
+            "title": "Charlie Kirk IN CONTEXT",
+            "description": "Ko-fi.com/tomloveshiscat This videos is a Follow up to my \"White Victimhood\" video where I play Charlie Kirk's famous \"If I see a ...",
+            "published_at": "2026-12-21T04:46:05Z",
+            "url": "https://www.youtube.com/watch?v=E0StmdGLYRk"
+          }
+        ],
+        "channel_description": "Forced to make comedic political video essays until we return to reality.",
+        "latest_video_at": "2026-12-21T04:46:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCkWnOJvFQ_mb-W1ol226xfA",
+      "external_id": "UCkWnOJvFQ_mb-W1ol226xfA",
+      "name": "hastakshep",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCkWnOJvFQ_mb-W1ol226xfA",
+      "discovered_on": "2026-12-21",
+      "score": 69.75,
+      "metrics": {
+        "subscribers": 33000,
+        "total_views": 6225257,
+        "video_count": 372,
+        "avg_views_per_video": 16734.56,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "zGCp-OFG23w",
+            "title": "Salman Khan की ‘मातृभूमि’ पर Censorship, लेकिन Kerala Story को खुली छूट क्यों?",
+            "description": "क्या भारत में फिल्मों की सेंसरशिप के नियम सभी के लिए एक जैसे हैं? Salman ...",
+            "published_at": "2026-12-21T06:30:17Z",
+            "url": "https://www.youtube.com/watch?v=zGCp-OFG23w"
+          }
+        ],
+        "channel_description": "Narendra Nath Mishra | Hastakshep\n\nNarendra Nath Mishra is a senior Indian journalist, political commentator, author, and interviewer with over two decades of experience. He has served as Political Editor and Bureau Chief at Navbharat Times and has interviewed prominent political leaders, including Narendra Modi and Priyanka Gandhi Vadra.\n\nHastakshep brings exclusive political interviews, current affairs, political analysis, governance, public policy, and in-depth conversations on India's political and social landscape.\n\nSubscribe to Hastakshep for independent perspectives and insightful political conversations.\n\n#Hastakshep #NarendraNathMishra #IndianPolitics #PoliticalAnalysis #CurrentAffairs",
+        "latest_video_at": "2026-12-21T06:30:17Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCqwJnJRo60E-Udr1ipnWJkA",
+      "external_id": "UCqwJnJRo60E-Udr1ipnWJkA",
+      "name": "E調查",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCqwJnJRo60E-Udr1ipnWJkA",
+      "discovered_on": "2026-12-21",
+      "score": 67.51,
+      "metrics": {
+        "subscribers": 57300,
+        "total_views": 644297,
+        "video_count": 234,
+        "avg_views_per_video": 2753.41,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "uIHtObv2wdw",
+            "title": "經濟簡訊20261220：從秘密監禁到文化審查，習近平時代的集權統治如何影響中國的未來？",
+            "description": "上經濟簡訊網，獲取一手財經資訊：https://economicmessage.com/ 感謝各位朋友的支持| 讓我們在這裡碰撞自由思想的火花.",
+            "published_at": "2026-12-20T21:46:28Z",
+            "url": "https://www.youtube.com/watch?v=uIHtObv2wdw"
+          }
+        ],
+        "channel_description": "EIA = Exploration in AI\n",
+        "latest_video_at": "2026-12-20T21:46:28Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCveP4Q_bXMwPs1t5Sl6kxZw",
+      "external_id": "UCveP4Q_bXMwPs1t5Sl6kxZw",
+      "name": "Delta Voice",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCveP4Q_bXMwPs1t5Sl6kxZw",
+      "discovered_on": "2026-12-21",
+      "score": 65.1,
+      "metrics": {
+        "subscribers": 18000,
+        "total_views": 6524543,
+        "video_count": 1422,
+        "avg_views_per_video": 4588.29,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "8Am1mtiLLd4",
+            "title": "Hasina can’t Enter from any Borders Rizvi Warns India #rizvi #india #hasina #bangladesh #deltavoice",
+            "description": "Hasina can't Enter from any Borders Rizvi Warns India #rizvi #india #hasina #bangladesh #deltavoice BNP leader Ruhul Kabir ...",
+            "published_at": "2026-12-21T08:40:05Z",
+            "url": "https://www.youtube.com/watch?v=8Am1mtiLLd4"
+          }
+        ],
+        "channel_description": "Assalamu Alaikum. \n\nWelcome to the Delta Voice, the Voice of Bangladesh, the world’s largest delta state with over 170 million people. It is also one of the most climate vulnerable countries. More than 90 percent people are Muslims while the rest are mostly Hindus, Christians and Buddhists. \n\nIndia, China, Russia, the US, the UK and the European Union- all are interested in Bangladesh as it is the world’s 2nd largest producer of readymade garment products after China. More than 10 million Bangladeshi expatriates are currently working in different countries.\n\nThe world’s longest sea beach, Cox’s Bazar sea beach and the biggest mangrove forest, the Sundarbans, also one of the world’s heritages are our pride. The country has been hosting more than 1.2 million stateless Rohingya refugees.\n\nWe are committed to people’s right to know unbiased and authentic information. We have no compromise to misinformation and disinformation. \n\nBe a part of Delta Voice, the Voice of Bangladesh.\n\n",
+        "latest_video_at": "2026-12-21T08:40:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCtskvHrr4eqXnCpWB2LFQEg",
+      "external_id": "UCtskvHrr4eqXnCpWB2LFQEg",
+      "name": "Soddo Songbad | সদ্য সংবাদ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCtskvHrr4eqXnCpWB2LFQEg",
+      "discovered_on": "2026-12-21",
+      "score": 62.48,
+      "metrics": {
+        "subscribers": 10600,
+        "total_views": 8232936,
+        "video_count": 2848,
+        "avg_views_per_video": 2890.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "0YAJv5LSV6g",
+            "title": "ভারত সহযোগিতা না করলে দেশ স্বাধীন হতো না, এটা আমি বিশ্বাস করি না: ড. শফিকুর রহমান #jamaateislami",
+            "description": "ভারত সহযোগিতা না করলে দেশ স্বাধীন হতো না, এটা আমি বিশ্বাস করি না: ড.",
+            "published_at": "2026-12-21T07:15:56Z",
+            "url": "https://www.youtube.com/watch?v=0YAJv5LSV6g"
+          }
+        ],
+        "channel_description": "Welcome to SoddoSongbad - সদ্য সংবাদ YouTube Channel. it's a prominent online news portal in Bangladesh. The channel aims to provide the happenings in the political, national, international, entertainment, sports and business, arenas to the audiences.\n\n",
+        "latest_video_at": "2026-12-21T07:15:56Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC7Q0OF_kAltzN_cEcHNegFA",
+      "external_id": "UC7Q0OF_kAltzN_cEcHNegFA",
+      "name": "Mit Aktien & Krypto Geld verdienen",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC7Q0OF_kAltzN_cEcHNegFA",
+      "discovered_on": "2026-12-21",
+      "score": 61.63,
+      "metrics": {
+        "subscribers": 2910,
+        "total_views": 735628,
+        "video_count": 39,
+        "avg_views_per_video": 18862.26,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "xPcSG9jB0m4",
+            "title": "Medienlandschaft #shorts",
+            "description": "shorts.",
+            "published_at": "2026-12-19T16:23:01Z",
+            "url": "https://www.youtube.com/watch?v=xPcSG9jB0m4"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-19T16:23:01Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC1XxgkgyFKVfW9FuRonhKvA",
+      "external_id": "UC1XxgkgyFKVfW9FuRonhKvA",
+      "name": "Talash Haq with Amir Hashmy",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC1XxgkgyFKVfW9FuRonhKvA",
+      "discovered_on": "2026-12-21",
+      "score": 61.44,
+      "metrics": {
+        "subscribers": 9260,
+        "total_views": 684582,
+        "video_count": 317,
+        "avg_views_per_video": 2159.56,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "e4z6SuK5n_U",
+            "title": "Irshad Bhatti Under Fire! Why Is He Defending Huzaifa Rehman? Journalism or Friendship?",
+            "description": "Irshad Bhatti Under Fire! Why Is He Defending Huzaifa Rehman? Journalism or Friendship? In this vlog, Amir Hashmy raises ...",
+            "published_at": "2026-12-21T05:06:10Z",
+            "url": "https://www.youtube.com/watch?v=e4z6SuK5n_U"
+          }
+        ],
+        "channel_description": "I am associated with journalism .History ,philosophy and current affairs are my favorite topics on which i have been  associated for a long time .i want you to take part in the discussion regularly and send yours videos and audio messages to my whats up no 03334275051.Amir Hashmi\nfacebook .amirhashmy5051.....emil address ; amirhashmy5051@gmail.com",
+        "latest_video_at": "2026-12-21T05:06:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCLgkeetwkGAjJktuNJkuZfg",
+      "external_id": "UCLgkeetwkGAjJktuNJkuZfg",
+      "name": "Nikola Mirkovic Officiel",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCLgkeetwkGAjJktuNJkuZfg",
+      "discovered_on": "2026-12-21",
+      "score": 58.32,
+      "metrics": {
+        "subscribers": 4270,
+        "total_views": 159163,
+        "video_count": 105,
+        "avg_views_per_video": 1515.84,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "matt1XLuTok",
+            "title": "Pourquoi le public cherche-t-il des médias alternatifs ?",
+            "description": "Suivez ma chaine Nikola Mirkovic Officiel et activez la cloche pour avoir toutes les notifications de mes prochaines analyses et ...",
+            "published_at": "2026-12-20T17:00:25Z",
+            "url": "https://www.youtube.com/watch?v=matt1XLuTok"
+          }
+        ],
+        "channel_description": "Dans un flux d’informations saturé de mensonges et de manipulation, cette chaîne propose une autre approche.\nChaque semaine, Nikola Mirkovic décrypte pendant une trentaine de minutes les faits marquants de l’actualité géopolitique et politique (France et monde).  \n\nTu y trouveras : \n• Une analyse claire et structurée des enjeux réels\n• Une grille de lecture pour mieux comprendre les dynamiques mondiales\n• À chaque émission : une actualité positive pour ne pas sombrer dans le catastrophisme\n• Une interview par mois avec un invité  \n",
+        "latest_video_at": "2026-12-20T17:00:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UC7LuCZ488pr8dV6SRT7T9fw",
       "external_id": "UC7LuCZ488pr8dV6SRT7T9fw",
