@@ -1,12 +1,11 @@
 {
   "expected_sources": 128,
   "not_attempted": 3,
-  "successful_sources": 118,
-  "degraded_sources": 4,
+  "successful_sources": 119,
+  "degraded_sources": 3,
   "failed_sources": 3,
   "stale_sources": [
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
-    "https://rss.arxiv.org/rss/cs.AI",
     "https://www.blockchainappfactory.com/blog/feed/",
     "solana"
   ],
@@ -127,7 +126,7 @@
     "semaglutide peptide": "ok",
     "tirzepatide": "ok",
     "retatrutide": "ok",
-    "https://rss.arxiv.org/rss/cs.AI": "empty",
+    "https://rss.arxiv.org/rss/cs.AI": "ok",
     "https://openai.com/news/rss.xml": "ok",
     "https://deepmind.google/blog/rss.xml": "ok",
     "https://github.blog/feed/": "ok",
@@ -151,7 +150,7 @@
     "https://www.theblackvault.com/casefiles/feed/": "ok",
     "https://thegrayzone.com/feed/": "ok"
   },
-  "report_date": "2026-12-20",
-  "generated_at": "2026-12-20T07:20:23Z",
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21T07:23:30Z",
   "schema_version": "source_health.v1"
 }
