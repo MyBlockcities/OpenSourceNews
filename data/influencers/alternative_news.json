@@ -2,19 +2,535 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-21T10:25:17Z",
-  "new_this_run": 9,
-  "total_influencers": 1538,
+  "updated_at": "2026-12-22T10:26:40Z",
+  "new_this_run": 12,
+  "total_influencers": 1550,
   "run_summary": {
-    "run_started_at": "2026-12-21T10:25:10Z",
-    "candidate_count": 21,
-    "existing_count": 1529,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-22T10:26:33Z",
+    "candidate_count": 25,
+    "existing_count": 1538,
+    "selected_new_count": 12,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCuyC9GVxBsU_9khv1DQJ4Lg",
+      "external_id": "UCuyC9GVxBsU_9khv1DQJ4Lg",
+      "name": "Catherine Edwards",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCuyC9GVxBsU_9khv1DQJ4Lg",
+      "discovered_on": "2026-12-22",
+      "score": 68.02,
+      "metrics": {
+        "subscribers": 59600,
+        "total_views": 7075727,
+        "video_count": 2144,
+        "avg_views_per_video": 3300.25,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "-INZUz_LKJ4",
+            "title": "Don&#39;t Shoot the Messenger! David Icke &amp; Trial by Social Media | Christianne van Wijk",
+            "description": "Are we applying the same standards of critical thinking to the alternative media that we demand of the mainstream media?",
+            "published_at": "2026-12-21T16:07:25Z",
+            "url": "https://www.youtube.com/watch?v=-INZUz_LKJ4"
+          }
+        ],
+        "channel_description": "Health. Self-Mastery. Freedom.\n\nI'm Catherine Edwards, Behaviour Change Coach, Holistic Biologist and host of the Live Love Learn podcast. For six years I've talked with independent thinkers worldwide about what influences our health, emotions, decisions and behaviour, in humans and animals alike, and about how our world really works, so we can play the game of life better.\n\nOn this channel:\n• Podcasts on things you didn't know you needed to know, that can change your life once you do\n• Coffee Chats with regular guests: suggest topics and work through them with us\n• Natural health playlists for you and your animals, from EMFs to safe detox\n\nI'm not here to tell you what to think. I'm interested in what influences us, and what we do with what we learn. Guests' views are their own.\n\nI work 1:1 with you and your animals. Not sure what you need? Book a free 15-minute call: https://calendly.com/catherineedwards17/free-15-minute-call\n\nQuestion more. Understand more. Live better.\n",
+        "latest_video_at": "2026-12-21T16:07:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCLl_M-CG_mhU6JRYq9k4AUg",
+      "external_id": "UCLl_M-CG_mhU6JRYq9k4AUg",
+      "name": "The Freedom Paradox",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCLl_M-CG_mhU6JRYq9k4AUg",
+      "discovered_on": "2026-12-22",
+      "score": 67.37,
+      "metrics": {
+        "subscribers": 12500,
+        "total_views": 4703710,
+        "video_count": 216,
+        "avg_views_per_video": 21776.44,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "06w2M0CcES8",
+            "title": "The Freedom Paradox — Independent Police Accountability News (Channel Trailer)",
+            "description": "Welcome to The Freedom Paradox — independent, public-records-first police accountability and constitutional rights journalism ...",
+            "published_at": "2026-12-21T20:52:52Z",
+            "url": "https://www.youtube.com/watch?v=06w2M0CcES8"
+          }
+        ],
+        "channel_description": "The Freedom Paradox™\nThe freedoms our forefathers intended us to have are under attack! We will use all the power at our disposal to spread the truth. This is The Freedom Paradox. Welcome 🇺🇲🇺🇸\n\nOfficial Merch Store: https://shop.thefreedomparadox.org\n",
+        "latest_video_at": "2026-12-21T20:52:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCIpvtYOmzQhKZJVdlBwa6Aw",
+      "external_id": "UCIpvtYOmzQhKZJVdlBwa6Aw",
+      "name": "Aposentado Informado",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCIpvtYOmzQhKZJVdlBwa6Aw",
+      "discovered_on": "2026-12-22",
+      "score": 65.63,
+      "metrics": {
+        "subscribers": 5340,
+        "total_views": 804798,
+        "video_count": 25,
+        "avg_views_per_video": 32191.92,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "tgZ5RQ60MlQ",
+            "title": "Khit Thit | BBC News မြန်မာ | ဒီဇင်ဘာလ ၂၁ ရက် ညပိုင်းသတင်းအစီအစဥ်",
+            "description": "Sources Used in Preparing This Report: This report was prepared using information from multiple publicly available local and ...",
+            "published_at": "2026-12-21T14:43:05Z",
+            "url": "https://www.youtube.com/watch?v=tgZ5RQ60MlQ"
+          }
+        ],
+        "channel_description": "พีทีวี HD 36 (PPTV HD 36) – สถานีโทรทัศน์ข่าวและสาระจากประเทศไทย นำเสนอข่าวสารล่าสุด ข่าวการเมือง ข่าวเศรษฐกิจ ข่าวสังคม ข่าวต่างประเทศ กีฬา และเหตุการณ์สำคัญทั่วโลก พร้อมรายงานข่าวอย่างรวดเร็วและครอบคลุม เพื่อให้ผู้ชมได้รับข้อมูลที่ถูกต้องและทันเหตุการณ์\n\nติดตามข่าวสารและรายการที่น่าสนใจจากประเทศไทยได้ที่นี่\n\nPPTV HD 36 – ข่าวเข้ม ครบทุกประเด็น ทันทุกเหตุการณ์\n\n",
+        "latest_video_at": "2026-12-21T14:43:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCshMDsfuo3HOBto66u0hJbg",
+      "external_id": "UCshMDsfuo3HOBto66u0hJbg",
+      "name": "Sultan Of Savage",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCshMDsfuo3HOBto66u0hJbg",
+      "discovered_on": "2026-12-22",
+      "score": 63.31,
+      "metrics": {
+        "subscribers": 29100,
+        "total_views": 11993257,
+        "video_count": 7353,
+        "avg_views_per_video": 1631.07,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "9G75UqOIWms",
+            "title": "Freedom Over Censorship",
+            "description": "Freedom Over Censorship.",
+            "published_at": "2026-12-20T19:22:23Z",
+            "url": "https://www.youtube.com/watch?v=9G75UqOIWms"
+          }
+        ],
+        "channel_description": "Welcome to Sultan Of Savage! Dive into insightful content on relationships, self-improvement, and personal growth. Join me on this journey to unlock your potential and navigate life's challenges with confidence and wisdom.\n\n2024 is the year you get unstuck. \nStudent of George Bruno\nSpreading sanity, clarity, and reason!\n\nI have several affiliate links on my channel that produce a small commission for me at no extra cost to you! Check them out here.\nAmazon Page\nhttps://www.amazon.com/shop/sultanofsilverclips\n🌲Live Free With AmericanSquatch!🌲\nhttps://www.americansquatch.com/shop\n🚀Potassium Iodide☢️\namzn.to/3ScKLFK\n🩳Boxer Shorts\nhttps://amzn.to/3QdXIO6\n🦷Toothpaste Tablets✨ \nhttps://amzn.to/46Iz5hW\nhttps://amzn.to/3ts3xib\nhttps://amzn.to/46Muiw8\n🛁Ballsy Ball Wash for Men\nhttps://amzn.to/3LSMKv2\n",
+        "latest_video_at": "2026-12-20T19:22:23Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCRLBYCEyK8GH5CYrSgYnkww",
+      "external_id": "UCRLBYCEyK8GH5CYrSgYnkww",
+      "name": "Politikreport24",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCRLBYCEyK8GH5CYrSgYnkww",
+      "discovered_on": "2026-12-22",
+      "score": 62.51,
+      "metrics": {
+        "subscribers": 2310,
+        "total_views": 1187096,
+        "video_count": 48,
+        "avg_views_per_video": 24731.17,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "gsEx8SehZ2A",
+            "title": "🚨 SIE VERSUCHEN ALLES! NACH DIESER E MAIL IST ULRICH SIEGMUND IN RAGE!",
+            "description": "Ulrich Siegmund reicht es! Nach einer E-Mail eines Faktencheck-Formats, das mit MDR aktuell zusammenarbeitet, macht er die ...",
+            "published_at": "2026-12-21T18:11:00Z",
+            "url": "https://www.youtube.com/watch?v=gsEx8SehZ2A"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-21T18:11:00Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCQ-0INChsyYyUwTlzPciubA",
+      "external_id": "UCQ-0INChsyYyUwTlzPciubA",
+      "name": "TV REDE BRASIL",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCQ-0INChsyYyUwTlzPciubA",
+      "discovered_on": "2026-12-22",
+      "score": 62.46,
+      "metrics": {
+        "subscribers": 36000,
+        "total_views": 8176828,
+        "video_count": 15883,
+        "avg_views_per_video": 514.82,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "f6-DvMLrcHM",
+            "title": "INSTITUTO RAONI DENUNCIA CENSURA",
+            "description": "Informação e diversão em um só lugar. Inscreva-se para acompanhar a TV REDE BRASIL!",
+            "published_at": "2026-12-22T00:18:25Z",
+            "url": "https://www.youtube.com/watch?v=f6-DvMLrcHM"
+          }
+        ],
+        "channel_description": "Bem-vindo ao canal oficial da Rede Brasil de Televisão! Aqui, você encontra os melhores programas, chamadas exclusivas e muito mais da nossa programação.\n\nA TV REDE BRASIL consolidou-se como uma das maiores emissoras do país, unindo informação e entretenimento para toda a família. Presente em milhões de lares, o canal se destaca ao apresentar atrações de sucesso como o Jornal Brasil News, Papo em Dia, Beleza e Vida, Em Revista, Findi Quiz e muito mais. Buscamos sempre informar, noticiar e relembrar os clássicos da cultura pop que marcaram época com muita qualidade e bom humor!\n\nInscreva-se para acompanhar a TV REDE BRASIL!\n",
+        "latest_video_at": "2026-12-22T00:18:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCpC6rQirGDQP2GqMBR1ZJDw",
+      "external_id": "UCpC6rQirGDQP2GqMBR1ZJDw",
+      "name": "The Aman Sandesh",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCpC6rQirGDQP2GqMBR1ZJDw",
+      "discovered_on": "2026-12-22",
+      "score": 62.44,
+      "metrics": {
+        "subscribers": 6230,
+        "total_views": 776042,
+        "video_count": 130,
+        "avg_views_per_video": 5969.55,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "88AfJn5vUvI",
+            "title": "झुकने से इनकार! 3 सितंबर के बाद नफीसा खान ने शुरू किया अपना मीडिया प्लेटफॉर्म | THE AMAN SANDESH",
+            "description": "3 सितंबर की घटना के बाद नफीसा खान ने अपनी अलग पहचान और स्वतंत्र ...",
+            "published_at": "2026-12-22T07:04:20Z",
+            "url": "https://www.youtube.com/watch?v=88AfJn5vUvI"
+          }
+        ],
+        "channel_description": "I am journalist Nafeesa Khan.\n\nSome stories begin with a news channel, while others create their identity through struggle.\nI am journalist Nafeesa Khan. After years of journalism and the September 3 incident at Saket Police Station, I chose to fight, not give up.\nI refused to bow down, and your love and support made me stronger.\nToday, I begin a new chapter with THE AMAN SANDESH — a new platform, the same passion, and the same commitment to truth.\nA new beginning, but the same determination.\nI am Nafeesa Khan, and I refuse to bow down!\n\nI have found my new destination — THE AMAN SANDESH!\nA new beginning, the same passion for journalism. People's voices, questions to power, and fearless journalism.\nI refused to bow down, and now my journey begins on a new platform.\nYour love and support mean everything.\nJoin THE AMAN SANDESH — Where Every Voice Becomes a Message of Peace!",
+        "latest_video_at": "2026-12-22T07:04:20Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCHuCSr89PulwDwkSpvrNP7w",
+      "external_id": "UCHuCSr89PulwDwkSpvrNP7w",
+      "name": "Palestrudo",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCHuCSr89PulwDwkSpvrNP7w",
+      "discovered_on": "2026-12-22",
+      "score": 58.1,
+      "metrics": {
+        "subscribers": 4760,
+        "total_views": 492619,
+        "video_count": 418,
+        "avg_views_per_video": 1178.51,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "L-k2VXakzgA",
+            "title": "Por isso que as mídias alternativas ganham cada vez mais espaço…",
+            "description": "",
+            "published_at": "2026-12-22T00:48:59Z",
+            "url": "https://www.youtube.com/watch?v=L-k2VXakzgA"
+          }
+        ],
+        "channel_description": "Mais de 190k de seguidores no Insta, falando do Palmeiras e futebol em geral. Também estou nas outras redes sociais, como @palestrudo 🐷",
+        "latest_video_at": "2026-12-22T00:48:59Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCOQ_kwIGSfCOatAKgHpamSA",
+      "external_id": "UCOQ_kwIGSfCOatAKgHpamSA",
+      "name": "HOMEINCTV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCOQ_kwIGSfCOatAKgHpamSA",
+      "discovered_on": "2026-12-22",
+      "score": 56.99,
+      "metrics": {
+        "subscribers": 4280,
+        "total_views": 1655542,
+        "video_count": 2019,
+        "avg_views_per_video": 819.98,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "DD2KipEToFU",
+            "title": "How Independent Media Became the Thing It Opposed",
+            "description": "",
+            "published_at": "2026-12-21T23:38:41Z",
+            "url": "https://www.youtube.com/watch?v=DD2KipEToFU"
+          }
+        ],
+        "channel_description": "HUSTLERS ONA MISSION EVERYDAY\r\nWE SUPPORT THE HUSTLE & THOSE HUSTLERS IN IT.\r\nSUBSCRIBE & SUPPORT THE HUSTLE\r\nFOR VIDEOS CONTACT CAPITAL @ 813 325 6411 \n\nSHOP & SUPPORT THE HUSTLE  CHECKOUT DA MERCH HERE https://dividendsapparel.kincustom.com",
+        "latest_video_at": "2026-12-21T23:38:41Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCBJmWALEslHA-EvnQ1HFcsA",
+      "external_id": "UCBJmWALEslHA-EvnQ1HFcsA",
+      "name": "VANTAGE ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCBJmWALEslHA-EvnQ1HFcsA",
+      "discovered_on": "2026-12-22",
+      "score": 56.59,
+      "metrics": {
+        "subscribers": 5460,
+        "total_views": 4844,
+        "video_count": 10,
+        "avg_views_per_video": 484.4,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "VPaVfUFva6Q",
+            "title": "When India’s Newspapers Were Silenced | Emergency 1975 🇮🇳 #Shorts #viralshorts #viralvideo #viral",
+            "description": "Imagine waking up to a newspaper that could not freely report the truth. During India's Emergency (1975–1977), press censorship ...",
+            "published_at": "2026-12-21T13:30:14Z",
+            "url": "https://www.youtube.com/watch?v=VPaVfUFva6Q"
+          }
+        ],
+        "channel_description": "VANTAGE | Every Story Has Another Side.\n\nWelcome to VANTAGE — where curiosity meets investigation and every story reveals something deeper.\n\nWe explore the stories that shaped our world, the mysteries that remain unanswered, and the events that changed history.\n\n🎬 What We Cover:\n\n- 🌍 World History & Historical Figures\n- 🏛️ Politics, Governments & Power\n- 🔎 Unsolved Mysteries & Secret Files\n- 🚨 True Crime & Investigations\n- 💼 Billionaires, Business & Corporate Rivalries\n- 🌐 World Affairs & Untold Stories\n\nOur mission is to present engaging, well-researched documentaries that inform, question and inspire curiosity.\n\nNo ordinary storytelling. Just fascinating stories, facts, investigations and perspectives.\n\nVANTAGE — See Beyond the Headlines.\n\nSubscribe and discover the other side of every story.\n\n",
+        "latest_video_at": "2026-12-21T13:30:14Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzCft4dn2_xq23c6ftCS5Ng",
+      "external_id": "UCzCft4dn2_xq23c6ftCS5Ng",
+      "name": "Sarthak Arora - Career Coach",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzCft4dn2_xq23c6ftCS5Ng",
+      "discovered_on": "2026-12-22",
+      "score": 56.42,
+      "metrics": {
+        "subscribers": 2760,
+        "total_views": 731449,
+        "video_count": 628,
+        "avg_views_per_video": 1164.73,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "8jtllnrH6ZE",
+            "title": "journalism change lives? Where do we draw the line between independent reporting and biased media?",
+            "description": "Can journalism change lives? Where do we draw the line between independent reporting and biased media? In this insightful ...",
+            "published_at": "2026-12-22T07:34:55Z",
+            "url": "https://www.youtube.com/watch?v=8jtllnrH6ZE"
+          }
+        ],
+        "channel_description": "Career guidance for Indian students — simple Hindi mein.\n\nMain Sarthak Arora hoon. 10th, 12th aur graduation ke baad kaun sa career choose karein, job kaise milegi, interview kaise crack karein, aur scholarship kaise apply karein — sab kuch yahan milega.\n\nHar hafte: naye career options, job search tips, interview preparation, aur students ke liye free career resources.\n\nHigh-salary careers, cyber security, forensic science, UI/UX, government exams — har field ki practical guidance, bina confusion ke.\n",
+        "latest_video_at": "2026-12-22T07:34:55Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCtiJQnkR8HDJD3quE6TzUXw",
+      "external_id": "UCtiJQnkR8HDJD3quE6TzUXw",
+      "name": "FitVpn Новости",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCtiJQnkR8HDJD3quE6TzUXw",
+      "discovered_on": "2026-12-22",
+      "score": 56.18,
+      "metrics": {
+        "subscribers": 5420,
+        "total_views": 68183,
+        "video_count": 106,
+        "avg_views_per_video": 643.24,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "xShsryoCgNU",
+            "title": "Что ни день, то новые запреты!",
+            "description": "",
+            "published_at": "2026-12-20T16:30:30Z",
+            "url": "https://www.youtube.com/watch?v=xShsryoCgNU"
+          }
+        ],
+        "channel_description": "🌐 Свежие новости про интернет, блокировки, VPN и технологии.\n\n⚡ Самые интересные события цифрового мира. Коротко, понятно и без лишней воды.\n\n🚀 Надёжный и быстрый FitVPN, который обходит блокировки и белые списки.\n\n👇 Бесплатный тест по ссылке ниже!",
+        "latest_video_at": "2026-12-20T16:30:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCBjYkFiXLyhrKih63we7NIw",
       "external_id": "UCBjYkFiXLyhrKih63we7NIw",

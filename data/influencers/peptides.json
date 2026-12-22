@@ -2,19 +2,244 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-21T10:25:25Z",
-  "new_this_run": 2,
-  "total_influencers": 769,
+  "updated_at": "2026-12-22T10:26:48Z",
+  "new_this_run": 5,
+  "total_influencers": 774,
   "run_summary": {
-    "run_started_at": "2026-12-21T10:25:10Z",
-    "candidate_count": 9,
-    "existing_count": 767,
-    "selected_new_count": 2,
+    "run_started_at": "2026-12-22T10:26:33Z",
+    "candidate_count": 16,
+    "existing_count": 769,
+    "selected_new_count": 5,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCPsRaiY1MsL384B7FwuC_jw",
+      "external_id": "UCPsRaiY1MsL384B7FwuC_jw",
+      "name": "Eric Hinman",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCPsRaiY1MsL384B7FwuC_jw",
+      "discovered_on": "2026-12-22",
+      "score": 67.29,
+      "metrics": {
+        "subscribers": 27200,
+        "total_views": 11390707,
+        "video_count": 1017,
+        "avg_views_per_video": 11200.3,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "9S01KhDTf08",
+            "title": "No TRT. No Peptides.",
+            "description": "I do not take TRT. I am not taking peptides.",
+            "published_at": "2026-12-20T23:22:25Z",
+            "url": "https://www.youtube.com/watch?v=9S01KhDTf08"
+          }
+        ],
+        "channel_description": "HYROX World Champ (45-49). I help build wellness brands. Early stage CPG investor + Endurance Athlete. 5x Ironman. \n\nAt 27, I was over 200lbs. Had a gut, and felt like shit. I hired a personal trainer.\nAt 28, I started playing tennis.\nAt 29, I did my first sprint distance triathlon. \nAt 30, I took my first CrossFit class. \nAt 31, I completed my first half ironman. I gave up consumption of alcohol.\nAt 32, I did my first full ironman.\nBetween 32-34, I shifted my diet to a high fat diet, implemented a sauna practice, and focused on getting at least 8 hours of sleep each night. \nAt 33 and 34, I competed in the Ironman World Championships.\nAt 36 I tore my MCL. It healed on it’s own.\nAt 37 I shifted my focus to strength training and  less aerobic conditioning. I picked up cold exposure.\nAt 38, I picked up mountain biking.\nAt 39, I shifted my focus to CrossFit and mountain biking. \nAt 44 I’m training to qualify + compete at the CrossFit Games + Hyrox World Championships in my age group. \n\n",
+        "latest_video_at": "2026-12-20T23:22:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCXyVTcMxbTNoYo3HJ22hApw",
+      "external_id": "UCXyVTcMxbTNoYo3HJ22hApw",
+      "name": "Ahmed Magdy",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCXyVTcMxbTNoYo3HJ22hApw",
+      "discovered_on": "2026-12-22",
+      "score": 66.92,
+      "metrics": {
+        "subscribers": 8100,
+        "total_views": 2212492,
+        "video_count": 43,
+        "avg_views_per_video": 51453.3,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "semaglutide alternatives"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "semaglutide alternatives",
+            "video_id": "owmD4H00oBA",
+            "title": "هل بدائل المونجارو بنفس الجودة؟ #medical #health #دايت #مونجارو",
+            "description": "",
+            "published_at": "2026-12-20T19:50:22Z",
+            "url": "https://www.youtube.com/watch?v=owmD4H00oBA"
+          }
+        ],
+        "channel_description": "أهلا بيك عزيزي السايكوباتي 🫶🏼",
+        "latest_video_at": "2026-12-20T19:50:22Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC2Gionfs5yzTuSTCwiwXt9w",
+      "external_id": "UC2Gionfs5yzTuSTCwiwXt9w",
+      "name": "The Consult Before The Cut",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC2Gionfs5yzTuSTCwiwXt9w",
+      "discovered_on": "2026-12-22",
+      "score": 62.24,
+      "metrics": {
+        "subscribers": 8140,
+        "total_views": 1251618,
+        "video_count": 335,
+        "avg_views_per_video": 3736.17,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "1R3VCx_ddvU",
+            "title": "Are Peptides Right For You? A Guide to GLP-1s and Beyond",
+            "description": "What are peptides, and how do GLP-1s, sermorelin, and the \"Glow Stack\" actually work? In this episode, our hosts sit down with ...",
+            "published_at": "2026-12-22T06:00:26Z",
+            "url": "https://www.youtube.com/watch?v=1R3VCx_ddvU"
+          }
+        ],
+        "channel_description": "Welcome to The Consult Before The Cut, your go-to podcast for all things anti-aging, aesthetics, and plastic surgery! We are your hosts, Brittany Dicharry, Taylor Bech, and Dr. Jonathan Weiler, and each week, we’ll dive deep into the latest trends, expert insights, and we will bring in real patient experiences from the world of beauty and wellness, aesthetics and plastic surgery. \n\nWe’re proud to be sponsored by two exceptional leaders in aesthetics and wellness:\n\nWeiler Plastic Surgery offers plastic surgery, aesthetics, and injectables to patients all across Louisiana to help them achieve lasting confidence and beauty.\n\n👉 Book your consultation HERE: https://www.weilerplasticsurgery.com/booking/\n\nRejuvime Medical specializes in anti-aging, wellness, and hormone therapy, offering cutting-edge, non-surgical aesthetic treatments with customized care to help you look and feel your best.\n\n👉 Schedule your appointment HERE: https://rejuvime.pro/schedulenow\n\n",
+        "latest_video_at": "2026-12-22T06:00:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UC_tQcZaOuKn8ZmNHzemFzRg",
+      "external_id": "UC_tQcZaOuKn8ZmNHzemFzRg",
+      "name": "Green Room Radio",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UC_tQcZaOuKn8ZmNHzemFzRg",
+      "discovered_on": "2026-12-22",
+      "score": 60.1,
+      "metrics": {
+        "subscribers": 5560,
+        "total_views": 2130930,
+        "video_count": 894,
+        "avg_views_per_video": 2383.59,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "oY5gZwEl8T8",
+            "title": "Men Over 50: BPC-157 Changed Everything for Me",
+            "description": "For men over 50 dealing with joint pain, muscle issues, or recovery problems, BPC-157 is the best peptide for soft tissue repair ...",
+            "published_at": "2026-12-21T20:00:26Z",
+            "url": "https://www.youtube.com/watch?v=oY5gZwEl8T8"
+          }
+        ],
+        "channel_description": "Welcome to Green Room Radio - the DOPEST radio show in Las Vegas!  Here, we interview celebrities, musicians, adult stars, influencers, and generally the most interesting people we can find in Sin City!  If you like Las Vegas, music, and memes, you'll love this show!  Join the Green Room crew - 2-time Grammy Winner Tru, Lil' Raych, and Shane Sparks as they keep it real every Thursday!\n",
+        "latest_video_at": "2026-12-21T20:00:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCYD_-2jbMxu0Lp65IlcGf5w",
+      "external_id": "UCYD_-2jbMxu0Lp65IlcGf5w",
+      "name": "High Performance Longevity",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCYD_-2jbMxu0Lp65IlcGf5w",
+      "discovered_on": "2026-12-22",
+      "score": 58.33,
+      "metrics": {
+        "subscribers": 7170,
+        "total_views": 525726,
+        "video_count": 714,
+        "avg_views_per_video": 736.31,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "obLybGTTzWI",
+            "title": "How long does semaglutide stay in your body compared with your own GLP-1?",
+            "description": "Your own GLP-1 lasts about 2 minutes. Semaglutide lasts about a week. That's thousands of times longer. Your body never keeps ...",
+            "published_at": "2026-12-22T00:13:15Z",
+            "url": "https://www.youtube.com/watch?v=obLybGTTzWI"
+          }
+        ],
+        "channel_description": "High Performance Longevity is the weekly podcast with Nick Urban exploring how to feel better, think clearly, and perform well for longer.\n\nWatch full conversations and selected highlights with researchers, practitioners, and people testing ideas in the real world. We explore sleep, recovery, nutrition, fitness, brain health, biohacking, and longevity, connecting modern research with traditional health practices.\n\nExpect practical takeaways, thoughtful questions, and discussion of the evidence and its limits. Start with the full-episode podcast playlist, or explore a highlight that interests you.\n\nFor Nick's hands-on product tests, comparisons, and experiments, visit our sister channel: youtube.com/@outliyr\n\nShow notes and resources: outliyr.com/podcast\n\nEducational content, not personal medical advice.",
+        "latest_video_at": "2026-12-22T00:13:15Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCxf_RcTP6cfEiimpEWBFQRQ",
       "external_id": "UCxf_RcTP6cfEiimpEWBFQRQ",
