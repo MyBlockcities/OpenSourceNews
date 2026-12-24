@@ -2,19 +2,201 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-23T10:27:05Z",
-  "new_this_run": 3,
-  "total_influencers": 777,
+  "updated_at": "2026-12-24T10:28:40Z",
+  "new_this_run": 4,
+  "total_influencers": 781,
   "run_summary": {
-    "run_started_at": "2026-12-23T10:26:50Z",
-    "candidate_count": 12,
-    "existing_count": 774,
-    "selected_new_count": 3,
+    "run_started_at": "2026-12-24T10:28:25Z",
+    "candidate_count": 9,
+    "existing_count": 777,
+    "selected_new_count": 4,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCJ7FQUUjYdwzIAbW-ZjBwZQ",
+      "external_id": "UCJ7FQUUjYdwzIAbW-ZjBwZQ",
+      "name": "BBC Podcast | Bigger Better Content",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCJ7FQUUjYdwzIAbW-ZjBwZQ",
+      "discovered_on": "2026-12-24",
+      "score": 68.26,
+      "metrics": {
+        "subscribers": 35700,
+        "total_views": 4070507,
+        "video_count": 5406,
+        "avg_views_per_video": 752.96,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@BBCPODCAST909"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "nbjOx6aJyBQ",
+            "title": "Stirling cooper | Peptides, TRT &amp; GLP 1s  What Young Men Should Know",
+            "description": "WATCH FULL EPISODES AT https://www.youtube.com/@BBCPODCAST909 SUPPORT THE BIGGER BETTER CONTENT ...",
+            "published_at": "2026-12-24T02:00:32Z",
+            "url": "https://www.youtube.com/watch?v=nbjOx6aJyBQ"
+          }
+        ],
+        "channel_description": "\"Elite Content Creators 🌽⭐️Experiences in The Internet Industry,🎙 along with lifestyle & dating, and everything in between.\"\n\nNew AFTER HOURS SHOWS EVERY Friday / AND New Video Clips And Shorts  EVERYDAY \n\nWelcome to BBC PODCAST our goal is to acknowledge Careers of Elite Content Creators From all Sides Of The Internet FOR 2026\nMERCH GANG- www.bbcpodcast.bigcartel.com | www.bbc909.com \n\nEmail for inquires BBCPODKAST@gmail.com\n\n\n\nInstagram - bbcpodcast909\nTiktok- bbcpodcast909 ",
+        "latest_video_at": "2026-12-24T02:00:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCXPU2lXH4nGvYkBxjtDSAtw",
+      "external_id": "UCXPU2lXH4nGvYkBxjtDSAtw",
+      "name": "Riggle's Picks",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCXPU2lXH4nGvYkBxjtDSAtw",
+      "discovered_on": "2026-12-24",
+      "score": 65.15,
+      "metrics": {
+        "subscribers": 12900,
+        "total_views": 4655371,
+        "video_count": 620,
+        "avg_views_per_video": 7508.66,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "pvPflBIjwYE",
+            "title": "The Peptide King: Trevor Kruder | Riggle&#39;s Picks Ep. 153",
+            "description": "Rob and Darren sit down with Trevor Kruder, the peptide king (@TrevorKruder ) to explore the growing world of peptides, their ...",
+            "published_at": "2026-12-23T14:00:25Z",
+            "url": "https://www.youtube.com/watch?v=pvPflBIjwYE"
+          }
+        ],
+        "channel_description": "Welcome to the new “Riggle’s Picks” podcast! On each half-hour episode, my new co-host, Darren Leader and I will humorously discuss topics of the day, personal growth or lack thereof and we’ll be interviewing fascinating guests from all walks of life. \n\nJoin us for the fun!\n",
+        "latest_video_at": "2026-12-23T14:00:25Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCJ9wfEDgPFNQ3Lnrg-u0vCg",
+      "external_id": "UCJ9wfEDgPFNQ3Lnrg-u0vCg",
+      "name": "Grand Rounds in Urology",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCJ9wfEDgPFNQ3Lnrg-u0vCg",
+      "discovered_on": "2026-12-24",
+      "score": 64.58,
+      "metrics": {
+        "subscribers": 26400,
+        "total_views": 5107403,
+        "video_count": 2410,
+        "avg_views_per_video": 2119.25,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "flekwnDaqFY",
+            "title": "Treatment of Men&#39;s Health Conditions: Peptides and Reproductive Medicine with Larry I. Lipshultz, MD",
+            "description": "In this presentation from the 30th Annual Innovations in Urologic Practice, Larry I. Lipshultz, MD, Professor of Urology and Chief, ...",
+            "published_at": "2026-12-23T17:44:06Z",
+            "url": "https://www.youtube.com/watch?v=flekwnDaqFY"
+          }
+        ],
+        "channel_description": "Grand Rounds in Urology™ (GRU) is a professional education organization with the mission of providing best practice and leading edge knowledge for the treatment of urologic disease.\n\nVisit our website for more exclusive content:\nhttps://www.grandroundsinurology.com",
+        "latest_video_at": "2026-12-23T17:44:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCMcJ3nhKoWcePMAT0xWznWA",
+      "external_id": "UCMcJ3nhKoWcePMAT0xWznWA",
+      "name": "CED Mindset Archive",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCMcJ3nhKoWcePMAT0xWznWA",
+      "discovered_on": "2026-12-24",
+      "score": 63.72,
+      "metrics": {
+        "subscribers": 5200,
+        "total_views": 304941,
+        "video_count": 22,
+        "avg_views_per_video": 13860.95,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "9T2FcI0FumY",
+            "title": "PEPTIDES EXPLAINED: Dr Alex Tatem&#39;s Full Guide - Steven Bartlett",
+            "description": "Physician and peptide expert Dr. Alex Tatem joins Steven Bartlett to break down peptides explained in a clear, practical ...",
+            "published_at": "2026-12-23T23:00:16Z",
+            "url": "https://www.youtube.com/watch?v=9T2FcI0FumY"
+          }
+        ],
+        "channel_description": "Welcome to CEO Mindset Archive, your ultimate digital library dedicated to the most impactful insights, raw conversations, and life-changing lessons from The Diary Of A CEO hosted by Steven Bartlett.\n\nHere, we curate and archive the highest-value moments featuring world-class entrepreneurs, neuroscientists, psychologists, and industry leaders. Whether you are looking to master business strategy, optimize your mental health, build unstoppable discipline, or unlock peak financial success, our daily highlights deliver actionable wisdom straight to your feed.\n\nSubscribe to CEO Mindset Archive and join a global community of ambitious thinkers leveling up every single day.\nDisclaimer: This is an independent fan-curated archive and is not officially affiliated with Steven Bartlett or The Diary Of A CEO. All credit belongs to the original creators.\n#CEOMindset #StevenBartlett #TheDiaryOfACEO #DOAC #BusinessMindset #Entrepreneurship #SelfImprovement #SuccessHabits #PodcastClips #WealthCreation\n",
+        "latest_video_at": "2026-12-23T23:00:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCvFjmm07ax1YrrFCiWkNAMg",
       "external_id": "UCvFjmm07ax1YrrFCiWkNAMg",
