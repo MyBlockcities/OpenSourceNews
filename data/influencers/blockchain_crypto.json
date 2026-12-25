@@ -2,19 +2,62 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "blockchain_crypto",
   "topic_label": "Blockchain and Crypto",
-  "updated_at": "2026-12-24T10:28:37Z",
-  "new_this_run": 2,
-  "total_influencers": 1021,
+  "updated_at": "2026-12-25T10:24:49Z",
+  "new_this_run": 1,
+  "total_influencers": 1022,
   "run_summary": {
-    "run_started_at": "2026-12-24T10:28:25Z",
-    "candidate_count": 26,
-    "existing_count": 1019,
-    "selected_new_count": 2,
+    "run_started_at": "2026-12-25T10:24:37Z",
+    "candidate_count": 25,
+    "existing_count": 1021,
+    "selected_new_count": 1,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCEALkfpMmmWQkGXWhRUmslA",
+      "external_id": "UCEALkfpMmmWQkGXWhRUmslA",
+      "name": "Good Evening Crypto ",
+      "platform": "youtube",
+      "topic_key": "blockchain_crypto",
+      "topic_label": "Blockchain and Crypto",
+      "primary_url": "https://www.youtube.com/channel/UCEALkfpMmmWQkGXWhRUmslA",
+      "discovered_on": "2026-12-25",
+      "score": 71.41,
+      "metrics": {
+        "subscribers": 53800,
+        "total_views": 14563317,
+        "video_count": 803,
+        "avg_views_per_video": 18136.14,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "crypto regulation"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "crypto regulation",
+            "video_id": "LZUjKCReqW0",
+            "title": "How Washington Uses Hollywood to Push New Tech Laws And What It Could Mean for Crypto... #politics",
+            "description": "When actor Timothée Chalamet called for strict AI guardrails—and Senate leadership quickly echoed the message—crypto ...",
+            "published_at": "2026-12-24T14:00:22Z",
+            "url": "https://www.youtube.com/watch?v=LZUjKCReqW0"
+          }
+        ],
+        "channel_description": "Welcome To Good Evening Crypto! \n\nWhere we bring you the most relevant and impactful crypto related topics, from your 2 favorite crypto journalists / personalities -- Johnny Krypto & Abs! \n",
+        "latest_video_at": "2026-12-24T14:00:22Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCKMSHSU9AynwYHNpfMU4O0g",
       "external_id": "UCKMSHSU9AynwYHNpfMU4O0g",

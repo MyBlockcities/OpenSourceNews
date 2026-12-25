@@ -2,19 +2,451 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-24T10:28:32Z",
-  "new_this_run": 7,
-  "total_influencers": 1565,
+  "updated_at": "2026-12-25T10:24:45Z",
+  "new_this_run": 10,
+  "total_influencers": 1575,
   "run_summary": {
-    "run_started_at": "2026-12-24T10:28:25Z",
-    "candidate_count": 17,
-    "existing_count": 1558,
-    "selected_new_count": 7,
+    "run_started_at": "2026-12-25T10:24:37Z",
+    "candidate_count": 23,
+    "existing_count": 1565,
+    "selected_new_count": 10,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC6OqQLL6gZnNSU3YigW7o5g",
+      "external_id": "UC6OqQLL6gZnNSU3YigW7o5g",
+      "name": "Movimiento Anti Milei",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC6OqQLL6gZnNSU3YigW7o5g",
+      "discovered_on": "2026-12-25",
+      "score": 74.08,
+      "metrics": {
+        "subscribers": 49400,
+        "total_views": 25966920,
+        "video_count": 2346,
+        "avg_views_per_video": 11068.59,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@OficinaAntiMilei"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "RpSr4UgqqIs",
+            "title": "¡NANCY PAZOS DENUNCIÓ PENALMENTE A JAVIER MILEI POR CENSURA!",
+            "description": "Mas videos en: https://www.youtube.com/@OficinaAntiMilei #milei #mileipresidente #libra #coimas #koimas #koimera #coimera.",
+            "published_at": "2026-12-23T16:55:03Z",
+            "url": "https://www.youtube.com/watch?v=RpSr4UgqqIs"
+          }
+        ],
+        "channel_description": "En este canal nucleamos a todos aquellos que estén hartos del fenómeno Milei como concepción de la política. \nEste canal no está afiliado a ninguna organización oficial.\n",
+        "latest_video_at": "2026-12-23T16:55:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCO9GUoLUa4bzb41vcrzX8BA",
+      "external_id": "UCO9GUoLUa4bzb41vcrzX8BA",
+      "name": "Mark's Cosmic Adventures",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCO9GUoLUa4bzb41vcrzX8BA",
+      "discovered_on": "2026-12-25",
+      "score": 72.38,
+      "metrics": {
+        "subscribers": 90200,
+        "total_views": 17872746,
+        "video_count": 820,
+        "avg_views_per_video": 21796.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "2aI2peYO_F4",
+            "title": "Crazy Astrology, John Dee &amp; The Takedown of the Saturnic Network with George H Lewis",
+            "description": "Me and George H Lewis get stuck into my favourite subject: John Dee, and how we need to understand him to understand what ...",
+            "published_at": "2026-12-23T19:47:58Z",
+            "url": "https://www.youtube.com/watch?v=2aI2peYO_F4"
+          }
+        ],
+        "channel_description": "The YT home of The Mark Attwood Show: Adventures in a Cosmic Suit.",
+        "latest_video_at": "2026-12-23T19:47:58Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCN_fqUm92uifzkR1ud7vATw",
+      "external_id": "UCN_fqUm92uifzkR1ud7vATw",
+      "name": "DDGeopolitics",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCN_fqUm92uifzkR1ud7vATw",
+      "discovered_on": "2026-12-25",
+      "score": 68.5,
+      "metrics": {
+        "subscribers": 53300,
+        "total_views": 4767122,
+        "video_count": 625,
+        "avg_views_per_video": 7627.4,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "ja78H0K6wy8",
+            "title": "American Journalist SURVIVES Ukrainian DRONE: Live with Jamarl Thomas",
+            "description": "Help us keep this coverage alive: ko-fi.com/ddgeo | Become a Member on YouTube American independent journalist and political ...",
+            "published_at": "2026-12-23T18:26:38Z",
+            "url": "https://www.youtube.com/watch?v=ja78H0K6wy8"
+          }
+        ],
+        "channel_description": "DD Geopolitics\nCrushing Western propaganda. Fueling global consciousness.\n\nThe world is shifting rapidly. Only through education, class consciousness, and historical clarity can we navigate the decline of Western hegemony and the rise of a multipolar world led by the Global South.\n\nDD Geopolitics was born out of necessity, an urgent counter to the lies, censorship, and imperial narratives dominating Western media. What began as a Telegram collaboration has grown into a global cooperative of journalists, analysts, streamers, and dissidents committed to exposing empire and elevating alternative voices.\n\nWe feature regular contributors from Palestine, Russia, China, Serbia, the U.S., Yemen, and beyond—amplifying the perspectives silenced by mainstream platforms and building solidarity across borders.\n\nSubscribe for weekly shows, field reporting, investigative threads, and radical analysis you won’t hear anywhere else.\n\n344a7042-b7bf-4568-8060-1dfba8e00a1c\n",
+        "latest_video_at": "2026-12-23T18:26:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCKNT5nrVgFst48AXQAFuH1Q",
+      "external_id": "UCKNT5nrVgFst48AXQAFuH1Q",
+      "name": "infoLibre",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCKNT5nrVgFst48AXQAFuH1Q",
+      "discovered_on": "2026-12-25",
+      "score": 67.02,
+      "metrics": {
+        "subscribers": 46100,
+        "total_views": 14960607,
+        "video_count": 3159,
+        "avg_views_per_video": 4735.87,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "F8HntRNoL0Q",
+            "title": "Los docentes siguen en pie pese a la censura: “Es una caza de brujas”",
+            "description": "Más de dos meses después, los profesores siguen en las calles. ¿Cuáles son las condiciones de censura a las que se enfrentan ...",
+            "published_at": "2026-12-23T17:30:22Z",
+            "url": "https://www.youtube.com/watch?v=F8HntRNoL0Q"
+          }
+        ],
+        "channel_description": "[ Somos resistencia ]",
+        "latest_video_at": "2026-12-23T17:30:22Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCJjvG_wVfNSgrJkTJuP78gQ",
+      "external_id": "UCJjvG_wVfNSgrJkTJuP78gQ",
+      "name": "Hearing Crystal Clear",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCJjvG_wVfNSgrJkTJuP78gQ",
+      "discovered_on": "2026-12-25",
+      "score": 63.87,
+      "metrics": {
+        "subscribers": 19800,
+        "total_views": 1445991,
+        "video_count": 633,
+        "avg_views_per_video": 2284.35,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "vokSY1ZqFTQ",
+            "title": "The People’s Newsroom | Real News. Real Receipts. Powered by YOU! #WCMN #shorts",
+            "description": "Welcome to What Cho Meme News — The People's Newsroom! Independent journalism. Investigations. Government Watch.",
+            "published_at": "2026-12-25T07:33:52Z",
+            "url": "https://www.youtube.com/watch?v=vokSY1ZqFTQ"
+          }
+        ],
+        "channel_description": "When the world breaks, we break the news. ",
+        "latest_video_at": "2026-12-25T07:33:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCks_xUIpJtDDeQh5I_tjKaw",
+      "external_id": "UCks_xUIpJtDDeQh5I_tjKaw",
+      "name": "The Empiricist Network 🩳 ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCks_xUIpJtDDeQh5I_tjKaw",
+      "discovered_on": "2026-12-25",
+      "score": 62.29,
+      "metrics": {
+        "subscribers": 11900,
+        "total_views": 363016,
+        "video_count": 102,
+        "avg_views_per_video": 3558.98,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "tuKTcZuYWqc",
+            "title": "Jacky Liang: A perspective on media framing",
+            "description": "So called “black” people are the only group it's acceptable to collectively demonize regarding crime…Why is that? Original ...",
+            "published_at": "2026-12-23T23:07:16Z",
+            "url": "https://www.youtube.com/watch?v=tuKTcZuYWqc"
+          }
+        ],
+        "channel_description": "It's Ten at 10, your daily dose of Zen without all the “performative wokeness”. No partisan politics here, we don’t snooze on the news.",
+        "latest_video_at": "2026-12-23T23:07:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCk3KzNPVExzeG3RSLpcrLVw",
+      "external_id": "UCk3KzNPVExzeG3RSLpcrLVw",
+      "name": "Dr. Shekhar A Pawar: Cybersecurity Strategies",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCk3KzNPVExzeG3RSLpcrLVw",
+      "discovered_on": "2026-12-25",
+      "score": 56.58,
+      "metrics": {
+        "subscribers": 7950,
+        "total_views": 221214,
+        "video_count": 491,
+        "avg_views_per_video": 450.54,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "m5OvTvlIJaA",
+            "title": "Digital Censorship और Personality Rights क्यों हैं ज़रूरी? | जानिए आपके Digital Rights",
+            "description": "Digital Censorship और Personality Rights क्यों हैं ज़रूरी? | जानिए आपके Digital Rights | ft. Dr. Shekhar ...",
+            "published_at": "2026-12-23T17:41:07Z",
+            "url": "https://www.youtube.com/watch?v=m5OvTvlIJaA"
+          }
+        ],
+        "channel_description": "Dr. Shekhar A Pawar is the Founder & CEO of SecureClaw Inc., USA and SecureClaw IT and Cybersecurity Pvt. Ltd. which is into business of Cyber Security Services, Software, and Teleservices. \nDr. Pawar has completed doctorate in the topic of Cybersecurity domain from SSBM Geneva, Switzerland. He has been working as lead security auditor since few years for his clients. He is Microsoft Certified Professional and Certified Blockchain Developer as well. He is Certified Ethical Hacker (C|EH), Computer Hacking Forensic Investigator (CHFI), Certified Information Systems Auditor (CISA), ISO 27001 Lead Auditor, PCI DSS Implementer, Certified HIPAA Compliance Professional, and Sarbanes Oxley (SOX) Certified Professional, and Diploma in Cyber Law. Dr. Pawar has been featured in various programs on TV channels such as CNN News 18,  ET NOW, CNBC Awaaz, NDTV Marathi, Zee Business, etc. He is also regularly spreading cybersecurity awareness on Radio Mumbai and Bangalore Big FM 92.7.\n\n",
+        "latest_video_at": "2026-12-23T17:41:07Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCk_5y2RXwQ1rcE-UuSd2r0Q",
+      "external_id": "UCk_5y2RXwQ1rcE-UuSd2r0Q",
+      "name": "Talk Truth",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCk_5y2RXwQ1rcE-UuSd2r0Q",
+      "discovered_on": "2026-12-25",
+      "score": 54.71,
+      "metrics": {
+        "subscribers": 3250,
+        "total_views": 201289,
+        "video_count": 479,
+        "avg_views_per_video": 420.23,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "GOPhNDnr3b8",
+            "title": "From Inside Alberta Politics to Independent Media",
+            "description": "Talk Truth 12.24.26 - Sarah Watson | In this special Christmas Eve episode, Corri and Allan introduce Sarah Watson, Talk Truth's ...",
+            "published_at": "2026-12-24T14:30:20Z",
+            "url": "https://www.youtube.com/watch?v=GOPhNDnr3b8"
+          }
+        ],
+        "channel_description": "Talk Truth is a nationally broadcast Canadian television program hosted by Allan and Corri Hunsperger. The show brings together courageous voices—from professionals to everyday citizens—to challenge cultural narratives shaped by censorship, misinformation, and corruption. With honest conversations rooted in faith and biblical values, Talk Truth strives to inform viewers and encourage critical thinking. The program airs Monday through Friday on Daystar Canada and is available online at GoTalkTruth.com and social media platforms. More information can be found online at GoTalkTruth.com.",
+        "latest_video_at": "2026-12-24T14:30:20Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC2nBA4UQFps8D9DoY5iz4Dg",
+      "external_id": "UC2nBA4UQFps8D9DoY5iz4Dg",
+      "name": "SurAjans",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC2nBA4UQFps8D9DoY5iz4Dg",
+      "discovered_on": "2026-12-25",
+      "score": 54.7,
+      "metrics": {
+        "subscribers": 2080,
+        "total_views": 599201,
+        "video_count": 483,
+        "avg_views_per_video": 1240.58,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "UYwW53JL-dk",
+            "title": "Dijital sansür kıskacı",
+            "description": "Haber : Şeniz Eken Özgür ve muhalif basına erişim engelleri artık tekil haberlerle sınırlı değil; siteler ve sosyal medya hesapları ...",
+            "published_at": "2026-12-23T19:59:57Z",
+            "url": "https://www.youtube.com/watch?v=UYwW53JL-dk"
+          }
+        ],
+        "channel_description": "Sur Ajans dijital yayın hayatına 02/02/2022 tarihinde başladı. Her başlangıç gibi surajans.com sitesinin de bir hikayesi var.\n\nElbette hayatta hiçbir şey nedensiz değildir. Sur Ajans sitesini var eden nesnel ve öznel koşulları enine boyuna başlarken yazısında irdelemeyeceğiz kuşkusuz ama ana hatlarıyla da olsa okuru bilgilendirmek için meselenin özünü esasını aktarmış olalım.\n\nSur Ajans yakın zamanda çeşitli yayın organlarında işsiz kalan gazetecilerin gazetecilik faaliyetlerini sürdürme iradelerinin bir sonucudur. Evet, gazete patronlarının kış ortasında işsiz bıraktığı birkaç basın emekçisinin, gazetecilik mesleğini sürdürebilmeleri için var edilen dijital bir mecranın adıdır Sur Ajans.\nEvet, işsiz de kalsak gazeteciyiz ve mesleğimize sahip çıkmak adına karınca kararınca imkanlarımızı bir araya getirerek habercilikte yeni bir dijital mecrayı var etmenin çabasındayız.\n",
+        "latest_video_at": "2026-12-23T19:59:57Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC5MFLDzs7w-KVMp-0RZYcRg",
+      "external_id": "UC5MFLDzs7w-KVMp-0RZYcRg",
+      "name": "Newsreel",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC5MFLDzs7w-KVMp-0RZYcRg",
+      "discovered_on": "2026-12-25",
+      "score": 52.37,
+      "metrics": {
+        "subscribers": 2860,
+        "total_views": 4250903,
+        "video_count": 24891,
+        "avg_views_per_video": 170.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "62RMQCaHTgw",
+            "title": "Countries Block Access to &#39;Tyrant of the Year&#39; List 🌍",
+            "description": "Index on Censorship faces backlash after naming Vietnam's president and Turkey's justice minister as tyrants. Both countries have ...",
+            "published_at": "2026-12-24T18:57:41Z",
+            "url": "https://www.youtube.com/watch?v=62RMQCaHTgw"
+          }
+        ],
+        "channel_description": "Breaking stories from around the world, cut into fast, video-first briefs you\ncan actually keep up with. World, tech, sports, business, entertainment —\nsourced from the outlets you already trust, delivered before the scroll.\n\n▸ New briefs every day\n▸ ~30 seconds each — the story, the facts, the why\n▸ No filler, no hot takes, no doomscroll\n\nBriefs are produced with AI from publicly reported news; sources credited on newsreel.video \n\n\nBusiness & press: edeoleo@gmail.com\n",
+        "latest_video_at": "2026-12-24T18:57:41Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCB-qo7KffgImZXIBImIuWSQ",
       "external_id": "UCB-qo7KffgImZXIBImIuWSQ",

@@ -2,19 +2,64 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-24T10:28:40Z",
-  "new_this_run": 4,
-  "total_influencers": 781,
+  "updated_at": "2026-12-25T10:24:52Z",
+  "new_this_run": 1,
+  "total_influencers": 782,
   "run_summary": {
-    "run_started_at": "2026-12-24T10:28:25Z",
+    "run_started_at": "2026-12-25T10:24:37Z",
     "candidate_count": 9,
-    "existing_count": 777,
-    "selected_new_count": 4,
+    "existing_count": 781,
+    "selected_new_count": 1,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCP_in7BO29WOu8TWjGi8AFg",
+      "external_id": "UCP_in7BO29WOu8TWjGi8AFg",
+      "name": "Acervo+",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCP_in7BO29WOu8TWjGi8AFg",
+      "discovered_on": "2026-12-25",
+      "score": 53.15,
+      "metrics": {
+        "subscribers": 2130,
+        "total_views": 408488,
+        "video_count": 1104,
+        "avg_views_per_video": 370.01,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "r1o2Xk2dpgI",
+            "title": "Agonistas do receptor de GLP-1 no tratamento da endometriose",
+            "description": "Objetivo: Analisar os fundamentos biológicos e as evidências disponíveis sobre o uso de agonistas do receptor do peptídeo ...",
+            "published_at": "2026-12-24T21:00:44Z",
+            "url": "https://www.youtube.com/watch?v=r1o2Xk2dpgI"
+          }
+        ],
+        "channel_description": "Base indexadora de dados científicos",
+        "latest_video_at": "2026-12-24T21:00:44Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCJ7FQUUjYdwzIAbW-ZjBwZQ",
       "external_id": "UCJ7FQUUjYdwzIAbW-ZjBwZQ",
