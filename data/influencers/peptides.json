@@ -2,19 +2,109 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-25T10:24:52Z",
-  "new_this_run": 1,
-  "total_influencers": 782,
+  "updated_at": "2026-12-26T10:25:10Z",
+  "new_this_run": 2,
+  "total_influencers": 784,
   "run_summary": {
-    "run_started_at": "2026-12-25T10:24:37Z",
-    "candidate_count": 9,
-    "existing_count": 781,
-    "selected_new_count": 1,
+    "run_started_at": "2026-12-26T10:24:55Z",
+    "candidate_count": 11,
+    "existing_count": 782,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCnWWSZbe0inxyFQz-Ep8ZMg",
+      "external_id": "UCnWWSZbe0inxyFQz-Ep8ZMg",
+      "name": "Timothy Haireth",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCnWWSZbe0inxyFQz-Ep8ZMg",
+      "discovered_on": "2026-12-26",
+      "score": 64.04,
+      "metrics": {
+        "subscribers": 11300,
+        "total_views": 8936071,
+        "video_count": 1648,
+        "avg_views_per_video": 5422.37,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "AVme4YITSfU",
+            "title": "Peptide Reconstitution for Beginners (Step by Step)",
+            "description": "Get a surgery plan from me: https://go.timhaireth.com/t7bkzdua Start here to improve your appearance with my school, Total ...",
+            "published_at": "2026-12-25T19:00:33Z",
+            "url": "https://www.youtube.com/watch?v=AVme4YITSfU"
+          }
+        ],
+        "channel_description": "11 surgeries. 6 years in the game. Thousands of products and experiments tried. Thousands of people coached and talked to along the way.\n\nThis channel is where I share what actually made a difference, what wasn’t worth it, and what I wish I’d known before trying it.\n\nIf the answer is weird, expensive, extreme, or unpopular, I’m still going to talk about it.\n\nI’ve also started 10 different brands and have done 7 figures in e-commerce. I occasionally the lessons behind that too the business principles, mistakes, and experiences that have shaped my life.\n\nMy mission: Teach you the stuff I had to learn alone, so you don’t have to learn everything alone like I had to\n\nExpect honest breakdowns, personal experiments, and stories from taking this stuff way too far.\n\nStill experimenting.\n\nFollow along.",
+        "latest_video_at": "2026-12-25T19:00:33Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCmholC48MqRC50UffIZOMOQ",
+      "external_id": "UCmholC48MqRC50UffIZOMOQ",
+      "name": "Nathalie Niddam",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCmholC48MqRC50UffIZOMOQ",
+      "discovered_on": "2026-12-26",
+      "score": 63.46,
+      "metrics": {
+        "subscribers": 23900,
+        "total_views": 1171096,
+        "video_count": 805,
+        "avg_views_per_video": 1454.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "XEEMfma0boo",
+            "title": "The Real Story on Peptide Bioregulators: Science, Safety, &amp; More! | Dr. Svetlana Trofimova | Ep #502",
+            "description": "About This Episode: What if the secret to healthier aging lies in regulating your cells rather than stimulating them? In this episode ...",
+            "published_at": "2026-12-25T10:28:44Z",
+            "url": "https://www.youtube.com/watch?v=XEEMfma0boo"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-25T10:28:44Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCP_in7BO29WOu8TWjGi8AFg",
       "external_id": "UCP_in7BO29WOu8TWjGi8AFg",

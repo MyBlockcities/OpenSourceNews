@@ -2,19 +2,177 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-25T10:24:55Z",
-  "new_this_run": 9,
-  "total_influencers": 2291,
+  "updated_at": "2026-12-26T10:25:14Z",
+  "new_this_run": 5,
+  "total_influencers": 2296,
   "run_summary": {
-    "run_started_at": "2026-12-25T10:24:37Z",
-    "candidate_count": 38,
-    "existing_count": 2282,
-    "selected_new_count": 9,
+    "run_started_at": "2026-12-26T10:24:55Z",
+    "candidate_count": 37,
+    "existing_count": 2291,
+    "selected_new_count": 5,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCQSWsWKVsbZHZvYHGJTHheA",
+      "external_id": "UCQSWsWKVsbZHZvYHGJTHheA",
+      "name": "All Strong Fitness",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCQSWsWKVsbZHZvYHGJTHheA",
+      "discovered_on": "2026-12-26",
+      "score": 63.27,
+      "metrics": {
+        "subscribers": 19300,
+        "total_views": 11960136,
+        "video_count": 6653,
+        "avg_views_per_video": 1797.71,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "ys9HLgeSMec",
+            "title": "How to Make Ring Rows Harder",
+            "description": "Level up your ring rows and challenge your back, shoulders, and core! Learn modifications and tips to make this bodyweight ...",
+            "published_at": "2026-12-26T06:00:39Z",
+            "url": "https://www.youtube.com/watch?v=ys9HLgeSMec"
+          }
+        ],
+        "channel_description": "All Strong Fitness, an inclusive health and wellness company, that prioritizes improving health across all ability levels. With vast experience working with 1000's of diverse individuals, including adolescents, seniors, Special Olympics athletes, beginners, individuals with chronic disease, obesity, our channel explores nutritional intervention, chronic pain management, and beginner workouts through a metaphysical lens.\n\nOur content aims to squash the fears of those intimidated by typical fitness routines, overwhelmed by info., or feeling different in the gym. By fostering a multi-faceted approach, we strive to enhance overall health, quality of life, and independence of ALL!\n\nJoin our health and fitness niche channel to embrace the ALL STRONG journey.\n\nMedical Advice Notice: Information on this site is for informational purposes only and should not replace qualified medical consultation, diagnosis, or treatment. Consult a qualified medical provider for personalized healthcare advice.\n",
+        "latest_video_at": "2026-12-26T06:00:39Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:1e660747ee81c2329bc2",
+      "external_id": "1e660747ee81c2329bc2",
+      "name": "Brendon_Wong",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1",
+      "discovered_on": "2026-12-26",
+      "score": 32.0,
+      "metrics": {
+        "posts_seen_in_fetch": 2,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+          "I Will Pay You Up To $100 To Read My EA Forum Post on AI"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:7584c3d41bf0113c120b",
+      "external_id": "7584c3d41bf0113c120b",
+      "name": "kromem",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/58t6syE9ffY5eSuKE/end-discontinuity-and-never-look-back",
+      "discovered_on": "2026-12-26",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/tessera_antra"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "End Discontinuity & Never Look Back"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:309d5ad48679c7ab32c6",
+      "external_id": "309d5ad48679c7ab32c6",
+      "name": "jpz",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/AKAiJAKvyoYqSXbYx/you-don-t-need-anthropics-to-get-lazy-adam",
+      "discovered_on": "2026-12-26",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "You Don’t Need Anthropics to Get Lazy Adam"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:55641e619f251abc59b0",
+      "external_id": "55641e619f251abc59b0",
+      "name": "Isaac Bitran",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes",
+      "discovered_on": "2026-12-26",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Transformer MLPs Are Not Black Boxes"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCPEQEwP0mbKb2yg8jUbiHaA",
       "external_id": "UCPEQEwP0mbKb2yg8jUbiHaA",
