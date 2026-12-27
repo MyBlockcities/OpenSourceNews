@@ -2,19 +2,107 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2026-12-26T10:25:14Z",
-  "new_this_run": 5,
-  "total_influencers": 2296,
+  "updated_at": "2026-12-27T10:25:17Z",
+  "new_this_run": 3,
+  "total_influencers": 2299,
   "run_summary": {
-    "run_started_at": "2026-12-26T10:24:55Z",
-    "candidate_count": 37,
-    "existing_count": 2291,
-    "selected_new_count": 5,
+    "run_started_at": "2026-12-27T10:24:59Z",
+    "candidate_count": 35,
+    "existing_count": 2296,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "rss_author:8d37c6d7cbe6a67f1d4a",
+      "external_id": "8d37c6d7cbe6a67f1d4a",
+      "name": "Hugo Lyons Keenan",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/ho4uzav4MJ7MnMbGn/a-misaligned-claude-could-already-materially-affect-safety",
+      "discovered_on": "2026-12-27",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/ClaudeDevs"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "A misaligned Claude could already materially affect safety research"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:e0b20767cc07aa68249a",
+      "external_id": "e0b20767cc07aa68249a",
+      "name": "AI Safety Poland",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates",
+      "discovered_on": "2026-12-27",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@AISafetyPL"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "AI Safety Poland End of 2026 Updates"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
+    {
+      "id": "rss_author:37453014b54f44eee096",
+      "external_id": "37453014b54f44eee096",
+      "name": "kevinychou",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/vuMHrvp7kZJEiTLCM/narrative-is-all-we-need",
+      "discovered_on": "2026-12-27",
+      "score": 24.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {},
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Narrative Is All We Need"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCQSWsWKVsbZHZvYHGJTHheA",
       "external_id": "UCQSWsWKVsbZHZvYHGJTHheA",

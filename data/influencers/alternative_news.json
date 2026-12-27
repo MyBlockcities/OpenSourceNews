@@ -2,19 +2,363 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-26T10:25:03Z",
-  "new_this_run": 7,
-  "total_influencers": 1582,
+  "updated_at": "2026-12-27T10:25:06Z",
+  "new_this_run": 8,
+  "total_influencers": 1590,
   "run_summary": {
-    "run_started_at": "2026-12-26T10:24:55Z",
-    "candidate_count": 15,
-    "existing_count": 1575,
-    "selected_new_count": 7,
+    "run_started_at": "2026-12-27T10:24:59Z",
+    "candidate_count": 17,
+    "existing_count": 1582,
+    "selected_new_count": 8,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCG84FfCJbCBCnP1WABd7oJw",
+      "external_id": "UCG84FfCJbCBCnP1WABd7oJw",
+      "name": "Salem Nanba",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCG84FfCJbCBCnP1WABd7oJw",
+      "discovered_on": "2026-12-27",
+      "score": 71.27,
+      "metrics": {
+        "subscribers": 43800,
+        "total_views": 55174608,
+        "video_count": 2428,
+        "avg_views_per_video": 22724.3,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "CKym83qcvtQ",
+            "title": "Fake Journalists &amp; Paid Fake Anchors Exposed! 🤡 | More Dangerous Than Godi Media? | Tamil Political",
+            "description": "Fake Journalists & Paid Fake Anchors Exposed! | More Dangerous Than Godi Media? | Tamil Political Debate ...",
+            "published_at": "2026-12-27T04:15:19Z",
+            "url": "https://www.youtube.com/watch?v=CKym83qcvtQ"
+          }
+        ],
+        "channel_description": "Salem Nanba 🎬🔥\nUngaloda Real Voice Channel from Salem!\n\nInga neenga paakaporadhu:\n🎥 Movie Review – Honest & Mass Public Opinion\n🎤 Public Review – Theatre la irundhu direct reactions\n🗳️ Political Review – Straight forward analysis (No filter 🔥)\n📹 Vlog – Salem lifestyle, trending topics & real moments\n🎞️ Short Films & Shorts – Entertaining, viral & meaningful content\n\nNamma goal? 👉 Unbiased, raw & real content 💯\nNo fake hype… only public voice + reality!\n\n📍 Based in Salem | Tamil Nadu\n💥 Daily updates | Viral content guaranteed\n\n👉 Subscribe pannunga & join pannunga namma Salem Nanba Family ❤️🔥\nUngal support dhaan namma strength! \n#SalemNanba #TamilYoutube #MovieReviewTamil #PublicReview #PoliticalReview #TamilVlog #KollywoodReview #TamilShorts #Salem #TrendingTamil #ViralTamil #ThalapathyFans #TamilCinema #HonestReview #PeopleVoice \n",
+        "latest_video_at": "2026-12-27T04:15:19Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCUNC9avwhdyUOQBdAQWmZ5g",
+      "external_id": "UCUNC9avwhdyUOQBdAQWmZ5g",
+      "name": "The Arena with America First Legal",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCUNC9avwhdyUOQBdAQWmZ5g",
+      "discovered_on": "2026-12-27",
+      "score": 69.86,
+      "metrics": {
+        "subscribers": 48700,
+        "total_views": 3822558,
+        "video_count": 236,
+        "avg_views_per_video": 16197.28,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "xtK3Ca57YSw",
+            "title": "USAID Funding Censorship",
+            "description": "Every single division has to commit at least 20% of its resources to something that helps CENSOR the internet.” Mike Benz ...",
+            "published_at": "2026-12-25T14:08:52Z",
+            "url": "https://www.youtube.com/watch?v=xtK3Ca57YSw"
+          }
+        ],
+        "channel_description": "A weekly show featuring candid conversations, expert analysis, and exclusive interviews on the legal, cultural, and public policy issues shaping America.\n\nThe official podcast of America First Legal. \n\nSubscribe to not miss a moment of the action. \n",
+        "latest_video_at": "2026-12-25T14:08:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCVxXLNlL-iBJrjEbAgWY1fA",
+      "external_id": "UCVxXLNlL-iBJrjEbAgWY1fA",
+      "name": "TV 10 Gano Mazima",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCVxXLNlL-iBJrjEbAgWY1fA",
+      "discovered_on": "2026-12-27",
+      "score": 68.38,
+      "metrics": {
+        "subscribers": 68800,
+        "total_views": 9992703,
+        "video_count": 1982,
+        "avg_views_per_video": 5041.73,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "MOjPR4zdOZ8",
+            "title": "Museveni Tanasalawo Ani Amuddira Mu Bigere",
+            "description": "Description TV10 Gano Mazima is Uganda's home for fearless, independent journalism. We uncover the untold stories on the ...",
+            "published_at": "2026-12-26T06:00:09Z",
+            "url": "https://www.youtube.com/watch?v=MOjPR4zdOZ8"
+          }
+        ],
+        "channel_description": "TV10 Gano Mazima:\nis Uganda’s home for fearless, independent journalism. We uncover the untold stories on the issues that matter from hard-hitting politics and corruption exposés to land disputes and social justice.\nWhy follow us?\nInvestigations with Integrity: We dig deeper where others stop, using verified facts and on-the-ground reporting to hold power to account.\nA Voice for the Voiceless: We give a platform to communities and citizens whose stories are ignored by mainstream media.\nExpert + Practical Insight: Through our sister company, Mediation Concept Avenue “MECA”, we bring expert analysis and practical solutions on land matters, land grabbing, and dispute resolution.\nBalanced, Timely Coverage: Politics, economy, and social affairs we present diverse viewpoints without bias, so you can make informed decisions.\nWe don’t just report the news.Follow TV10 Gano Mazima — for the truth you won’t hear anywhere else.\n\n\n",
+        "latest_video_at": "2026-12-26T06:00:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCWCy2PRfqQZraiSCocX4Gyw",
+      "external_id": "UCWCy2PRfqQZraiSCocX4Gyw",
+      "name": "The Kelsi Sheren Perspective ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCWCy2PRfqQZraiSCocX4Gyw",
+      "discovered_on": "2026-12-27",
+      "score": 63.85,
+      "metrics": {
+        "subscribers": 49400,
+        "total_views": 2176002,
+        "video_count": 2180,
+        "avg_views_per_video": 998.17,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "Xu6IJ6SL8DE",
+            "title": "Bill C-9 isn&#39;t about safety. Look at the UK: 30 arrests a day",
+            "description": "Bill C-9 is sold as compassion and safety, but it's anything but that. Look at what happened in the UK: 12000 people arrested for ...",
+            "published_at": "2026-12-25T19:00:38Z",
+            "url": "https://www.youtube.com/watch?v=Xu6IJ6SL8DE"
+          }
+        ],
+        "channel_description": "The Kelsi Sheren Perspective \nCombat veteran and best selling author Kelsi Sheren delivers the unfiltered truth the legacy media ignores. From the MAiD crisis across the world to national security and the daily decisions of your government Kelsi bring's you common-sense commentary on the front lines of Canada, the United States and the world. \nStop watching the news—start getting the briefing.\n\nSubscribe for daily reactions and investigative deep dives in MAiD.",
+        "latest_video_at": "2026-12-25T19:00:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCE7gptxDB8Yz9hdz-hI4AmA",
+      "external_id": "UCE7gptxDB8Yz9hdz-hI4AmA",
+      "name": "Grupo Midia BRASIL",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCE7gptxDB8Yz9hdz-hI4AmA",
+      "discovered_on": "2026-12-27",
+      "score": 63.38,
+      "metrics": {
+        "subscribers": 4010,
+        "total_views": 14189296,
+        "video_count": 526,
+        "avg_views_per_video": 26975.85,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "geAaNjG3gIQ",
+            "title": "Marina: Justiça manda apagar 1.338 links do ex-noivo",
+            "description": "A Justiça de São Paulo mandou remover 1.338 links sobre Marina Ruy Barbosa e o ex-noivo Abdul Fares, em meio à disputa da ...",
+            "published_at": "2026-12-25T16:05:02Z",
+            "url": "https://www.youtube.com/watch?v=geAaNjG3gIQ"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-25T16:05:02Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC0Md-XJjWLRfZOapfo5Kvqg",
+      "external_id": "UC0Md-XJjWLRfZOapfo5Kvqg",
+      "name": "Kenya News Cast",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC0Md-XJjWLRfZOapfo5Kvqg",
+      "discovered_on": "2026-12-27",
+      "score": 63.35,
+      "metrics": {
+        "subscribers": 6770,
+        "total_views": 3181859,
+        "video_count": 394,
+        "avg_views_per_video": 8075.78,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "COaatJTBCzM",
+            "title": "🔴LIVE : Sifuna Leads Mega Linda Mwanainchi Rally in Kakamega County Shocking Atwoli &amp; Ruto&#39;s Govt",
+            "description": "KENYA NEWS CAST | LIVE Welcome to Kenya News Cast LIVE, your independent news and information platform bringing you ...",
+            "published_at": "2026-12-27T08:36:38Z",
+            "url": "https://www.youtube.com/watch?v=COaatJTBCzM"
+          }
+        ],
+        "channel_description": "Kenya News Cast is Your New Best Political Channel that covers Kenyan Political news updates, Breaking news updates, Social news , Election News Updates, Live streaming, Documentaries and Analysed political scenes..\nwe bring you balanced, unbiased, political News to you without favor..\n\n#kenyaNews #Kenyapolitics #Newstoday\n\nThis channel is run by hired Journalist and media enthusiast who are professionally delivering their work on daily basis \n\nfor more information you can contact us and follow us on the links below on bio",
+        "latest_video_at": "2026-12-27T08:36:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCN0MA_jvJqGClo9uvbwm5Sg",
+      "external_id": "UCN0MA_jvJqGClo9uvbwm5Sg",
+      "name": "Maksim Ianchik",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCN0MA_jvJqGClo9uvbwm5Sg",
+      "discovered_on": "2026-12-27",
+      "score": 59.17,
+      "metrics": {
+        "subscribers": 3010,
+        "total_views": 3892012,
+        "video_count": 672,
+        "avg_views_per_video": 5791.68,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "ILg7wCtRO0I",
+            "title": "Михалков и Путин поспорили о цензуре в кино",
+            "description": "Никита Михалков на заседании Госсовета раскритиковал исключение строк Пушкина из школьного учебника.",
+            "published_at": "2026-12-25T16:30:29Z",
+            "url": "https://www.youtube.com/watch?v=ILg7wCtRO0I"
+          }
+        ],
+        "channel_description": "Я Максим Янчик. На этом канале делюсь своим мнением о новостях, политике и жизни в России. Обсуждаю события, заявления политиков и то, как всё это отражается на обычных людях.\n\nНе считаю себя экспертом — мне интересно разбираться в происходящем, задавать вопросы и обсуждать их с вами. Хочу к Юре на интервью. \n\nПишите, что думаете. Не обязательно соглашаться, главное — уважать друг друга.\n",
+        "latest_video_at": "2026-12-25T16:30:29Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCznpSSktphvdROrtGIVzkw",
+      "external_id": "UCCznpSSktphvdROrtGIVzkw",
+      "name": "UBL TV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCCznpSSktphvdROrtGIVzkw",
+      "discovered_on": "2026-12-27",
+      "score": 55.63,
+      "metrics": {
+        "subscribers": 3880,
+        "total_views": 2590409,
+        "video_count": 3261,
+        "avg_views_per_video": 794.36,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "06V17hQKENc",
+            "title": "‘বর্ষসেরা স্বৈরাচার’ তালিকায় নরেন্দ্র মোদি || UBL TV",
+            "description": "'বর্ষসেরা স্বৈরাচার' তালিকায় নরেন্দ্র মোদি #IndexOnCensorship #NarendraModi ...",
+            "published_at": "2026-12-25T16:11:53Z",
+            "url": "https://www.youtube.com/watch?v=06V17hQKENc"
+          }
+        ],
+        "channel_description": "UBL TV is a news media and entertainment portal that promotes positivity for both the UK and Bangladesh. Our highly skilled and knowledgeable team is constantly searching for live stories, cultural roots, and national pride, bringing them directly to you.\n\nPlease like, subscribe, and share our channel!\n\n\nইউবিএল টিভি একটি সংবাদ মাধ্যম এবং বিনোদন পোর্টাল যা যুক্তরাজ্য এবং বাংলাদেশ উভয়ের জন্য ইতিবাচকতা প্রচার করে। আমাদের অত্যন্ত দক্ষ এবং জ্ঞানী দলের সদস্যরা প্রতিনিয়ত লাইভ গল্প, সংস্কৃতির শিকড় এবং জাতীয় গর্ব অনুসন্ধান করে তা আপনাদের সামনে তুলে ধরে।\n\nদয়া করে আমাদের চ্যানেলটি লাইক করুন, সাবস্ক্রাইব করুন এবং শেয়ার করুন!\n\n#Ubltv #UBLTV #News #UpdatedNews #BreakingNews #UK #Bangladesh #TopNews #Entertainment\n\nUBL TV, UBLTV, ubl tv, ubltv, Ubl tv, Ubl Tv, U B L T V, u b l t v, ইউবিএল টিভি, ইউবিএলটিভি, UBL, ubl\n",
+        "latest_video_at": "2026-12-25T16:11:53Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UC_5M90ICx0JooaMnLbLLRWw",
       "external_id": "UC_5M90ICx0JooaMnLbLLRWw",
