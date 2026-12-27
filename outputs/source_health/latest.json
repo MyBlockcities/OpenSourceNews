@@ -6,9 +6,9 @@
   "failed_sources": 3,
   "stale_sources": [
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom",
     "https://rss.arxiv.org/rss/cs.AI",
-    "https://www.blockchainappfactory.com/blog/feed/",
-    "solana"
+    "https://www.blockchainappfactory.com/blog/feed/"
   ],
   "failures": [
     {
@@ -75,7 +75,7 @@
     "UCuV9EB4I9L-xmRoaXd8tmuA": "ok",
     "UCbLhGKVY-bJPcawebgtNfbw": "ok",
     "UC9AdQPUe4BdVJ8M9X7wxHUA": "ok",
-    "solana": "empty",
+    "solana": "ok",
     "crypto funding": "ok",
     "blockchain funding": "ok",
     "web3": "ok",
@@ -133,7 +133,7 @@
     "https://github.blog/feed/": "ok",
     "https://reliefweb.int/updates/rss.xml": "ok",
     "https://www.gdacs.org/xml/rss.xml": "ok",
-    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom": "ok",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom": "empty",
     "https://news.un.org/feed/subscribe/en/news/all/rss.xml": "ok",
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss": "empty",
     "https://www.federalreserve.gov/feeds/press_all.xml": "ok",
@@ -151,7 +151,7 @@
     "https://www.theblackvault.com/casefiles/feed/": "ok",
     "https://thegrayzone.com/feed/": "ok"
   },
-  "report_date": "2026-12-26",
-  "generated_at": "2026-12-26T07:20:29Z",
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T07:20:14Z",
   "schema_version": "source_health.v1"
 }
