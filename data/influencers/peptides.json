@@ -2,19 +2,154 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-27T10:25:14Z",
-  "new_this_run": 1,
-  "total_influencers": 785,
+  "updated_at": "2026-12-28T10:25:29Z",
+  "new_this_run": 3,
+  "total_influencers": 788,
   "run_summary": {
-    "run_started_at": "2026-12-27T10:24:59Z",
-    "candidate_count": 8,
-    "existing_count": 784,
-    "selected_new_count": 1,
+    "run_started_at": "2026-12-28T10:25:15Z",
+    "candidate_count": 10,
+    "existing_count": 785,
+    "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCRRkeI28NEBvlDnrUEM7AzA",
+      "external_id": "UCRRkeI28NEBvlDnrUEM7AzA",
+      "name": "Wake HER Up",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCRRkeI28NEBvlDnrUEM7AzA",
+      "discovered_on": "2026-12-28",
+      "score": 59.66,
+      "metrics": {
+        "subscribers": 3390,
+        "total_views": 4825455,
+        "video_count": 1240,
+        "avg_views_per_video": 3891.5,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "gHgqXkBQJeI",
+            "title": "Why don&#39;t WOMEN know about BPC-157!? Even if it doesn&#39;t do everything people are saying it",
+            "description": "Why don't WOMEN know about BPC-157!? Even if it doesn't do everything people are saying it does...I'd still like to know it exists ...",
+            "published_at": "2026-12-27T23:08:24Z",
+            "url": "https://www.youtube.com/watch?v=gHgqXkBQJeI"
+          }
+        ],
+        "channel_description": "Perimenopause \nCommunity | Doctors | Education | Products\n\n👉Find a Hormone Doctor\nhttps://www.wakeherup.co/\n\n💖Free Perimenopause Community\nhttps://www.facebook.com/groups/wakeherup/?ref=share&mibextid=NSMWBT\n\n🛍Links to Products & Resources\nhttps://linktr.ee/MarcellaHill",
+        "latest_video_at": "2026-12-27T23:08:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCs1pIJxuxPBWL2rFRw7qZmQ",
+      "external_id": "UCs1pIJxuxPBWL2rFRw7qZmQ",
+      "name": "Liquivida®",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCs1pIJxuxPBWL2rFRw7qZmQ",
+      "discovered_on": "2026-12-28",
+      "score": 57.24,
+      "metrics": {
+        "subscribers": 5000,
+        "total_views": 230290,
+        "video_count": 311,
+        "avg_views_per_video": 740.48,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "oHbO9LTaNks",
+            "title": "Wait…Liquivida Does THAT Too?",
+            "description": "Wait… Liquivida does all that?” If you thought we were just an IV therapy lounge, you might want to take another look at our ...",
+            "published_at": "2026-12-27T18:01:19Z",
+            "url": "https://www.youtube.com/watch?v=oHbO9LTaNks"
+          }
+        ],
+        "channel_description": "Liquivida® is a Wellness Center that offers vitamin IV therapy, innovative aesthetics, weight-loss solutions, and sexual wellness treatments. Start your vida journey by watching our videos about wellness, health, and lifestyle.",
+        "latest_video_at": "2026-12-27T18:01:19Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCKtxi89BfmiiB5OYWS-RFNA",
+      "external_id": "UCKtxi89BfmiiB5OYWS-RFNA",
+      "name": "Tim Westbrook",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCKtxi89BfmiiB5OYWS-RFNA",
+      "discovered_on": "2026-12-28",
+      "score": 54.43,
+      "metrics": {
+        "subscribers": 3040,
+        "total_views": 711838,
+        "video_count": 1754,
+        "avg_views_per_video": 405.84,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "0Y7RpjvwpLI",
+            "title": "Can You Overdose on GLP-1 Peptides? Dosing Risks Explained | Jay Campbell #shorts",
+            "description": "Can you overdose on GLP-1 peptides? Jay Campbell explains that overdosing is technically possible, and that many of the side ...",
+            "published_at": "2026-12-27T19:04:18Z",
+            "url": "https://www.youtube.com/watch?v=0Y7RpjvwpLI"
+          }
+        ],
+        "channel_description": "Need help now? Call 480-618-5430 or visit https://www.camelbackrecovery.com/yt\n\nFree guide: 12-Step Working Guide (PDF) → https://bit.ly/12StepWorkingGuide\n\nJoin our newsletter → https://futureloop.com/subscribe/1756...\n\nAbout Camelback Recovery\nWe offer several mental health and recovery programs tailored to your needs, preferences, and goals—because treatment is not one-size-fits-all. Our team collaborates to build individualized care plans so you can live a happy, productive, and fulfilling life.\n\nIf you’re in crisis\nCall/text 988 (U.S.) for the Suicide & Crisis Lifeline, or dial 911 for emergencies.\n",
+        "latest_video_at": "2026-12-27T19:04:18Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCsKG-YfoPJwIWs2MnETgS3A",
       "external_id": "UCsKG-YfoPJwIWs2MnETgS3A",
