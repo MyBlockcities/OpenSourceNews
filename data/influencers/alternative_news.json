@@ -2,19 +2,548 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-29T10:25:49Z",
-  "new_this_run": 10,
-  "total_influencers": 1606,
+  "updated_at": "2026-12-30T10:26:35Z",
+  "new_this_run": 12,
+  "total_influencers": 1618,
   "run_summary": {
-    "run_started_at": "2026-12-29T10:25:43Z",
+    "run_started_at": "2026-12-30T10:26:29Z",
     "candidate_count": 22,
-    "existing_count": 1596,
-    "selected_new_count": 10,
+    "existing_count": 1606,
+    "selected_new_count": 12,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCwUaVt9_26woruBePnXQo_w",
+      "external_id": "UCwUaVt9_26woruBePnXQo_w",
+      "name": "Сатиричні раш-новини",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCwUaVt9_26woruBePnXQo_w",
+      "discovered_on": "2026-12-30",
+      "score": 70.03,
+      "metrics": {
+        "subscribers": 13400,
+        "total_views": 26395355,
+        "video_count": 3922,
+        "avg_views_per_video": 6730.08,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/@nazarec1"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "QvJMkKJPRZo",
+            "title": "Цензура наступает на самое святое!",
+            "description": "САТИРИЧНІ РАШ-НОВИНИ від Михайла Назарця! Коли реальність смішніша за анекдоти, а пропаганда сама пише ...",
+            "published_at": "2026-12-29T16:00:30Z",
+            "url": "https://www.youtube.com/watch?v=QvJMkKJPRZo"
+          }
+        ],
+        "channel_description": "🇺🇦 САТИРИЧНІ РАШ-НОВИНИ\n\nКоли реальність смішніша за анекдоти!\n\nЩоденні сатиричні огляди подій у росії, перли кремлівської пропаганди, політичний гумор, сарказм та найабсурдніші моменти російського життя.\n\n🔥 Сатиричні випуски новин\n😂 Найкращі перли російської пропаганди\n🎭 Політична сатира та гумор\n🎬 Щоденні YouTube Shorts\n\nАвтор каналу — Михайло Назарець.\n\nПідписуйтесь, щоб не пропустити чергову порцію кремлівського абсурду!\n\n🔴 Мій основний канал\nhttps://www.youtube.com/@nazarec1\n\n📢 Мій Telegram-канал\nhttps://t.me/makrus_studio\n\n🌐 Мій сайт\nhttps://www.makrus-studio.com\n\nСлава Україні! 🇺🇦 Слава ЗСУ!\n",
+        "latest_video_at": "2026-12-29T16:00:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC6-wOYV5r1euSF5Xg0WxcYw",
+      "external_id": "UC6-wOYV5r1euSF5Xg0WxcYw",
+      "name": "The Beach Report",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC6-wOYV5r1euSF5Xg0WxcYw",
+      "discovered_on": "2026-12-30",
+      "score": 69.83,
+      "metrics": {
+        "subscribers": 17600,
+        "total_views": 11843109,
+        "video_count": 2822,
+        "avg_views_per_video": 4196.71,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "youtube": "https://www.youtube.com/channel/UC6-wOYV5r1euSF5Xg0WxcYw"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "QXr03onSojk",
+            "title": "Trump strikes Cuba: Why is the media defending a dictatorship?",
+            "description": "Join this channel to get access to perks: https://www.youtube.com/channel/UC6-wOYV5r1euSF5Xg0WxcYw/join Please check out ...",
+            "published_at": "2026-12-29T22:13:09Z",
+            "url": "https://www.youtube.com/watch?v=QXr03onSojk"
+          }
+        ],
+        "channel_description": "International Journalist, Author, and host of The Beach Report. \nIf The Beach Report brightens your day, your support helps keep me on the beach and broadcasting. \nCash App: https://cash.app/$JillCUENICOHEN",
+        "latest_video_at": "2026-12-29T22:13:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCV6-unqKPMg5MMKpOYrXmCw",
+      "external_id": "UCV6-unqKPMg5MMKpOYrXmCw",
+      "name": "The Legal Casebook",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCV6-unqKPMg5MMKpOYrXmCw",
+      "discovered_on": "2026-12-30",
+      "score": 69.31,
+      "metrics": {
+        "subscribers": 9490,
+        "total_views": 2734316,
+        "video_count": 35,
+        "avg_views_per_video": 78123.31,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "pyzB3orsrtI",
+            "title": "Independence of MEDIA during EMERGENCY!",
+            "description": "INDEPENDENCE OF MEDIA DURING EMERGENCY | PRESS FREEDOM & INDIAN CONSTITUTION What happens to the ...",
+            "published_at": "2026-12-30T01:30:31Z",
+            "url": "https://www.youtube.com/watch?v=pyzB3orsrtI"
+          }
+        ],
+        "channel_description": "Welcome to The Legal Casebook.\nThis is an independent Indian Legal Education channel created, researched and written by Shubham Kumar Bittu.\nWe produce deeply researched, investigative legal documentaries and case studies exploring landmark Supreme Court judgments, criminal jurisprudence, and constitutional rights.\nBehind every massive police raid, multi-year trial, and dramatic courtroom verdict lies a hidden battle of procedural law: How does evidence get collected? Why do airtight cases collapse? And how does the Constitution protect individual liberty?\nOur mission is to translate complex statutory law (NDPS, CrPC/BNSS, IPC/BNS, and Constitutional Law) into gripping, visual stories backed by primary court records, charge sheets, and bare act provisions.\n\nResearch & Visual Assets: Produced for educational commentary and public awareness under Section 52(1)(q) of the Indian Copyright Act, 1957.\n\nNOTE: We do not provide legal advice from our videos, it is for Educational Purposes only",
+        "latest_video_at": "2026-12-30T01:30:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCR4SsVxR9OL_iK4zFct6mzA",
+      "external_id": "UCR4SsVxR9OL_iK4zFct6mzA",
+      "name": "Abhi Sir Academy ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCR4SsVxR9OL_iK4zFct6mzA",
+      "discovered_on": "2026-12-30",
+      "score": 69.25,
+      "metrics": {
+        "subscribers": 33000,
+        "total_views": 3177262,
+        "video_count": 151,
+        "avg_views_per_video": 21041.47,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "BXrHX_mnY9o",
+            "title": "तानाशाहों की लिस्ट में मोदी का नाम क्यों? वोटिंग में दूसरा नंबर #congress #rahulgandhi #shorts",
+            "description": "Tyrant of the Year 2026: why is PM Narendra Modi on the Index on Censorship list, and why are people asking if the website is ...",
+            "published_at": "2026-12-29T09:51:50Z",
+            "url": "https://www.youtube.com/watch?v=BXrHX_mnY9o"
+          }
+        ],
+        "channel_description": "भारत और दुनिया की राजनीति, इतिहास और उन घटनाओं की कहानियाँ, जिन्होंने करोड़ों लोगों की जिंदगी बदल दी।\n\nमैं हूँ अभिजीत चव्हाण और आप देख रहे हैं Abhi Sir Academy।\n\nयहाँ आपको मिलेंगी इतिहास की अनसुनी कहानियाँ, अंतरराष्ट्रीय राजनीति, भारतीय अर्थव्यवस्था, युद्ध, सत्ता और समाज से जुड़े मुद्दों की रिसर्च आधारित हिंदी वीडियो।\n\nहमारा मकसद है मुश्किल विषयों को आसान भाषा में समझाना और हर कहानी के पीछे की वजह जानना।\n\nAbhi Sir Academy | History • Geopolitics • Power • Economy\n\nEmail id:- abhichavan2210@gmail.com",
+        "latest_video_at": "2026-12-29T09:51:50Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCOLG9SK7RJpqWl1ZtNb3dCg",
+      "external_id": "UCOLG9SK7RJpqWl1ZtNb3dCg",
+      "name": "The Nation Thailand",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCOLG9SK7RJpqWl1ZtNb3dCg",
+      "discovered_on": "2026-12-30",
+      "score": 67.2,
+      "metrics": {
+        "subscribers": 47400,
+        "total_views": 18138375,
+        "video_count": 5821,
+        "avg_views_per_video": 3116.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "DMxn7e61NHM",
+            "title": "Nation and regional journalists join RT Academy 2026",
+            "description": "RT, Russia's international broadcaster, is reaching out to journalists across Southeast Asia through RT Academy 2026 in Malaysia ...",
+            "published_at": "2026-12-30T08:21:05Z",
+            "url": "https://www.youtube.com/watch?v=DMxn7e61NHM"
+          }
+        ],
+        "channel_description": "Thailand travel, news and politics ",
+        "latest_video_at": "2026-12-30T08:21:05Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCDOMFZEwuqVXj0IxEKbHd-Q",
+      "external_id": "UCDOMFZEwuqVXj0IxEKbHd-Q",
+      "name": "Telugu Tribune",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCDOMFZEwuqVXj0IxEKbHd-Q",
+      "discovered_on": "2026-12-30",
+      "score": 65.63,
+      "metrics": {
+        "subscribers": 14700,
+        "total_views": 2444430,
+        "video_count": 314,
+        "avg_views_per_video": 7784.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "-kq4zDKU_pg",
+            "title": "TVK vs Annamalai: Is Vijay Silencing Political Dissent on Social Media?",
+            "description": "TVK effectively leveraged social media during its political rise. But is the Vijay government now restricting the very platforms that ...",
+            "published_at": "2026-12-29T14:30:31Z",
+            "url": "https://www.youtube.com/watch?v=-kq4zDKU_pg"
+          }
+        ],
+        "channel_description": "",
+        "latest_video_at": "2026-12-29T14:30:31Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCn-OnIJFXXLnv_BHUPB-P6Q",
+      "external_id": "UCn-OnIJFXXLnv_BHUPB-P6Q",
+      "name": "ANDREA TAROT",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCn-OnIJFXXLnv_BHUPB-P6Q",
+      "discovered_on": "2026-12-30",
+      "score": 65.6,
+      "metrics": {
+        "subscribers": 18000,
+        "total_views": 5598153,
+        "video_count": 966,
+        "avg_views_per_video": 5795.19,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "2iwEOJl7E4I",
+            "title": "La controinformazione mi ha stufato! #andreatarot #libertà #riflessione",
+            "description": "",
+            "published_at": "2026-12-29T15:07:10Z",
+            "url": "https://www.youtube.com/watch?v=2iwEOJl7E4I"
+          }
+        ],
+        "channel_description": "Tarocchi, spiritualità e crescita personale.\n\nTi aiuto in tutti gli ambiti della tua vita: amore, lavoro, relazioni interpersonali. Rivolgendoti a me avrai maggiore chiarezza in ogni situazione, per poi agire nel migliore dei modi.\nTi sostengo anche per quanto riguarda la tua crescita personale e spirituale.\n\nPer contattarmi (consulti e collaborazioni)👇\n\n☑️ WhatsApp: 3391205581\n\nIMPORTANTE: Tutti i video su questo canale sono a scopo di intrattenimento e riflessione.\nNon sostituiscono il parere di un medico, una consulenza legale o quant'altro.\r\nLe previsioni di cartomanzia sono indicative, non garantiscono il risultato certo e sono soggette al libero arbitrio.\r\nL'utente/consultante è pienamente responsabile delle sue azioni e delle sue scelte.\r\n\nAndrea Tarot ✨",
+        "latest_video_at": "2026-12-29T15:07:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCfnOFmyxqP708of6-Atbarw",
+      "external_id": "UCfnOFmyxqP708of6-Atbarw",
+      "name": "Native News Online",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCfnOFmyxqP708of6-Atbarw",
+      "discovered_on": "2026-12-30",
+      "score": 63.69,
+      "metrics": {
+        "subscribers": 4680,
+        "total_views": 239194,
+        "video_count": 380,
+        "avg_views_per_video": 629.46,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism",
+          "independent news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent news",
+            "video_id": "-lAQ82QCe-8",
+            "title": "We Go Where the Native News Is | Support Independent Native Journalism",
+            "description": "Important stories don't happen behind a desk. They require showing up, listening, and going where the news is unfolding.",
+            "published_at": "2026-12-29T18:12:40Z",
+            "url": "https://www.youtube.com/watch?v=-lAQ82QCe-8"
+          },
+          {
+            "query": "independent journalism",
+            "video_id": "-lAQ82QCe-8",
+            "title": "We Go Where the Native News Is | Support Independent Native Journalism",
+            "description": "Important stories don't happen behind a desk. They require showing up, listening, and going where the news is unfolding.",
+            "published_at": "2026-12-29T18:12:40Z",
+            "url": "https://www.youtube.com/watch?v=-lAQ82QCe-8"
+          }
+        ],
+        "channel_description": "Native News Online delivers important daily news that affects the lives of Native Americans nationwide. Founded in 2011, Native News Online reaches millions of Native and non-Native readers annually including American Indians, Alaska Natives, Native Hawaiians, and others interested in Native American concerns. \nPublisher and Editor Levi Rickert is an award-winning American Indian journalist and tribal citizen of the Prairie Band Potawatomi Nation. As editor of one of the most-read daily American Indian news publications, Rickert has covered important events that affect Indian Country, including White House tribal nations conferences, Congressional hearings, missing and murdered Indigenous women, and the Standing Rock resistance to the Dakota Access Pipeline.\n",
+        "latest_video_at": "2026-12-29T18:12:40Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCsbutcolEnZV6ctGE9VLT8Q",
+      "external_id": "UCsbutcolEnZV6ctGE9VLT8Q",
+      "name": "Spotlight with Pradhi",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCsbutcolEnZV6ctGE9VLT8Q",
+      "discovered_on": "2026-12-30",
+      "score": 63.67,
+      "metrics": {
+        "subscribers": 6880,
+        "total_views": 9423502,
+        "video_count": 1031,
+        "avg_views_per_video": 9140.16,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "ckB29TzXIWo",
+            "title": "Independent Media or Godi Media 2.0? Rahul Gandhi, Delimitation &amp; Political Bias",
+            "description": "आज तक रेडियो के कुलदीप मिश्रा और कमलेश ताऊ हों या न्यूज़लॉन्ड्री के ...",
+            "published_at": "2026-12-30T09:05:30Z",
+            "url": "https://www.youtube.com/watch?v=ckB29TzXIWo"
+          }
+        ],
+        "channel_description": "Independent journalist, turning headlines into fresh perspectives.\n🎙️🤯Commentator and Analyst.\n🗳️🗽🎬Politics, History, Pop Culture— no fluff, just the facts.",
+        "latest_video_at": "2026-12-30T09:05:30Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC9KrjgdF40SkF7tesQ1jkEA",
+      "external_id": "UC9KrjgdF40SkF7tesQ1jkEA",
+      "name": "Review With Andy",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC9KrjgdF40SkF7tesQ1jkEA",
+      "discovered_on": "2026-12-30",
+      "score": 58.46,
+      "metrics": {
+        "subscribers": 3470,
+        "total_views": 2135691,
+        "video_count": 986,
+        "avg_views_per_video": 2166.02,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "QoOrXR1XUQc",
+            "title": "Censor Board Strikes Again! | Werwulf India Release Denied After King Row | Review with Andy",
+            "description": "Werwulf Banned in India by CBFC Update by Review with Andy Robert Eggers Werwulf Denied Theatrical Release & \"Too ...",
+            "published_at": "2026-12-30T10:03:39Z",
+            "url": "https://www.youtube.com/watch?v=QoOrXR1XUQc"
+          }
+        ],
+        "channel_description": "Let's chat movies! 🎥🎬\n\n",
+        "latest_video_at": "2026-12-30T10:03:39Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCCJMTlS3PMpo5yGFz5SngpQ",
+      "external_id": "UCCJMTlS3PMpo5yGFz5SngpQ",
+      "name": "Ashubodh Deori",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCCJMTlS3PMpo5yGFz5SngpQ",
+      "discovered_on": "2026-12-30",
+      "score": 58.21,
+      "metrics": {
+        "subscribers": 2140,
+        "total_views": 1149443,
+        "video_count": 303,
+        "avg_views_per_video": 3793.54,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "VJu8NXJda3g",
+            "title": "Vote for Modi ji | Index on censorship | Modi |",
+            "description": "Vote for Modi ji | Index on censorship | Modi | The video also looks at why this nomination matters and what it tells us about India's ...",
+            "published_at": "2026-12-29T14:16:56Z",
+            "url": "https://www.youtube.com/watch?v=VJu8NXJda3g"
+          }
+        ],
+        "channel_description": "Welcome to the insightful world of Politics!🎙️\n\nStep into my world and let's dive into the world of talking about important things like how our country works and what's important for people. I'm Ashubodh Deori, and I'm really interested in sharing my thoughts on these topics.\n\nI've been lucky to be on some big national news channels where I've talked about these things. I try to explain them in a way that makes sense, and I really like thinking about them.\n\nSo, join me on this journey where we learn together about society and politics. When you subscribe, you're joining a group of people who want to understand and make things better. This is a place where your ideas can make a difference. Welcome to a channel where we learn, think, and take action to make the world a better place.\n",
+        "latest_video_at": "2026-12-29T14:16:56Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCrIcNlQbsUJFdgXww3G8CJQ",
+      "external_id": "UCrIcNlQbsUJFdgXww3G8CJQ",
+      "name": "Kam Filming",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCrIcNlQbsUJFdgXww3G8CJQ",
+      "discovered_on": "2026-12-30",
+      "score": 56.57,
+      "metrics": {
+        "subscribers": 2320,
+        "total_views": 613485,
+        "video_count": 243,
+        "avg_views_per_video": 2524.63,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "8QgL8s6gJJo",
+            "title": "MEDIA BEYOND BORDERS FORUM - PANEL ONE - Media Between Responsibility and Politics.",
+            "description": "MEDIA BEYOND BORDERS FORUM | PANEL ONE Media Between Responsibility and Politics Presented and organised by Kam ...",
+            "published_at": "2026-12-28T23:54:57Z",
+            "url": "https://www.youtube.com/watch?v=8QgL8s6gJJo"
+          }
+        ],
+        "channel_description": "Kamfilming started in 2008. Since then we have been working professionally in the film industry.  \n\n\nMaking film overseas is expensive and challenging but, we have covered that area successfully as we have been making documentary films for Television satellite channels including Rudaw, Speda, Knn, and Payam TV channels.\n\nKamfilming is all about interesting storytelling with style. Expose untold stories without border barriers across the world. We’ve participated in making short films, documentaries, and worked with live news TV channels. \n\n\nWe've built a reputation for bringing visual flair and gripping storytelling to everything we do. Language never been a barrier towards our creativity and success, therefore, we have created the variety of documentaries in different languages including English, Arabic and Kurdish.",
+        "latest_video_at": "2026-12-28T23:54:57Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCjIB-I7qA2J0_mZ82g0DsOA",
       "external_id": "UCjIB-I7qA2J0_mZ82g0DsOA",
