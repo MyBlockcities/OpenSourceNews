@@ -1,22 +1,22 @@
 {
   "frequency": {
-    "ai_agents": 65,
-    "voice_agents": 1,
-    "coding_agents": 17,
-    "autonomous_agents": 8,
-    "real_estate_tech": 18,
-    "tokenization": 6,
+    "ai_agents": 70,
+    "voice_agents": 3,
+    "coding_agents": 18,
+    "autonomous_agents": 6,
+    "real_estate_tech": 20,
+    "tokenization": 10,
     "wholesaling": 0,
-    "3d_visualization": 10,
-    "blockchain_rwa": 25,
-    "blockchain": 79,
-    "wellness_research": 121,
-    "peptides": 67,
-    "longevity_research": 120,
-    "creator_economy": 163,
-    "educational_content": 62,
-    "open_source": 64,
-    "developer_tools": 27
+    "3d_visualization": 9,
+    "blockchain_rwa": 28,
+    "blockchain": 80,
+    "wellness_research": 123,
+    "peptides": 65,
+    "longevity_research": 122,
+    "creator_economy": 159,
+    "educational_content": 61,
+    "open_source": 65,
+    "developer_tools": 21
   },
   "cooccurrence": [
     {
@@ -24,56 +24,56 @@
         "longevity_research",
         "wellness_research"
       ],
-      "count": 120
+      "count": 122
     },
     {
       "topics": [
         "longevity_research",
         "peptides"
       ],
-      "count": 67
+      "count": 65
     },
     {
       "topics": [
         "peptides",
         "wellness_research"
       ],
-      "count": 67
+      "count": 65
     },
     {
       "topics": [
         "creator_economy",
         "educational_content"
       ],
-      "count": 62
+      "count": 61
     },
     {
       "topics": [
         "ai_agents",
         "open_source"
       ],
-      "count": 33
-    },
-    {
-      "topics": [
-        "creator_economy",
-        "open_source"
-      ],
-      "count": 33
+      "count": 36
     },
     {
       "topics": [
         "ai_agents",
         "creator_economy"
       ],
-      "count": 30
+      "count": 31
+    },
+    {
+      "topics": [
+        "creator_economy",
+        "open_source"
+      ],
+      "count": 28
     },
     {
       "topics": [
         "blockchain",
         "blockchain_rwa"
       ],
-      "count": 25
+      "count": 28
     },
     {
       "topics": [
@@ -101,12 +101,19 @@
         "ai_agents",
         "coding_agents"
       ],
-      "count": 17
+      "count": 18
     },
     {
       "topics": [
         "educational_content",
         "open_source"
+      ],
+      "count": 16
+    },
+    {
+      "topics": [
+        "ai_agents",
+        "educational_content"
       ],
       "count": 16
     },
@@ -122,33 +129,40 @@
         "developer_tools",
         "open_source"
       ],
-      "count": 13
+      "count": 11
     },
     {
       "topics": [
-        "ai_agents",
-        "developer_tools"
+        "blockchain",
+        "real_estate_tech"
       ],
-      "count": 13
+      "count": 11
     },
     {
       "topics": [
-        "ai_agents",
-        "educational_content"
+        "blockchain",
+        "tokenization"
       ],
-      "count": 12
+      "count": 10
     },
     {
       "topics": [
-        "3d_visualization",
+        "blockchain_rwa",
         "real_estate_tech"
       ],
       "count": 10
     },
     {
       "topics": [
-        "coding_agents",
-        "creator_economy"
+        "blockchain_rwa",
+        "tokenization"
+      ],
+      "count": 10
+    },
+    {
+      "topics": [
+        "real_estate_tech",
+        "tokenization"
       ],
       "count": 10
     },
@@ -168,129 +182,121 @@
     },
     {
       "topics": [
-        "blockchain",
-        "educational_content"
+        "ai_agents",
+        "developer_tools"
       ],
       "count": 9
     },
     {
       "topics": [
-        "ai_agents",
-        "autonomous_agents"
-      ],
-      "count": 8
-    },
-    {
-      "topics": [
-        "creator_economy",
-        "developer_tools"
-      ],
-      "count": 8
-    },
-    {
-      "topics": [
         "3d_visualization",
-        "creator_economy"
+        "real_estate_tech"
       ],
-      "count": 8
+      "count": 9
     }
   ],
   "rising": [
     {
-      "topic": "creator_economy",
-      "current": 163,
-      "previous": 153,
-      "delta": 10
-    },
-    {
       "topic": "ai_agents",
-      "current": 65,
-      "previous": 59,
-      "delta": 6
-    },
-    {
-      "topic": "developer_tools",
-      "current": 27,
-      "previous": 22,
+      "current": 70,
+      "previous": 65,
       "delta": 5
     },
     {
-      "topic": "coding_agents",
-      "current": 17,
-      "previous": 13,
-      "delta": 4
-    },
-    {
-      "topic": "open_source",
-      "current": 64,
-      "previous": 60,
-      "delta": 4
-    },
-    {
-      "topic": "autonomous_agents",
-      "current": 8,
-      "previous": 5,
-      "delta": 3
-    },
-    {
-      "topic": "educational_content",
-      "current": 62,
-      "previous": 59,
-      "delta": 3
-    },
-    {
-      "topic": "real_estate_tech",
-      "current": 18,
-      "previous": 16,
-      "delta": 2
-    },
-    {
-      "topic": "3d_visualization",
+      "topic": "tokenization",
       "current": 10,
-      "previous": 9,
-      "delta": 1
+      "previous": 6,
+      "delta": 4
     },
     {
       "topic": "blockchain_rwa",
-      "current": 25,
-      "previous": 24,
+      "current": 28,
+      "previous": 25,
+      "delta": 3
+    },
+    {
+      "topic": "voice_agents",
+      "current": 3,
+      "previous": 1,
+      "delta": 2
+    },
+    {
+      "topic": "real_estate_tech",
+      "current": 20,
+      "previous": 18,
+      "delta": 2
+    },
+    {
+      "topic": "wellness_research",
+      "current": 123,
+      "previous": 121,
+      "delta": 2
+    },
+    {
+      "topic": "longevity_research",
+      "current": 122,
+      "previous": 120,
+      "delta": 2
+    },
+    {
+      "topic": "coding_agents",
+      "current": 18,
+      "previous": 17,
       "delta": 1
     },
     {
       "topic": "blockchain",
-      "current": 79,
-      "previous": 78,
+      "current": 80,
+      "previous": 79,
       "delta": 1
     },
     {
-      "topic": "peptides",
-      "current": 67,
-      "previous": 66,
+      "topic": "open_source",
+      "current": 65,
+      "previous": 64,
       "delta": 1
     }
   ],
   "cooling": [
     {
-      "topic": "wellness_research",
-      "current": 121,
-      "previous": 127,
+      "topic": "developer_tools",
+      "current": 21,
+      "previous": 27,
       "delta": -6
     },
     {
-      "topic": "longevity_research",
-      "current": 120,
-      "previous": 126,
-      "delta": -6
+      "topic": "creator_economy",
+      "current": 159,
+      "previous": 163,
+      "delta": -4
     },
     {
-      "topic": "voice_agents",
-      "current": 1,
-      "previous": 2,
+      "topic": "autonomous_agents",
+      "current": 6,
+      "previous": 8,
+      "delta": -2
+    },
+    {
+      "topic": "peptides",
+      "current": 65,
+      "previous": 67,
+      "delta": -2
+    },
+    {
+      "topic": "3d_visualization",
+      "current": 9,
+      "previous": 10,
+      "delta": -1
+    },
+    {
+      "topic": "educational_content",
+      "current": 61,
+      "previous": 62,
       "delta": -1
     }
   ],
   "topic_count": 17,
   "schema_version": "topics.v1",
-  "report_date": "2026-12-30",
-  "generated_at": "2026-12-30T07:22:39Z"
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T07:21:58Z"
 }
