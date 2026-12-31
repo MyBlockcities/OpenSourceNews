@@ -2,19 +2,410 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2026-12-30T10:26:35Z",
-  "new_this_run": 12,
-  "total_influencers": 1618,
+  "updated_at": "2026-12-31T10:25:26Z",
+  "new_this_run": 9,
+  "total_influencers": 1627,
   "run_summary": {
-    "run_started_at": "2026-12-30T10:26:29Z",
-    "candidate_count": 22,
-    "existing_count": 1606,
-    "selected_new_count": 12,
+    "run_started_at": "2026-12-31T10:25:19Z",
+    "candidate_count": 23,
+    "existing_count": 1618,
+    "selected_new_count": 9,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UC5vRhLlSCrBEBuzn51ZrpBQ",
+      "external_id": "UC5vRhLlSCrBEBuzn51ZrpBQ",
+      "name": "Andi wacht auf!",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC5vRhLlSCrBEBuzn51ZrpBQ",
+      "discovered_on": "2026-12-31",
+      "score": 77.63,
+      "metrics": {
+        "subscribers": 77500,
+        "total_views": 23127526,
+        "video_count": 763,
+        "avg_views_per_video": 30311.31,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/reel"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "RW9MEF182Po",
+            "title": "Ihrer NGO wurden sofort die Mittel gestrichen. Der Grund? Beängstigend.",
+            "description": "https://www.instagram.com/reel/Dhfj4_ZhlsE/?cnvx=MWx5bWt1Z3Nzb3dlbw==",
+            "published_at": "2026-12-29T14:56:52Z",
+            "url": "https://www.youtube.com/watch?v=RW9MEF182Po"
+          }
+        ],
+        "channel_description": "▬ Disclaimer ▬▬▬▬▬▬▬▬▬▬▬\nIch berufe mich bei meinen Videos auf die Kunstfreiheit, sowie das Meinungs- und Zitatrecht.\n\nEs ist Zeit wach zu werden.\n\nImpressum\nAndreas Hoffmann\nc/o Mein Impressum Service (3692)\nViereckweg 103\n13125 Berlin\nRedaktionell verantwortlich\nAndreas Hoffmann\nAndreashoffmann2612@gmail.com",
+        "latest_video_at": "2026-12-29T14:56:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCYj7YKktyygomaMMCx7Dkjg",
+      "external_id": "UCYj7YKktyygomaMMCx7Dkjg",
+      "name": "PolPatti",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCYj7YKktyygomaMMCx7Dkjg",
+      "discovered_on": "2026-12-31",
+      "score": 71.44,
+      "metrics": {
+        "subscribers": 61300,
+        "total_views": 41852047,
+        "video_count": 1719,
+        "avg_views_per_video": 24346.74,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "LOxIu0I5hVM",
+            "title": "विश्वगुरु बनने निकले थे, दुनिया की तानाशाहों वाली सूची में नाम पहुंच गया!",
+            "description": "Join our community-driven channel, dedicated to anti-corruption and anti-government policy analysis. We seek to hold those in ...",
+            "published_at": "2026-12-29T17:30:24Z",
+            "url": "https://www.youtube.com/watch?v=LOxIu0I5hVM"
+          }
+        ],
+        "channel_description": "Join our community-driven channel, dedicated to anti-corruption and anti-government policy analysis. We seek to hold those in power accountable, amplify marginalized voices, and foster a movement for change.\n\n- Exposing corruption and wrongdoing in government and public institutions\n- In-depth analysis and critique of government policies and actions\n- Amplifying marginalized voices and promoting social justice\n- Building a community of engaged citizens demanding transparency and accountability\n\n- Investigative reports and documentaries\n- Policy analysis and critique\n- Expert interviews and whistleblower testimonies\n- Citizen stories and testimonials\n- Live streams and discussions\n\nSubscribe Now:\n\nBe part of a movement creating a more just and equitable society. Together, let's demand transparency, accountability, and a better future.\n",
+        "latest_video_at": "2026-12-29T17:30:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCm7GjwjxpMK0AjeirI59gvw",
+      "external_id": "UCm7GjwjxpMK0AjeirI59gvw",
+      "name": "Gritalo tv",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCm7GjwjxpMK0AjeirI59gvw",
+      "discovered_on": "2026-12-31",
+      "score": 70.66,
+      "metrics": {
+        "subscribers": 15100,
+        "total_views": 4415481,
+        "video_count": 581,
+        "avg_views_per_video": 7599.8,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {
+        "instagram": "https://www.instagram.com/grandiotv"
+      },
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "4zbbWaoGjTQ",
+            "title": "Periodismo militante o independiente?",
+            "description": "",
+            "published_at": "2026-12-30T23:42:32Z",
+            "url": "https://www.youtube.com/watch?v=4zbbWaoGjTQ"
+          }
+        ],
+        "channel_description": "Grandío TV reúne los programas de Marcelo Grandío: Gritalo y Gritalo Mundial. \nEntrevistas, análisis y conversaciones con protagonistas de la política, el periodismo, el deporte y la cultura, en un espacio para entender y debatir la actualidad.\n\nGritalo Mundial-- todos los Martes a las 17 a 19hs por el Stream Room de TVP!\nGritalo con Grandío -- todos los Sábados 22.15hs por Canal 11 Punta del Este.\n\nSeguinos!\n\nInstagram: https://www.instagram.com/grandiotv\n\n",
+        "latest_video_at": "2026-12-30T23:42:32Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCzZhTd7Xumq-axvniTEa7ag",
+      "external_id": "UCzZhTd7Xumq-axvniTEa7ag",
+      "name": "Rohit jain",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCzZhTd7Xumq-axvniTEa7ag",
+      "discovered_on": "2026-12-31",
+      "score": 66.29,
+      "metrics": {
+        "subscribers": 11600,
+        "total_views": 5084881,
+        "video_count": 346,
+        "avg_views_per_video": 14696.19,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "iA_-GWy94BQ",
+            "title": "Who Owns NDTV, News18, Republic TV and Zee News?",
+            "description": "indianmedia #pressfreedom #journalism Who owns the news channels that millions of Indians watch every day? From News18 ...",
+            "published_at": "2026-12-30T12:46:09Z",
+            "url": "https://www.youtube.com/watch?v=iA_-GWy94BQ"
+          }
+        ],
+        "channel_description": "Hi, I’m Rohit Jain, and welcome to The Rohit Jain Show.\n\nI believe one honest conversation has the power to change a life. This channel is for ambitious individuals who want to grow in health, business, finance, and their understanding of politics.\n\nHere, you’ll find real, meaningful conversations with entrepreneurs, creators, and industry leaders sharing their journeys of success, failure, and growth. No textbook theories, just practical insights you can actually apply.\n\nWe explore what truly shapes your future from building businesses and managing money to improving your health, strengthening your mindset, and understanding the political landscape of today’s India.\n\nAnd one day, I will host the Chief Minister of Uttar Pradesh, Yogi Adityanath, on this podcast. (Written on 12/05/2025)\n\nIf you’re serious about growth and ready to build your own success story, this channel is for you.\n\nSubscribe now and start evolving.\n",
+        "latest_video_at": "2026-12-30T12:46:09Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCo53aH-DgJXC-iplH8_X2Qw",
+      "external_id": "UCo53aH-DgJXC-iplH8_X2Qw",
+      "name": "Gauci Reports ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCo53aH-DgJXC-iplH8_X2Qw",
+      "discovered_on": "2026-12-31",
+      "score": 65.65,
+      "metrics": {
+        "subscribers": 14800,
+        "total_views": 8889750,
+        "video_count": 1140,
+        "avg_views_per_video": 7798.03,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "OpximcDC74U",
+            "title": "🚨Tommy Robinson Full Interview with Gauci Reports| UTK Media Exclusive",
+            "description": "Tommy Robinson joins Martin Gauci of Gauci Reports for an in-depth sit-down interview. Produced by UTK Media, this full-length ...",
+            "published_at": "2026-12-30T20:48:51Z",
+            "url": "https://www.youtube.com/watch?v=OpximcDC74U"
+          }
+        ],
+        "channel_description": "Gauci Reports - Independent UK Journalism\n\nGauci Reports is an independent UK journalism and citizen reporting channel covering British politics, breaking news, protests, immigration, public affairs and grassroots movements.\n\nFrom on theground reporting and exclusive interviews to livestreams, investigations and original video, Gauci Reports brings viewers closer to the people, places and stories shaping Britain.\n\n🇬🇧 Independent UK journalism | On the ground reporting | Interviews | Livestreams | Original video\n\nFor media enquiries, interviews, freelance reporting and livestream work: \n\n📧GauciReports@gmail.com\n\n",
+        "latest_video_at": "2026-12-30T20:48:51Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCLLIhjfIJ-fU1AHswyoCtJQ",
+      "external_id": "UCLLIhjfIJ-fU1AHswyoCtJQ",
+      "name": "Hollywood Prime",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCLLIhjfIJ-fU1AHswyoCtJQ",
+      "discovered_on": "2026-12-31",
+      "score": 64.38,
+      "metrics": {
+        "subscribers": 7610,
+        "total_views": 2099361,
+        "video_count": 191,
+        "avg_views_per_video": 10991.42,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "31DA2tvRg5s",
+            "title": "WHAT&#39;S SO DISTURBING ABOUT WERWULF",
+            "description": "Hay Mates... Werewolf (2026) has reportedly been banned in India by the Central Board of Film Certification (CBFC). But why?",
+            "published_at": "2026-12-30T13:10:36Z",
+            "url": "https://www.youtube.com/watch?v=31DA2tvRg5s"
+          }
+        ],
+        "channel_description": "Hay Hollywood Fans...\nThis channel is all about Hollywood Movies and Web Series...\nI will tell you everything about Hollywood movies and Web Series here, Like \n- Upcoming movies and series\n- Top 10 list\n- Reviews\n- best and Wrost Movies Videos...\nAnd I promise you that I always provide you the Best Content...\n\nGmail - primehollywood7@gmail.com\n\nHollywood Prime\n by Aditya Deshwal",
+        "latest_video_at": "2026-12-30T13:10:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCk3d_OZ3ie6nR9QVluA-nSw",
+      "external_id": "UCk3d_OZ3ie6nR9QVluA-nSw",
+      "name": "theDoveTV",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCk3d_OZ3ie6nR9QVluA-nSw",
+      "discovered_on": "2026-12-31",
+      "score": 63.25,
+      "metrics": {
+        "subscribers": 46700,
+        "total_views": 4940133,
+        "video_count": 9596,
+        "avg_views_per_video": 514.81,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "AiCcVePVYYQ",
+            "title": "Rise of independent journalism - Ken LaCorte",
+            "description": "Ken LaCorte, former executive at Fox News and host of Elephants in Rooms podcast, discusses the rise of independent ...",
+            "published_at": "2026-12-30T17:54:57Z",
+            "url": "https://www.youtube.com/watch?v=AiCcVePVYYQ"
+          }
+        ],
+        "channel_description": "theDove brings the message of Jesus Christ to today's world through inspiring conversations, biblical perspectives, and engaging media across television, radio, streaming, and digital platforms. Every day, we connect viewers and listeners with content that encourages, informs, and explores today's issues through a Christian worldview while sharing the life changing power of the Gospel.\n\nFind out more at theDove.us",
+        "latest_video_at": "2026-12-30T17:54:57Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCw1OfpZAwEnZxfZrbyNVHcQ",
+      "external_id": "UCw1OfpZAwEnZxfZrbyNVHcQ",
+      "name": "El Grillero",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCw1OfpZAwEnZxfZrbyNVHcQ",
+      "discovered_on": "2026-12-31",
+      "score": 60.42,
+      "metrics": {
+        "subscribers": 9980,
+        "total_views": 11315796,
+        "video_count": 5869,
+        "avg_views_per_video": 1928.06,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "4r9lo0vpJ3g",
+            "title": "Aquí no hay censura",
+            "description": "Dice la presidenta que en México no hay censura y pone como referencia lo que ocurre en Cuba, donde las restricciones a la ...",
+            "published_at": "2026-12-29T18:00:16Z",
+            "url": "https://www.youtube.com/watch?v=4r9lo0vpJ3g"
+          }
+        ],
+        "channel_description": "El Grillero: Investigaciones y Noticias de la Política Mexicana\n\nDescubre el lado más intrigante de la política mexicana. En El Grillero desmenuzamos los movimientos de los legisladores, las historias detrás del poder, las anécdotas que marcaron un antes y un después, y lo más viral de las noticias en México. Análisis profundo, historias impactantes y un toque de irreverencia en cada episodio. ¡Suscríbete y sé parte de la conversación! \n",
+        "latest_video_at": "2026-12-29T18:00:16Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC_2qyRq0Cu7DzmMtOf3q-PQ",
+      "external_id": "UC_2qyRq0Cu7DzmMtOf3q-PQ",
+      "name": "Ellen G",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC_2qyRq0Cu7DzmMtOf3q-PQ",
+      "discovered_on": "2026-12-31",
+      "score": 54.31,
+      "metrics": {
+        "subscribers": 2490,
+        "total_views": 887839,
+        "video_count": 1744,
+        "avg_views_per_video": 509.08,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "NblRbyDiT1s",
+            "title": "Goth Representation on Social Media #goth #makeup #alternative #gothmakeup #blackgoth",
+            "description": "",
+            "published_at": "2026-12-30T23:19:01Z",
+            "url": "https://www.youtube.com/watch?v=NblRbyDiT1s"
+          }
+        ],
+        "channel_description": "Hi, my name is Ellen and I'm a Black Goth girl on the internet ",
+        "latest_video_at": "2026-12-30T23:19:01Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCwUaVt9_26woruBePnXQo_w",
       "external_id": "UCwUaVt9_26woruBePnXQo_w",
