@@ -2,19 +2,163 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2026-12-31T10:25:34Z",
+  "updated_at": "2027-01-01T10:25:27Z",
   "new_this_run": 3,
-  "total_influencers": 809,
+  "total_influencers": 812,
   "run_summary": {
-    "run_started_at": "2026-12-31T10:25:19Z",
-    "candidate_count": 9,
-    "existing_count": 806,
+    "run_started_at": "2027-01-01T10:25:13Z",
+    "candidate_count": 13,
+    "existing_count": 809,
     "selected_new_count": 3,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCbzPEdQRN97S-VvDGXWwh4Q",
+      "external_id": "UCbzPEdQRN97S-VvDGXWwh4Q",
+      "name": "Escola Maromba ",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCbzPEdQRN97S-VvDGXWwh4Q",
+      "discovered_on": "2027-01-01",
+      "score": 71.72,
+      "metrics": {
+        "subscribers": 74600,
+        "total_views": 37313557,
+        "video_count": 2815,
+        "avg_views_per_video": 13255.26,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "vfr06KgBf-Y",
+            "title": "Fala leléu , como é utilizado o walverine ? Como faz a diluição dele ? Em qual substância?",
+            "description": "Link do grupo de oferta ( suplemento) : https://chat.whatsapp.com/LeiRE2pSiIv9VxrJZJhC55?s=cl&p=a&mlu=2 Link do grupo bate ...",
+            "published_at": "2027-01-01T01:00:33Z",
+            "url": "https://www.youtube.com/watch?v=vfr06KgBf-Y"
+          }
+        ],
+        "channel_description": "Tudo que precisa sobre MAROMBA! ",
+        "latest_video_at": "2027-01-01T01:00:33Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCV0gEweOhDjb_ENSvQMaL-A",
+      "external_id": "UCV0gEweOhDjb_ENSvQMaL-A",
+      "name": "American Academy of Functional Health",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCV0gEweOhDjb_ENSvQMaL-A",
+      "discovered_on": "2027-01-01",
+      "score": 61.74,
+      "metrics": {
+        "subscribers": 3990,
+        "total_views": 166448,
+        "video_count": 521,
+        "avg_views_per_video": 319.48,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "peptide therapy"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "peptide therapy",
+            "video_id": "9Zv31jSNZ30",
+            "title": "The Peptide Boom: What&#39;s Legal, What&#39;s Proven, What&#39;s Hype",
+            "description": "When a patient asks about a \"miracle\" peptide they saw online, what's the one thing almost everyone forgets to check? Patients ...",
+            "published_at": "2026-12-31T17:05:47Z",
+            "url": "https://www.youtube.com/watch?v=9Zv31jSNZ30"
+          },
+          {
+            "query": "BPC-157",
+            "video_id": "9Zv31jSNZ30",
+            "title": "The Peptide Boom: What&#39;s Legal, What&#39;s Proven, What&#39;s Hype",
+            "description": "When a patient asks about a \"miracle\" peptide they saw online, what's the one thing almost everyone forgets to check? Patients ...",
+            "published_at": "2026-12-31T17:05:47Z",
+            "url": "https://www.youtube.com/watch?v=9Zv31jSNZ30"
+          }
+        ],
+        "channel_description": "The AAFH was established to improve healthcare by providing an evidence-based, patient-centered, and comprehensive approach to addressing chronic diseases.\n\nThe AAFH is committed to support the healthcare profession by providing training and education to improve clinical success, develop and extend knowledge of the internal and external factors that lead to the development of chronic diseases, and advance the understanding and clinical application of functional, nutrition, lifestyle, herbal, and behavioral medicine for the benefit of patients who suffer from chronic and inflammatory conditions.\n\nhttps://theaafh.org\n",
+        "latest_video_at": "2026-12-31T17:05:47Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCD9X-CfpCqUz6_UcOmiCQJg",
+      "external_id": "UCD9X-CfpCqUz6_UcOmiCQJg",
+      "name": "Mark Tepper",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCD9X-CfpCqUz6_UcOmiCQJg",
+      "discovered_on": "2027-01-01",
+      "score": 61.41,
+      "metrics": {
+        "subscribers": 13600,
+        "total_views": 647765,
+        "video_count": 520,
+        "avg_views_per_video": 1245.7,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "GLP-1 peptides"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "GLP-1 peptides",
+            "video_id": "eFY2oKF4-dY",
+            "title": "The Peptide Revolution: Miracle Cure or Dangerous Hype?",
+            "description": "Are peptides the future of healthcare or just a massive trend? We analyze the industry shift and what it means for your health.",
+            "published_at": "2026-12-31T17:25:10Z",
+            "url": "https://www.youtube.com/watch?v=eFY2oKF4-dY"
+          }
+        ],
+        "channel_description": "Wealth Advisor for HNW Families\nMulti-Family Office Services\nYPO Member / Business Owner / CEO\nSWP / Fox Business / Fox News\n\n* 30-Minute Zoom with Mark: \nhttps://meetings.hubspot.com/mark666/30-minute-zoom-meeting-with-mark-tepper\n\n\n",
+        "latest_video_at": "2026-12-31T17:25:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UC7vnsmGbWItXngSqpg_WbtA",
       "external_id": "UC7vnsmGbWItXngSqpg_WbtA",
