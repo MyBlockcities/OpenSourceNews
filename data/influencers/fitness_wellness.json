@@ -2,19 +2,92 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "fitness_wellness",
   "topic_label": "Fitness and Wellness",
-  "updated_at": "2027-01-01T10:25:31Z",
-  "new_this_run": 9,
-  "total_influencers": 2346,
+  "updated_at": "2027-01-02T10:25:29Z",
+  "new_this_run": 2,
+  "total_influencers": 2348,
   "run_summary": {
-    "run_started_at": "2027-01-01T10:25:13Z",
-    "candidate_count": 46,
-    "existing_count": 2337,
-    "selected_new_count": 9,
+    "run_started_at": "2027-01-02T10:25:11Z",
+    "candidate_count": 38,
+    "existing_count": 2346,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCKKu-SalqC13ZJdd-T3paIw",
+      "external_id": "UCKKu-SalqC13ZJdd-T3paIw",
+      "name": "Conquering My Own Everest",
+      "platform": "youtube",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.youtube.com/channel/UCKKu-SalqC13ZJdd-T3paIw",
+      "discovered_on": "2027-01-02",
+      "score": 53.63,
+      "metrics": {
+        "subscribers": 2000,
+        "total_views": 11132,
+        "video_count": 22,
+        "avg_views_per_video": 506.0,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "functional fitness"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "functional fitness",
+            "video_id": "6mee3YBkJHs",
+            "title": "FunctionalFitness #conqueringmyowneverest #lifestyle #fatburningsecrets #walking #fitness",
+            "description": "Conquering My Own Everest is about building a sustainable, realistic, and long-term healthy lifestyle — without crash diets, ...",
+            "published_at": "2027-01-02T07:54:36Z",
+            "url": "https://www.youtube.com/watch?v=6mee3YBkJHs"
+          }
+        ],
+        "channel_description": "We, at CqMyOE, support people in healing their lifestyle diseases like Diabetes, Hypertension, Thyroid, Inflammation, Obesity, PCOD/PCOS, and Auto-Immune Diseases. People of all age groups including top CEOs, students, artists, celebrities, housewives, teachers, professionals, athletes, and coaches across the globe have participated in our program and conquered the Health Everest that they had been struggling with for years.\n\nCqMyOE focuses on long-term results through coaching people on Nutrition, Intermittent Fasting, habit, and behavior change. The focus is on healing Metabolism, Insulin Resistance, Chronic Inflammation, and microbiome not on restrictive dieting.\n\nWe educate you to be ‘Your own health expert’.\n",
+        "latest_video_at": "2027-01-02T07:54:36Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "rss_author:8da5d8032a119dbd9b48",
+      "external_id": "8da5d8032a119dbd9b48",
+      "name": "MichaelLowe",
+      "platform": "rss_author",
+      "topic_key": "fitness_wellness",
+      "topic_label": "Fitness and Wellness",
+      "primary_url": "https://www.lesswrong.com/posts/acYMEDJPvvEcyFKNQ/our-other-image-problem-we-need-better-pictures",
+      "discovered_on": "2027-01-02",
+      "score": 29.0,
+      "metrics": {
+        "posts_seen_in_fetch": 1,
+        "feeds_seen": 1,
+        "subscriber_count": null
+      },
+      "social_links": {
+        "x": "https://x.com/joshua_saxe"
+      },
+      "source_metadata": {
+        "domain": "lesswrong.com",
+        "feed_urls": [
+          "https://www.lesswrong.com/feed.xml"
+        ],
+        "sample_titles": [
+          "Our other image problem: We need better pictures"
+        ],
+        "discovery_source": "rss_author_frequency",
+        "micro_band": "unknown; RSS author signal has no free follower metric"
+      }
+    },
     {
       "id": "youtube:UCiL_g_N18Ew8IKU9jo6K7nQ",
       "external_id": "UCiL_g_N18Ew8IKU9jo6K7nQ",

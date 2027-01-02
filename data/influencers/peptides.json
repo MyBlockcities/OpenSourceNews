@@ -2,19 +2,118 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "peptides",
   "topic_label": "Peptides",
-  "updated_at": "2027-01-01T10:25:27Z",
-  "new_this_run": 3,
-  "total_influencers": 812,
+  "updated_at": "2027-01-02T10:25:25Z",
+  "new_this_run": 2,
+  "total_influencers": 814,
   "run_summary": {
-    "run_started_at": "2027-01-01T10:25:13Z",
-    "candidate_count": 13,
-    "existing_count": 809,
-    "selected_new_count": 3,
+    "run_started_at": "2027-01-02T10:25:11Z",
+    "candidate_count": 10,
+    "existing_count": 812,
+    "selected_new_count": 2,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCP6vrqZ3mlLbFvngWJ1TC5Q",
+      "external_id": "UCP6vrqZ3mlLbFvngWJ1TC5Q",
+      "name": "Dr. Brian Yeung, ND",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCP6vrqZ3mlLbFvngWJ1TC5Q",
+      "discovered_on": "2027-01-02",
+      "score": 68.0,
+      "metrics": {
+        "subscribers": 82200,
+        "total_views": 11280757,
+        "video_count": 540,
+        "avg_views_per_video": 20890.29,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "semaglutide alternatives"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "semaglutide alternatives",
+            "video_id": "TLomEXaO9dc",
+            "title": "Can You Replace Ozempic With Another Weight-Loss Medication?",
+            "description": "Worried about regaining weight after stopping Ozempic or Wegovy? There are other medications that can help! Watch the FULL ...",
+            "published_at": "2026-12-27T14:00:10Z",
+            "url": "https://www.youtube.com/watch?v=TLomEXaO9dc"
+          }
+        ],
+        "channel_description": "Welcome to Dr. Brian's YouTube channel! We explore the latest research to give you clear, evidence-based insights on health supplements, trends, and myths, so you can make smarter health decisions.\n\nSubscribe for new videos every week, and don't forget to visit Dr. Brian's personal blog for even more in-depth health content!\n",
+        "latest_video_at": "2026-12-27T14:00:10Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
+    {
+      "id": "youtube:UCQ8uazE8MjFK8T7Rrilv4wg",
+      "external_id": "UCQ8uazE8MjFK8T7Rrilv4wg",
+      "name": "Silly Gains Gilmore",
+      "platform": "youtube",
+      "topic_key": "peptides",
+      "topic_label": "Peptides",
+      "primary_url": "https://www.youtube.com/channel/UCQ8uazE8MjFK8T7Rrilv4wg",
+      "discovered_on": "2027-01-02",
+      "score": 64.24,
+      "metrics": {
+        "subscribers": 3670,
+        "total_views": 4396250,
+        "video_count": 3855,
+        "avg_views_per_video": 1140.4,
+        "matched_queries": 2,
+        "sample_videos": 2
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "BPC-157",
+          "TB-500 peptide"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "BPC-157",
+            "video_id": "6pwaZUZf7Ik",
+            "title": "Can Peptides Turn You Into Wolverine?",
+            "description": "Can peptides turn you into Wolverine? I'm a personal trainer reacting to two doctors and Jeff Nippard on the \"Wolverine stack\" ...",
+            "published_at": "2027-01-01T23:10:24Z",
+            "url": "https://www.youtube.com/watch?v=6pwaZUZf7Ik"
+          },
+          {
+            "query": "TB-500 peptide",
+            "video_id": "6pwaZUZf7Ik",
+            "title": "Can Peptides Turn You Into Wolverine?",
+            "description": "Can peptides turn you into Wolverine? I'm a personal trainer reacting to two doctors and Jeff Nippard on the \"Wolverine stack\" ...",
+            "published_at": "2027-01-01T23:10:24Z",
+            "url": "https://www.youtube.com/watch?v=6pwaZUZf7Ik"
+          }
+        ],
+        "channel_description": "If you want to be able to train hard, have fun, and improve your physical health, this is the channel for you! Workout, boxing, strongman, challenges, music, guitar, and so much more!\n\n I’m learning to explore everything I enjoy and become the best at it! Join me on my journey!\n\nGrow #TOGETHER\nLift #TOGETHER\nConquer #TOGETHER",
+        "latest_video_at": "2027-01-01T23:10:24Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": [
+          "Peptide/wellness creator signal only; verify all medical claims against truth-layer sources."
+        ]
+      }
+    },
     {
       "id": "youtube:UCbzPEdQRN97S-VvDGXWwh4Q",
       "external_id": "UCbzPEdQRN97S-VvDGXWwh4Q",

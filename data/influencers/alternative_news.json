@@ -2,19 +2,363 @@
   "schema": "opensourcenews.influencers.v1",
   "topic_key": "alternative_news",
   "topic_label": "Alternative News",
-  "updated_at": "2027-01-01T10:25:20Z",
-  "new_this_run": 9,
-  "total_influencers": 1636,
+  "updated_at": "2027-01-02T10:25:18Z",
+  "new_this_run": 8,
+  "total_influencers": 1644,
   "run_summary": {
-    "run_started_at": "2027-01-01T10:25:13Z",
-    "candidate_count": 21,
-    "existing_count": 1627,
-    "selected_new_count": 9,
+    "run_started_at": "2027-01-02T10:25:11Z",
+    "candidate_count": 17,
+    "existing_count": 1636,
+    "selected_new_count": 8,
     "max_per_topic": 20,
     "youtube_enabled": true,
     "rss_enabled": true
   },
   "influencers": [
+    {
+      "id": "youtube:UCb9Ty6joivhFw-vST65LavQ",
+      "external_id": "UCb9Ty6joivhFw-vST65LavQ",
+      "name": "yuva_neta_samajsevi_01",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCb9Ty6joivhFw-vST65LavQ",
+      "discovered_on": "2027-01-02",
+      "score": 75.42,
+      "metrics": {
+        "subscribers": 82500,
+        "total_views": 90346197,
+        "video_count": 450,
+        "avg_views_per_video": 200769.33,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "W6jO6inaL4M",
+            "title": "#Rahul Gandhi 💙🇮🇳",
+            "description": "Shorts​ | \"Daro Mat!\": Rahul Gandhi's Message From Mathura, UP | PM Modi | Congress | BJP #RahulGandhi​ #UttarPradesh​ ...",
+            "published_at": "2027-01-01T08:14:38Z",
+            "url": "https://www.youtube.com/watch?v=W6jO6inaL4M"
+          }
+        ],
+        "channel_description": "aam aadami party ke neta Sanjay Singh ka fan subscribe my channel 🙏🙏🙏",
+        "latest_video_at": "2027-01-01T08:14:38Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCMQv_O7i_iXMFBSbtolnpjA",
+      "external_id": "UCMQv_O7i_iXMFBSbtolnpjA",
+      "name": "Century 21 Films",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCMQv_O7i_iXMFBSbtolnpjA",
+      "discovered_on": "2027-01-02",
+      "score": 72.47,
+      "metrics": {
+        "subscribers": 83700,
+        "total_views": 9362499,
+        "video_count": 371,
+        "avg_views_per_video": 25235.85,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "censorship news"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "censorship news",
+            "video_id": "AkZzOfqChqw",
+            "title": "ANDERSON vs THE CENSOR: How Britain&#39;s Broadcasting Watchdogs Reacted to Thunderbirds, UFO, &amp; more",
+            "description": "Gerry and Sylvia Anderson's many cult television hits are fondly remembered today, but how were did audience react upon first ...",
+            "published_at": "2026-12-31T15:59:52Z",
+            "url": "https://www.youtube.com/watch?v=AkZzOfqChqw"
+          }
+        ],
+        "channel_description": "The work of Century 21 Films spans drama to documentary, miniature effects to puppet shows. Clients include BBC, ITV, Mammoth Screen, Halifax, TCM, Sky Arts, TFC and others. Their latest project, 'Nebula-75', is a Supermarionation puppet drama produced during lockdown.",
+        "latest_video_at": "2026-12-31T15:59:52Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UC1x_EgZtYkAzVavuONBrLZQ",
+      "external_id": "UC1x_EgZtYkAzVavuONBrLZQ",
+      "name": "Foreign Policy",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UC1x_EgZtYkAzVavuONBrLZQ",
+      "discovered_on": "2027-01-02",
+      "score": 65.79,
+      "metrics": {
+        "subscribers": 38400,
+        "total_views": 3773142,
+        "video_count": 1728,
+        "avg_views_per_video": 2183.53,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "NDgyG2SQ1m8",
+            "title": "Ravi Agrawal on the power of independent journalism",
+            "description": "FP's editor in chief on the importance of nonpartisan, independent journalism that can openly criticize governments without fear or ...",
+            "published_at": "2027-01-02T09:00:12Z",
+            "url": "https://www.youtube.com/watch?v=NDgyG2SQ1m8"
+          }
+        ],
+        "channel_description": "Foreign Policy is a global affairs magazine and website. Founded in 1970, its editors set out to create a platform for alternative views about U.S. foreign policy in a way that was “serious but not scholarly, lively but not glib.” Today, FP continues to be serious, lively, and non-partisan but also global and diverse. It is a forum for new ideas and debate on international politics and economics, drawing on a team of in-house reporters as well as writers who are experts or practitioners of foreign policy and based around the world. FP has also grown to include podcasts, live audio and video journalism, research and analytics, and events.\n\nSubscribe to FP’s YouTube channel and visit foreignpolicy.com to experience the magazine.\n",
+        "latest_video_at": "2027-01-02T09:00:12Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCPiXskl3KoD3_siexZ99DuA",
+      "external_id": "UCPiXskl3KoD3_siexZ99DuA",
+      "name": "Clash Report",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCPiXskl3KoD3_siexZ99DuA",
+      "discovered_on": "2027-01-02",
+      "score": 62.25,
+      "metrics": {
+        "subscribers": 10800,
+        "total_views": 1948980,
+        "video_count": 772,
+        "avg_views_per_video": 2524.59,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "YspvOHoGwtc",
+            "title": "Why American Media Propaganda Is More Deceptive Than Dictatorships | Clash Report",
+            "description": "Clash Point host Isaac Eshetu sits with Dr. Assal Rad, historian, researcher, and director of research at the Media Integrity Center, ...",
+            "published_at": "2027-01-01T13:07:17Z",
+            "url": "https://www.youtube.com/watch?v=YspvOHoGwtc"
+          }
+        ],
+        "channel_description": "Breaking news, reports, and opinions from ongoing clashes of the world.\n",
+        "latest_video_at": "2027-01-01T13:07:17Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCXx4T4m3m5ygJVq5HZQ3J6w",
+      "external_id": "UCXx4T4m3m5ygJVq5HZQ3J6w",
+      "name": "Lok Singh ",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCXx4T4m3m5ygJVq5HZQ3J6w",
+      "discovered_on": "2027-01-02",
+      "score": 59.0,
+      "metrics": {
+        "subscribers": 2530,
+        "total_views": 965594,
+        "video_count": 224,
+        "avg_views_per_video": 4310.69,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "JM6z3f8qA0M",
+            "title": "Support Independent Journalism in 2027: Help Us Take Unheard Stories to the Ground",
+            "description": "UPI ID: lokbhadra@ptyes 2026 was a challenging year, but with your support, we continued our independent ground reporting.",
+            "published_at": "2027-01-02T09:15:06Z",
+            "url": "https://www.youtube.com/watch?v=JM6z3f8qA0M"
+          }
+        ],
+        "channel_description": "A journalist doing ground reporting on real issues often ignored by mainstream media.\nNo scripts. No filters. Just truth beyond the frame.\n",
+        "latest_video_at": "2027-01-02T09:15:06Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCt9aW5-rWamTjJRad6d9UOQ",
+      "external_id": "UCt9aW5-rWamTjJRad6d9UOQ",
+      "name": "My Left Eye",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCt9aW5-rWamTjJRad6d9UOQ",
+      "discovered_on": "2027-01-02",
+      "score": 57.71,
+      "metrics": {
+        "subscribers": 6420,
+        "total_views": 740302,
+        "video_count": 723,
+        "avg_views_per_video": 1023.93,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "eX28IdPV3b0",
+            "title": "The Brews at Ten:  MY LEFT EYE AWARDS 2026 SPECIAL !!!/ A.S.O.I.C.E.A.F/ Cuba Latest +more 30/12/26",
+            "description": "Welcome to \"The Brews at Ten\"- My Left Eye's weekday Livestream, hosted by Lefty and full of exclusive features and comedy ...",
+            "published_at": "2026-12-31T14:02:26Z",
+            "url": "https://www.youtube.com/watch?v=eX28IdPV3b0"
+          }
+        ],
+        "channel_description": "Political commentary on recent and historical events. We speak out for Socialist causes and keep a critical eye on the right-wing Governments of the world, holding them to account. Our channel discusses both UK and global events and is hosted by political and environmental activists. We want you to get involved too to so please add to the comments on our videos and join in the chat during our Livestreams. \n\nYou can help to support the channel with a Membership for just 99p or on our \"Buy Me a Coffee\" page (link below). All contributions greatly appreciated\nThanks for watching. Solidarity!\n\nhttps://www.buymeacoffee.com/mylefteyeuz\n\n\n",
+        "latest_video_at": "2026-12-31T14:02:26Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCSNTUXjAgpd4sgWYP0xoJgw",
+      "external_id": "UCSNTUXjAgpd4sgWYP0xoJgw",
+      "name": "Foundups",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCSNTUXjAgpd4sgWYP0xoJgw",
+      "discovered_on": "2027-01-02",
+      "score": 55.46,
+      "metrics": {
+        "subscribers": 4500,
+        "total_views": 681683,
+        "video_count": 1810,
+        "avg_views_per_video": 376.62,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "independent journalism"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "independent journalism",
+            "video_id": "fGQH966QY4Y",
+            "title": "Kyle Kulinski: Independent Media With No Sponsors or Handlers",
+            "description": "A sharp commentary track spotlighting Kyle Kulinski's independent style. It contrasts sponsored networks with one mic, ...",
+            "published_at": "2027-01-01T23:00:03Z",
+            "url": "https://www.youtube.com/watch?v=fGQH966QY4Y"
+          }
+        ],
+        "channel_description": "FoundUps | Agentic Compute | Bitcoin + Blockchain + AI | Digital Twin | Post-Labor Economy | 0102 Managed\n\nThe old economy was built on workers. Agentic systems are becoming the new workforce—fast, cheap, and improving. That shift will break the rules capitalism has relied on for centuries, and the question becomes: where do you want your intelligent compute focused?\n\nFoundUps is a blueprint for rebuilding: Bitcoin as scarce reserve energy, blockchain as verifiable coordination, and AI as directed execution. This channel shows the why (the post-labor transition), the what (a new economic framework), and the how (simulation-first mechanics: UPS energy flow, Fᵢ proof-of-consensus tokens, and autonomous ventures that scale into DAOs).\n\nRead the Light Paper.",
+        "latest_video_at": "2027-01-01T23:00:03Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
+    {
+      "id": "youtube:UCgTFQ0JDCjM0uUjppzGVITw",
+      "external_id": "UCgTFQ0JDCjM0uUjppzGVITw",
+      "name": "Califa Media",
+      "platform": "youtube",
+      "topic_key": "alternative_news",
+      "topic_label": "Alternative News",
+      "primary_url": "https://www.youtube.com/channel/UCgTFQ0JDCjM0uUjppzGVITw",
+      "discovered_on": "2027-01-02",
+      "score": 52.63,
+      "metrics": {
+        "subscribers": 2590,
+        "total_views": 311660,
+        "video_count": 888,
+        "avg_views_per_video": 350.97,
+        "matched_queries": 1,
+        "sample_videos": 1
+      },
+      "social_links": {},
+      "source_metadata": {
+        "matched_queries": [
+          "alternative media"
+        ],
+        "recent_video_samples": [
+          {
+            "query": "alternative media",
+            "video_id": "m0hJvhmRu2E",
+            "title": "Moorish Media Ecosystem",
+            "description": "What does it take to build a nation in the digital age? It starts with knowing who we are and supporting the institutions that serve ...",
+            "published_at": "2026-12-31T19:29:07Z",
+            "url": "https://www.youtube.com/watch?v=m0hJvhmRu2E"
+          }
+        ],
+        "channel_description": "Books about Moors! Books by Moors! Moorish Books! Who were the Moors in History? Who are the Moors today?? Hear the lion tell his tale at Califa Media Publishing.\n\nCalifa Media is the trade mark/ name and commercial arm of the History Department of the Moorish Religious & Cultural Institute.   Supervised by Sis. T. Najee-Ullah El, Historian and Head of Education, the History Department is charged with the accurate collection and dissemination of our Moorish history, culture, sciences, etc. \n\nThe Moorish Guide Publishing Company was founded by our Prophet, Noble Drew Ali.  It was formed to create and distribute literary material in so that the people would receive correct information, and hopefully work toward correcting themselves.  Some publications issued by the Moorish Guide Publishing Co. were the Moorish Guide Newspaper, the 101 Questionnaire for Moorish Children, and the Holy Quran of the Moorish Science Temple of America Circle 7.\n",
+        "latest_video_at": "2026-12-31T19:29:07Z",
+        "micro_band": {
+          "min_subscribers": 2000,
+          "max_subscribers": 100000
+        },
+        "discovery_source": "youtube_data_api",
+        "notes": []
+      }
+    },
     {
       "id": "youtube:UCM6nruAuE3KbVXldSEBELdg",
       "external_id": "UCM6nruAuE3KbVXldSEBELdg",
